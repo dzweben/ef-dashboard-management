@@ -23,10 +23,10 @@
     "capOverrides": {}
   },
   "brief": {
-    "at": "2026-11-30T00:52:59.832Z",
+    "at": "2026-11-30T00:58:03.294Z",
     "headline": "4 things today.",
     "lines": [
-      "CHORES // Water plants · TUBRIC LinkedIn post · Grocery run · Closet reset. Most overdue: Water plants (23d since last).",
+      "CHORES // TUBRIC LinkedIn post · Grocery run. Most overdue: TUBRIC LinkedIn post (20d since last).",
       "TOMORROW // Mon 11/30: nothing on the list yet",
       "DONE // 1 today"
     ],
@@ -40,8 +40,8 @@
     "active": false
   },
   "sync": {
-    "lastClaudeSync": "2026-11-30T00:52:16.937Z",
-    "lastActivitySeen": "2026-11-30T00:52:16.937Z"
+    "lastClaudeSync": "2026-11-30T00:57:52.521Z",
+    "lastActivitySeen": "2026-11-30T00:57:52.521Z"
   },
   "cats": {
     "admin": {
@@ -2692,6 +2692,30 @@
       "updated": "2026-10-05T04:00:00.000Z",
       "doneAt": null,
       "src": "import"
+    },
+    "t_caldxhnr": {
+      "id": "t_caldxhnr",
+      "title": "Closet reset: another round",
+      "cat": "home",
+      "status": "todo",
+      "due": null,
+      "time": null,
+      "plan": "2026-12-06",
+      "est": null,
+      "spent": 0,
+      "blocks": [],
+      "project": null,
+      "prio": 1,
+      "kind": "task",
+      "notes": "",
+      "subs": [],
+      "triage": false,
+      "moved": 0,
+      "win": false,
+      "created": "2026-11-30T00:58:03.073Z",
+      "updated": "2026-11-30T00:58:03.073Z",
+      "doneAt": null,
+      "src": "chat"
     },
     "t_cdhxbtfb": {
       "id": "t_cdhxbtfb",
@@ -6938,7 +6962,7 @@
       "cat": "home",
       "every": 14,
       "perDay": 1,
-      "last": "2026-11-05",
+      "last": "2026-11-29",
       "start": null,
       "log": [
         "2026-07-24",
@@ -6946,13 +6970,14 @@
         "2026-08-17",
         "2026-08-18",
         "2026-10-06",
-        "2026-11-05"
+        "2026-11-05",
+        "2026-11-29"
       ],
       "min": 5,
       "active": true,
       "notes": "",
       "created": "2026-10-05T04:00:00.000Z",
-      "updated": "2026-11-06T14:00:10.587Z"
+      "updated": "2026-11-30T00:58:02.867Z"
     },
     "c_floor1": {
       "id": "c_floor1",
@@ -7050,18 +7075,19 @@
       "cat": "home",
       "every": 7,
       "perDay": 1,
-      "last": "2026-11-06",
+      "last": "2026-11-29",
       "start": null,
       "log": [
         "2026-10-11",
         "2026-10-24",
-        "2026-11-06"
+        "2026-11-06",
+        "2026-11-29"
       ],
       "min": 5,
       "active": true,
       "notes": "",
       "created": "2026-10-05T04:00:00.000Z",
-      "updated": "2026-11-07T05:38:05.958Z"
+      "updated": "2026-11-30T00:58:02.964Z"
     },
     "c_ziggy": {
       "id": "c_ziggy",
@@ -7479,6 +7505,16 @@
       "type": "done",
       "ref": "t_ocdrehearse",
       "title": "OCD pres: rehearse",
+      "from": null,
+      "to": null
+    },
+    "a_63o7utyz": {
+      "id": "a_63o7utyz",
+      "at": "2026-11-30T00:58:02.867Z",
+      "src": "chat",
+      "type": "chore",
+      "ref": "c_closet",
+      "title": "Closet reset",
       "from": null,
       "to": null
     },
@@ -8182,6 +8218,16 @@
       "from": null,
       "to": "2026-11-09"
     },
+    "a_ixy7nniu": {
+      "id": "a_ixy7nniu",
+      "at": "2026-11-30T00:58:03.073Z",
+      "src": "chat",
+      "type": "add",
+      "ref": "t_caldxhnr",
+      "title": "Closet reset: another round",
+      "from": null,
+      "to": "2026-12-06"
+    },
     "a_jh8sjkaz": {
       "id": "a_jh8sjkaz",
       "at": "2026-10-30T22:12:43.773Z",
@@ -8791,6 +8837,16 @@
       "title": "TUBRIC LinkedIn post",
       "from": null,
       "to": "2026-10-23"
+    },
+    "a_w9yj23pd": {
+      "id": "a_w9yj23pd",
+      "at": "2026-11-30T00:58:02.964Z",
+      "src": "chat",
+      "type": "chore",
+      "ref": "c_plants",
+      "title": "Water plants",
+      "from": null,
+      "to": null
     },
     "a_wd5sqoul": {
       "id": "a_wd5sqoul",
