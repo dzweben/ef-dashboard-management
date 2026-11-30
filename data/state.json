@@ -23,7 +23,7 @@
     "capOverrides": {}
   },
   "brief": {
-    "at": "2026-11-30T13:59:13.390Z",
+    "at": "2026-11-30T20:16:37.278Z",
     "headline": "2 things today.",
     "lines": [
       "CHORES // TUBRIC LinkedIn post · Grocery run. Most overdue: TUBRIC LinkedIn post (21d since last).",
@@ -39,8 +39,8 @@
     "active": false
   },
   "sync": {
-    "lastClaudeSync": "2026-11-30T13:59:11.609Z",
-    "lastActivitySeen": "2026-11-30T13:59:11.609Z"
+    "lastClaudeSync": "2026-11-30T20:16:22.534Z",
+    "lastActivitySeen": "2026-11-30T20:16:22.534Z"
   },
   "cats": {
     "admin": {
@@ -1956,19 +1956,19 @@
         {
           "id": "s1",
           "t": "ADIS report 1",
-          "done": false
+          "done": true
         },
         {
           "id": "s2",
           "t": "ADIS report 2",
-          "done": false
+          "done": true
         }
       ],
       "triage": false,
       "moved": 0,
       "win": false,
       "created": "2026-11-12T17:56:16.290Z",
-      "updated": "2026-11-30T01:40:20.801Z",
+      "updated": "2026-11-30T20:16:36.945Z",
       "doneAt": "2026-11-30T01:40:20.801Z",
       "src": "chat"
     },
@@ -8707,6 +8707,16 @@
       "from": null,
       "to": "plan,notes"
     },
+    "a_tt1xiyc2": {
+      "id": "a_tt1xiyc2",
+      "at": "2026-11-30T20:16:36.838Z",
+      "src": "chat",
+      "type": "sub",
+      "ref": "t_6y9vjszh",
+      "title": "ADIS reports: final wrap-up (99% done) / ADIS report 1",
+      "from": null,
+      "to": "done"
+    },
     "a_tto0ve46": {
       "id": "a_tto0ve46",
       "at": "2026-10-31T04:24:09.551Z",
@@ -8926,6 +8936,16 @@
       "title": "TUBRIC LinkedIn post",
       "from": null,
       "to": "2026-11-09"
+    },
+    "a_x6nnu7s8": {
+      "id": "a_x6nnu7s8",
+      "at": "2026-11-30T20:16:36.945Z",
+      "src": "chat",
+      "type": "sub",
+      "ref": "t_6y9vjszh",
+      "title": "ADIS reports: final wrap-up (99% done) / ADIS report 2",
+      "from": null,
+      "to": "done"
     },
     "a_x98j2blj": {
       "id": "a_x98j2blj",
