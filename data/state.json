@@ -23,14 +23,14 @@
     "capOverrides": {}
   },
   "brief": {
-    "at": "2026-11-29T13:59:25.802Z",
-    "headline": "5 things today.",
+    "at": "2026-11-30T00:52:59.832Z",
+    "headline": "4 things today.",
     "lines": [
-      "CHORES // Water plants · TUBRIC LinkedIn post · Grocery run · Closet reset · +2 more. Most overdue: Water plants (23d since last).",
-      "TOMORROW // Mon 11/30: nothing on the list yet"
+      "CHORES // Water plants · TUBRIC LinkedIn post · Grocery run · Closet reset. Most overdue: Water plants (23d since last).",
+      "TOMORROW // Mon 11/30: nothing on the list yet",
+      "DONE // 1 today"
     ],
     "asks": [
-      "'Start ABCD work for Jason' got pushed 6x. Shrink it, pin it to a day, or drop it?",
       "Anything coming up for EF?",
       "Anything coming up for Meetings?"
     ],
@@ -40,8 +40,8 @@
     "active": false
   },
   "sync": {
-    "lastClaudeSync": "2026-11-29T13:59:24.081Z",
-    "lastActivitySeen": "2026-11-29T13:59:24.081Z"
+    "lastClaudeSync": "2026-11-30T00:52:16.937Z",
+    "lastActivitySeen": "2026-11-30T00:52:16.937Z"
   },
   "cats": {
     "admin": {
@@ -2443,13 +2443,13 @@
       "project": null,
       "prio": 1,
       "kind": "task",
-      "notes": "Pushed back; Jason not really responding (10/27)",
+      "notes": "Starts Tue 12/15 (start day, not a due date)",
       "subs": [],
       "triage": false,
-      "moved": 6,
+      "moved": 0,
       "win": false,
       "created": "2026-10-05T04:00:00.000Z",
-      "updated": "2026-11-19T17:31:44.282Z",
+      "updated": "2026-11-30T00:52:54.500Z",
       "doneAt": null,
       "src": "import"
     },
@@ -6886,7 +6886,7 @@
       "id": "t_zzchdeop",
       "title": "Laundry: the rest",
       "cat": "home",
-      "status": "todo",
+      "status": "done",
       "due": null,
       "time": null,
       "plan": "2026-11-19",
@@ -6902,8 +6902,8 @@
       "moved": 0,
       "win": false,
       "created": "2026-11-19T17:32:03.692Z",
-      "updated": "2026-11-19T17:32:03.692Z",
-      "doneAt": null,
+      "updated": "2026-11-30T00:52:48.188Z",
+      "doneAt": "2026-11-30T00:52:48.188Z",
       "src": "chat"
     },
     "t_zzdq885c": {
@@ -6960,7 +6960,7 @@
       "cat": "home",
       "every": 7,
       "perDay": 1,
-      "last": "2026-11-18",
+      "last": "2026-11-29",
       "start": null,
       "log": [
         "2026-08-30",
@@ -6969,13 +6969,14 @@
         "2026-10-29",
         "2026-11-04",
         "2026-11-12",
-        "2026-11-18"
+        "2026-11-18",
+        "2026-11-29"
       ],
       "min": 5,
       "active": true,
       "notes": "",
       "created": "2026-10-05T04:00:00.000Z",
-      "updated": "2026-11-19T17:32:03.321Z"
+      "updated": "2026-11-30T00:52:48.459Z"
     },
     "c_groceries": {
       "id": "c_groceries",
@@ -7025,7 +7026,7 @@
       "cat": "home",
       "every": 7,
       "perDay": 1,
-      "last": "2026-11-18",
+      "last": "2026-11-29",
       "start": null,
       "log": [
         "2026-08-29",
@@ -7034,13 +7035,14 @@
         "2026-10-13",
         "2026-10-26",
         "2026-11-03",
-        "2026-11-18"
+        "2026-11-18",
+        "2026-11-29"
       ],
       "min": 5,
       "active": true,
       "notes": "",
       "created": "2026-10-05T04:00:00.000Z",
-      "updated": "2026-11-19T17:32:03.416Z"
+      "updated": "2026-11-30T00:52:48.326Z"
     },
     "c_plants": {
       "id": "c_plants",
@@ -7149,6 +7151,16 @@
       "title": "Auto-plan: 3 tasks",
       "from": null,
       "to": "planned"
+    },
+    "a_0ekcddyp": {
+      "id": "a_0ekcddyp",
+      "at": "2026-11-30T00:52:48.459Z",
+      "src": "chat",
+      "type": "chore",
+      "ref": "c_floor1",
+      "title": "Clean first floor",
+      "from": null,
+      "to": null
     },
     "a_0lffseav": {
       "id": "a_0lffseav",
@@ -7369,6 +7381,16 @@
       "title": "PSC client: send visit reminder for Thursday's session",
       "from": null,
       "to": "title"
+    },
+    "a_44ud5zca": {
+      "id": "a_44ud5zca",
+      "at": "2026-11-30T00:52:48.326Z",
+      "src": "chat",
+      "type": "chore",
+      "ref": "c_laundry",
+      "title": "Laundry",
+      "from": null,
+      "to": null
     },
     "a_4e829mfp": {
       "id": "a_4e829mfp",
@@ -7897,6 +7919,16 @@
       "type": "done",
       "ref": "t_jgmz4cr6",
       "title": "Clinical prep reading (50-100 pages)",
+      "from": null,
+      "to": null
+    },
+    "a_djbb9x80": {
+      "id": "a_djbb9x80",
+      "at": "2026-11-30T00:52:48.188Z",
+      "src": "chat",
+      "type": "done",
+      "ref": "t_zzchdeop",
+      "title": "Laundry: the rest",
       "from": null,
       "to": null
     },
@@ -8469,6 +8501,16 @@
       "title": "Grocery run",
       "from": null,
       "to": "2026-10-25"
+    },
+    "a_r9dwe72v": {
+      "id": "a_r9dwe72v",
+      "at": "2026-11-30T00:52:48.587Z",
+      "src": "chat",
+      "type": "edit",
+      "ref": "t_abcdjason",
+      "title": "Start ABCD work for Jason",
+      "from": null,
+      "to": "notes"
     },
     "a_rdhdwrb4": {
       "id": "a_rdhdwrb4",
