@@ -23,15 +23,15 @@
     "capOverrides": {}
   },
   "brief": {
-    "at": "2026-12-01T01:59:35.563Z",
+    "at": "2026-12-01T13:59:17.079Z",
     "headline": "2 things today.",
     "lines": [
-      "CHORES // TUBRIC LinkedIn post. Most overdue: TUBRIC LinkedIn post (21d since last).",
-      "TOMORROW // Tue 12/1: nothing on the list yet"
+      "CHORES // TUBRIC LinkedIn post. Most overdue: TUBRIC LinkedIn post (22d since last).",
+      "TOMORROW // Wed 12/2: nothing on the list yet"
     ],
     "asks": [
-      "Anything coming up for Ziggy?",
-      "Anything coming up for coursework?"
+      "Dev projects: nothing open and quiet for 3+ weeks. Still active, or archive it?",
+      "LEARN: nothing open and quiet for 3+ weeks. Still active, or archive it?"
     ],
     "focus": []
   },
@@ -39,8 +39,8 @@
     "active": false
   },
   "sync": {
-    "lastClaudeSync": "2026-12-01T01:59:33.967Z",
-    "lastActivitySeen": "2026-12-01T01:59:33.967Z"
+    "lastClaudeSync": "2026-12-01T13:59:15.099Z",
+    "lastActivitySeen": "2026-12-01T13:59:15.099Z"
   },
   "cats": {
     "admin": {
@@ -7148,16 +7148,6 @@
     }
   },
   "activity": {
-    "a_05pf0ses": {
-      "id": "a_05pf0ses",
-      "at": "2026-10-16T14:44:54.775Z",
-      "src": "chat",
-      "type": "move",
-      "ref": "t_zhr60254",
-      "title": "AI pres: start a Claude Code thread",
-      "from": "2026-10-15",
-      "to": "2026-10-21"
-    },
     "a_08j7voq0": {
       "id": "a_08j7voq0",
       "at": "2026-11-07T05:38:06.048Z",
@@ -7197,16 +7187,6 @@
       "title": "Client session",
       "from": null,
       "to": "2026-11-11"
-    },
-    "a_162tpog2": {
-      "id": "a_162tpog2",
-      "at": "2026-10-16T14:44:54.647Z",
-      "src": "chat",
-      "type": "edit",
-      "ref": "t_ocdscript",
-      "title": "OCD pres: write main script",
-      "from": null,
-      "to": "due,plan,est,notes,blocks"
     },
     "a_17itgfns": {
       "id": "a_17itgfns",
@@ -7257,26 +7237,6 @@
       "title": "Reschedule the appointment I cancelled",
       "from": null,
       "to": "2026-11-05"
-    },
-    "a_1ydmd09w": {
-      "id": "a_1ydmd09w",
-      "at": "2026-10-16T14:44:54.160Z",
-      "src": "chat",
-      "type": "done",
-      "ref": "t_81ej8elz",
-      "title": "Email Chelsea",
-      "from": null,
-      "to": null
-    },
-    "a_20z72whz": {
-      "id": "a_20z72whz",
-      "at": "2026-10-16T14:44:54.898Z",
-      "src": "chat",
-      "type": "move",
-      "ref": "t_bgaw290s",
-      "title": "AI pres: convert voice transcripts",
-      "from": "2026-10-14",
-      "to": "2026-10-21"
     },
     "a_225m3qwh": {
       "id": "a_225m3qwh",
@@ -7338,16 +7298,6 @@
       "from": null,
       "to": null
     },
-    "a_39rsoh34": {
-      "id": "a_39rsoh34",
-      "at": "2026-10-16T14:44:54.523Z",
-      "src": "chat",
-      "type": "done",
-      "ref": "t_6us113ij",
-      "title": "Put the Phil meeting on my calendar (Tue 10/20 at 1 PM)",
-      "from": null,
-      "to": null
-    },
     "a_3i64ntmz": {
       "id": "a_3i64ntmz",
       "at": "2026-10-26T14:57:04.546Z",
@@ -7367,16 +7317,6 @@
       "title": "Cancel Monday's appointment",
       "from": null,
       "to": "title"
-    },
-    "a_3pn58f5k": {
-      "id": "a_3pn58f5k",
-      "at": "2026-10-16T14:44:55.017Z",
-      "src": "chat",
-      "type": "move",
-      "ref": "t_rc0owh8i",
-      "title": "Rerun PPI for Teij email",
-      "from": "2026-10-13",
-      "to": "2026-10-19"
     },
     "a_3pqm9479": {
       "id": "a_3pqm9479",
@@ -7448,16 +7388,6 @@
       "from": null,
       "to": "2026-11-05"
     },
-    "a_4zdcdzm4": {
-      "id": "a_4zdcdzm4",
-      "at": "2026-10-16T14:44:54.281Z",
-      "src": "chat",
-      "type": "done",
-      "ref": "t_rejru5fr",
-      "title": "Lily gift: card + wrap",
-      "from": null,
-      "to": null
-    },
     "a_5ngodjsd": {
       "id": "a_5ngodjsd",
       "at": "2026-11-02T14:09:11.702Z",
@@ -7507,26 +7437,6 @@
       "title": "Closet reset",
       "from": null,
       "to": null
-    },
-    "a_63tdkly5": {
-      "id": "a_63tdkly5",
-      "at": "2026-10-17T01:11:49.998Z",
-      "src": "chat",
-      "type": "done",
-      "ref": "t_edjdn41w",
-      "title": "Email Eunice about the OCD presentation",
-      "from": null,
-      "to": null
-    },
-    "a_67kaqt1c": {
-      "id": "a_67kaqt1c",
-      "at": "2026-10-16T14:51:26.217Z",
-      "src": "chat",
-      "type": "edit",
-      "ref": "t_ocdillus",
-      "title": "OCD pres: illustrations for dyads",
-      "from": null,
-      "to": "blocks"
     },
     "a_6vxsy981": {
       "id": "a_6vxsy981",
@@ -7667,16 +7577,6 @@
       "title": "PSC client: scheduling for Monday's session",
       "from": null,
       "to": "title"
-    },
-    "a_9derko0u": {
-      "id": "a_9derko0u",
-      "at": "2026-10-16T14:51:26.080Z",
-      "src": "chat",
-      "type": "edit",
-      "ref": "t_cdhxbtfb",
-      "title": "AI pres: build slides + plan, send out",
-      "from": null,
-      "to": "blocks"
     },
     "a_a03ra7sz": {
       "id": "a_a03ra7sz",
@@ -7868,16 +7768,6 @@
       "from": null,
       "to": null
     },
-    "a_c7t1sx8p": {
-      "id": "a_c7t1sx8p",
-      "at": "2026-10-16T14:44:54.409Z",
-      "src": "chat",
-      "type": "done",
-      "ref": "t_5nyn860s",
-      "title": "Lily's birthday",
-      "from": null,
-      "to": null
-    },
     "a_cepu52wv": {
       "id": "a_cepu52wv",
       "at": "2026-10-26T14:57:04.183Z",
@@ -8017,16 +7907,6 @@
       "title": "Titanium planning",
       "from": null,
       "to": "2026-10-27"
-    },
-    "a_f8rkd4pg": {
-      "id": "a_f8rkd4pg",
-      "at": "2026-10-16T15:18:50.425Z",
-      "src": "chat",
-      "type": "add",
-      "ref": "t_fppci0zq",
-      "title": "Multivariate lab assignment",
-      "from": null,
-      "to": "2026-10-16"
     },
     "a_fcf45bvz": {
       "id": "a_fcf45bvz",
@@ -8258,16 +8138,6 @@
       "from": null,
       "to": null
     },
-    "a_jz5f8hmd": {
-      "id": "a_jz5f8hmd",
-      "at": "2026-10-16T14:44:55.550Z",
-      "src": "chat",
-      "type": "block",
-      "ref": "t_ocdscript",
-      "title": "OCD pres: write main script",
-      "from": null,
-      "to": "planned"
-    },
     "a_kkc67tca": {
       "id": "a_kkc67tca",
       "at": "2026-11-12T17:56:16.011Z",
@@ -8297,16 +8167,6 @@
       "title": "TUBRIC LinkedIn post #2",
       "from": null,
       "to": "title"
-    },
-    "a_lu9ryn5m": {
-      "id": "a_lu9ryn5m",
-      "at": "2026-10-16T14:44:54.036Z",
-      "src": "chat",
-      "type": "done",
-      "ref": "t_1umnesd3",
-      "title": "Email Billy",
-      "from": null,
-      "to": null
     },
     "a_lygn43vx": {
       "id": "a_lygn43vx",
@@ -8397,16 +8257,6 @@
       "title": "Sent session reminder texts",
       "from": null,
       "to": null
-    },
-    "a_ohsprc1k": {
-      "id": "a_ohsprc1k",
-      "at": "2026-10-16T14:51:26.771Z",
-      "src": "chat",
-      "type": "edit",
-      "ref": "t_vnujsabp",
-      "title": "ABCD review prep",
-      "from": null,
-      "to": "blocks"
     },
     "a_pgf62yte": {
       "id": "a_pgf62yte",
@@ -8508,16 +8358,6 @@
       "from": null,
       "to": "2026-10-27"
     },
-    "a_qei312qq": {
-      "id": "a_qei312qq",
-      "at": "2026-10-16T14:45:02.245Z",
-      "src": "chat",
-      "type": "chore",
-      "ref": "c_groceries",
-      "title": "Grocery run",
-      "from": null,
-      "to": "2026-10-15"
-    },
     "a_qktwkj3c": {
       "id": "a_qktwkj3c",
       "at": "2026-10-21T05:14:50.853Z",
@@ -8587,16 +8427,6 @@
       "title": "Laundry: put away (other half)",
       "from": null,
       "to": "title,notes"
-    },
-    "a_rp0nav6r": {
-      "id": "a_rp0nav6r",
-      "at": "2026-10-16T14:51:26.649Z",
-      "src": "chat",
-      "type": "edit",
-      "ref": "t_ocdwork",
-      "title": "OCD pres: build workshop",
-      "from": null,
-      "to": "blocks"
     },
     "a_rxyrf4f8": {
       "id": "a_rxyrf4f8",
@@ -8788,16 +8618,6 @@
       "from": null,
       "to": null
     },
-    "a_v1h200lt": {
-      "id": "a_v1h200lt",
-      "at": "2026-10-16T14:51:26.504Z",
-      "src": "chat",
-      "type": "edit",
-      "ref": "t_ocdscript",
-      "title": "OCD pres: write main script",
-      "from": null,
-      "to": "blocks"
-    },
     "a_v1y6udwo": {
       "id": "a_v1y6udwo",
       "at": "2026-11-12T17:56:16.393Z",
@@ -8898,16 +8718,6 @@
       "from": null,
       "to": null
     },
-    "a_wsdgc8bw": {
-      "id": "a_wsdgc8bw",
-      "at": "2026-10-16T14:44:55.177Z",
-      "src": "chat",
-      "type": "move",
-      "ref": "t_72h9qejc",
-      "title": "Switch bill payments to Capital One",
-      "from": "2026-10-15",
-      "to": "2026-10-30"
-    },
     "a_wwot19ok": {
       "id": "a_wwot19ok",
       "at": "2026-11-12T17:56:16.165Z",
@@ -8998,16 +8808,6 @@
       "from": null,
       "to": null
     },
-    "a_y06x72s6": {
-      "id": "a_y06x72s6",
-      "at": "2026-10-16T14:51:26.363Z",
-      "src": "chat",
-      "type": "edit",
-      "ref": "t_ocdrehearse",
-      "title": "OCD pres: rehearse",
-      "from": null,
-      "to": "blocks"
-    },
     "a_y3gydggv": {
       "id": "a_y3gydggv",
       "at": "2026-11-12T17:56:15.337Z",
@@ -9017,26 +8817,6 @@
       "title": "Convert a client's ROM",
       "from": null,
       "to": null
-    },
-    "a_yieqiipm": {
-      "id": "a_yieqiipm",
-      "at": "2026-10-16T15:18:50.593Z",
-      "src": "chat",
-      "type": "done",
-      "ref": "t_fppci0zq",
-      "title": "Multivariate lab assignment",
-      "from": null,
-      "to": null
-    },
-    "a_yl975aai": {
-      "id": "a_yl975aai",
-      "at": "2026-10-17T01:11:50.123Z",
-      "src": "chat",
-      "type": "add",
-      "ref": "t_8khp74co",
-      "title": "TUBRIC LinkedIn post #2",
-      "from": null,
-      "to": "2026-10-18"
     },
     "a_ysuqpbfn": {
       "id": "a_ysuqpbfn",
@@ -9087,16 +8867,6 @@
       "title": "Meeting with Phil",
       "from": null,
       "to": null
-    },
-    "a_zkc2zd30": {
-      "id": "a_zkc2zd30",
-      "at": "2026-10-16T14:44:55.365Z",
-      "src": "chat",
-      "type": "move",
-      "ref": "t_hats3lws",
-      "title": "TUBRIC LinkedIn post",
-      "from": "2026-10-10",
-      "to": "2026-10-17"
     },
     "a_zvaw56ot": {
       "id": "a_zvaw56ot",
