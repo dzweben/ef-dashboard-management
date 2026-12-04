@@ -23,11 +23,12 @@
     "capOverrides": {}
   },
   "brief": {
-    "at": "2026-12-03T13:58:57.673Z",
-    "headline": "2 things today.",
+    "at": "2026-12-04T00:05:57.891Z",
+    "headline": "1 thing today.",
     "lines": [
       "CHORES // TUBRIC LinkedIn post. Most overdue: TUBRIC LinkedIn post (24d since last).",
-      "TOMORROW // Fri 12/4: nothing on the list yet"
+      "TOMORROW // Fri 12/4: Email DTI draft · Email Suzie from Ballentine · Finish the two ADIS packet uploads · Send along WPPSI report · +2 more",
+      "DONE // 1 today"
     ],
     "asks": [
       "Anything coming up for Undergrad?",
@@ -39,8 +40,8 @@
     "active": false
   },
   "sync": {
-    "lastClaudeSync": "2026-12-03T13:58:55.682Z",
-    "lastActivitySeen": "2026-12-03T13:58:55.682Z"
+    "lastClaudeSync": "2026-12-04T00:05:38.137Z",
+    "lastActivitySeen": "2026-12-04T00:05:38.137Z"
   },
   "cats": {
     "admin": {
@@ -1217,6 +1218,30 @@
       "doneAt": "2026-09-17T17:00:00.000Z",
       "src": "import"
     },
+    "t_2uhe0jez": {
+      "id": "t_2uhe0jez",
+      "title": "Make sure class registration is good",
+      "cat": "admin",
+      "status": "todo",
+      "due": null,
+      "time": null,
+      "plan": "2026-12-09",
+      "est": null,
+      "spent": 0,
+      "blocks": [],
+      "project": null,
+      "prio": 1,
+      "kind": "task",
+      "notes": "",
+      "subs": [],
+      "triage": false,
+      "moved": 0,
+      "win": false,
+      "created": "2026-12-04T00:05:55.757Z",
+      "updated": "2026-12-04T00:05:55.757Z",
+      "doneAt": null,
+      "src": "chat"
+    },
     "t_2zenoc5j": {
       "id": "t_2zenoc5j",
       "title": "Session notes into Titanium",
@@ -1845,7 +1870,7 @@
       "id": "t_6l3rwhoz",
       "title": "Register for classes",
       "cat": "admin",
-      "status": "todo",
+      "status": "done",
       "due": null,
       "time": null,
       "plan": "2026-12-07",
@@ -1861,8 +1886,8 @@
       "moved": 2,
       "win": false,
       "created": "2026-11-12T17:56:16.165Z",
-      "updated": "2026-11-30T01:40:20.906Z",
-      "doneAt": null,
+      "updated": "2026-12-04T00:05:55.158Z",
+      "doneAt": "2026-12-04T00:05:55.158Z",
       "src": "chat"
     },
     "t_6qjhgro1": {
@@ -2324,6 +2349,30 @@
       "doneAt": "2026-10-23T16:00:00.000Z",
       "src": "chat"
     },
+    "t_8u9qp5ty": {
+      "id": "t_8u9qp5ty",
+      "title": "Send Ryan TUBRIC stuff",
+      "cat": "tubric",
+      "status": "todo",
+      "due": null,
+      "time": null,
+      "plan": "2026-12-04",
+      "est": null,
+      "spent": 0,
+      "blocks": [],
+      "project": null,
+      "prio": 1,
+      "kind": "task",
+      "notes": "",
+      "subs": [],
+      "triage": false,
+      "moved": 0,
+      "win": false,
+      "created": "2026-12-04T00:05:55.243Z",
+      "updated": "2026-12-04T00:05:55.243Z",
+      "doneAt": null,
+      "src": "chat"
+    },
     "t_8zpmocd1": {
       "id": "t_8zpmocd1",
       "title": "RSA app sections 6/7",
@@ -2380,6 +2429,30 @@
       "doneAt": "2026-10-14T16:52:52.137Z",
       "src": "chat"
     },
+    "t_90xk937v": {
+      "id": "t_90xk937v",
+      "title": "Make social motivation task for Chloe",
+      "cat": "sdn",
+      "status": "todo",
+      "due": null,
+      "time": null,
+      "plan": null,
+      "est": null,
+      "spent": 0,
+      "blocks": [],
+      "project": null,
+      "prio": 1,
+      "kind": "task",
+      "notes": "",
+      "subs": [],
+      "triage": false,
+      "moved": 0,
+      "win": false,
+      "created": "2026-12-04T00:05:55.843Z",
+      "updated": "2026-12-04T00:05:55.843Z",
+      "doneAt": null,
+      "src": "chat"
+    },
     "t_951h4ng2": {
       "id": "t_951h4ng2",
       "title": "Email Eva and Lauren Alloy about the TUBRIC position",
@@ -2387,20 +2460,20 @@
       "status": "todo",
       "due": null,
       "time": null,
-      "plan": "2026-11-17",
+      "plan": "2027-01-11",
       "est": null,
       "spent": 0,
       "blocks": [],
       "project": null,
       "prio": 1,
       "kind": "email",
-      "notes": "",
+      "notes": "Beginning of spring semester",
       "subs": [],
       "triage": false,
-      "moved": 1,
+      "moved": 2,
       "win": false,
       "created": "2026-10-31T17:33:48.728Z",
-      "updated": "2026-11-12T17:56:15.782Z",
+      "updated": "2026-12-04T00:05:55.087Z",
       "doneAt": null,
       "src": "chat"
     },
@@ -2836,6 +2909,30 @@
       "doneAt": "2026-07-22T17:00:00.000Z",
       "src": "import"
     },
+    "t_d39s0fl7": {
+      "id": "t_d39s0fl7",
+      "title": "Virtual school task with Teij",
+      "cat": "virtual-school",
+      "status": "todo",
+      "due": null,
+      "time": null,
+      "plan": null,
+      "est": null,
+      "spent": 0,
+      "blocks": [],
+      "project": null,
+      "prio": 1,
+      "kind": "task",
+      "notes": "",
+      "subs": [],
+      "triage": false,
+      "moved": 0,
+      "win": false,
+      "created": "2026-12-04T00:05:56.012Z",
+      "updated": "2026-12-04T00:05:56.012Z",
+      "doneAt": null,
+      "src": "chat"
+    },
     "t_d92nh5m6": {
       "id": "t_d92nh5m6",
       "title": "Begin reading OCD manual + notes",
@@ -3195,6 +3292,30 @@
       "updated": "2026-09-02T17:00:00.000Z",
       "doneAt": "2026-09-02T17:00:00.000Z",
       "src": "import"
+    },
+    "t_fc21k4yj": {
+      "id": "t_fc21k4yj",
+      "title": "Work on Chloe project",
+      "cat": "sdn",
+      "status": "todo",
+      "due": null,
+      "time": null,
+      "plan": null,
+      "est": null,
+      "spent": 0,
+      "blocks": [],
+      "project": null,
+      "prio": 1,
+      "kind": "task",
+      "notes": "",
+      "subs": [],
+      "triage": false,
+      "moved": 0,
+      "win": false,
+      "created": "2026-12-04T00:05:55.928Z",
+      "updated": "2026-12-04T00:05:55.928Z",
+      "doneAt": null,
+      "src": "chat"
     },
     "t_ff9fmzh1": {
       "id": "t_ff9fmzh1",
@@ -3894,6 +4015,30 @@
       "doneAt": "2026-07-30T17:00:00.000Z",
       "src": "import"
     },
+    "t_jnyyqrsk": {
+      "id": "t_jnyyqrsk",
+      "title": "Finish the two ADIS packet uploads",
+      "cat": "caadc",
+      "status": "todo",
+      "due": null,
+      "time": null,
+      "plan": "2026-12-04",
+      "est": null,
+      "spent": 0,
+      "blocks": [],
+      "project": null,
+      "prio": 1,
+      "kind": "task",
+      "notes": "",
+      "subs": [],
+      "triage": false,
+      "moved": 0,
+      "win": false,
+      "created": "2026-12-04T00:05:55.413Z",
+      "updated": "2026-12-04T00:05:55.413Z",
+      "doneAt": null,
+      "src": "chat"
+    },
     "t_johanna": {
       "id": "t_johanna",
       "title": "Add notes from Johanna's meeting to RSA",
@@ -4181,6 +4326,30 @@
       "updated": "2026-09-14T17:00:00.000Z",
       "doneAt": "2026-09-14T17:00:00.000Z",
       "src": "import"
+    },
+    "t_l9sc2fp2": {
+      "id": "t_l9sc2fp2",
+      "title": "Email DTI draft",
+      "cat": "dti",
+      "status": "todo",
+      "due": null,
+      "time": null,
+      "plan": "2026-12-04",
+      "est": null,
+      "spent": 0,
+      "blocks": [],
+      "project": null,
+      "prio": 1,
+      "kind": "email",
+      "notes": "",
+      "subs": [],
+      "triage": false,
+      "moved": 0,
+      "win": false,
+      "created": "2026-12-04T00:05:55.329Z",
+      "updated": "2026-12-04T00:05:55.329Z",
+      "doneAt": null,
+      "src": "chat"
     },
     "t_lg3wleia": {
       "id": "t_lg3wleia",
@@ -4541,6 +4710,30 @@
       "updated": "2026-09-25T17:00:00.000Z",
       "doneAt": "2026-09-25T17:00:00.000Z",
       "src": "import"
+    },
+    "t_nfdcg59b": {
+      "id": "t_nfdcg59b",
+      "title": "Email Suzie from Ballentine",
+      "cat": "admin",
+      "status": "todo",
+      "due": null,
+      "time": null,
+      "plan": "2026-12-04",
+      "est": null,
+      "spent": 0,
+      "blocks": [],
+      "project": null,
+      "prio": 1,
+      "kind": "email",
+      "notes": "",
+      "subs": [],
+      "triage": false,
+      "moved": 0,
+      "win": false,
+      "created": "2026-12-04T00:05:55.670Z",
+      "updated": "2026-12-04T00:05:55.670Z",
+      "doneAt": null,
+      "src": "chat"
     },
     "t_no5bw3we": {
       "id": "t_no5bw3we",
@@ -4950,6 +5143,30 @@
       "doneAt": "2026-10-18T16:00:00.000Z",
       "src": "import"
     },
+    "t_oirax754": {
+      "id": "t_oirax754",
+      "title": "Send along WPPSI report",
+      "cat": "psc",
+      "status": "todo",
+      "due": null,
+      "time": null,
+      "plan": "2026-12-04",
+      "est": null,
+      "spent": 0,
+      "blocks": [],
+      "project": null,
+      "prio": 1,
+      "kind": "task",
+      "notes": "",
+      "subs": [],
+      "triage": false,
+      "moved": 0,
+      "win": false,
+      "created": "2026-12-04T00:05:55.500Z",
+      "updated": "2026-12-04T00:05:55.500Z",
+      "doneAt": null,
+      "src": "chat"
+    },
     "t_on561py9": {
       "id": "t_on561py9",
       "title": "RA tutorial",
@@ -5045,6 +5262,30 @@
       "updated": "2026-08-03T17:00:00.000Z",
       "doneAt": "2026-08-03T17:00:00.000Z",
       "src": "import"
+    },
+    "t_p3jb0a50": {
+      "id": "t_p3jb0a50",
+      "title": "Work on NCVS",
+      "cat": "manuscripts",
+      "status": "todo",
+      "due": null,
+      "time": null,
+      "plan": "2026-12-04",
+      "est": null,
+      "spent": 0,
+      "blocks": [],
+      "project": null,
+      "prio": 1,
+      "kind": "task",
+      "notes": "",
+      "subs": [],
+      "triage": false,
+      "moved": 0,
+      "win": false,
+      "created": "2026-12-04T00:05:55.584Z",
+      "updated": "2026-12-04T00:05:55.584Z",
+      "doneAt": null,
+      "src": "chat"
     },
     "t_pj82uec1": {
       "id": "t_pj82uec1",
@@ -7178,6 +7419,16 @@
       "from": null,
       "to": "notes"
     },
+    "a_0nbwxjs5": {
+      "id": "a_0nbwxjs5",
+      "at": "2026-12-04T00:05:55.670Z",
+      "src": "chat",
+      "type": "add",
+      "ref": "t_nfdcg59b",
+      "title": "Email Suzie from Ballentine",
+      "from": null,
+      "to": "2026-12-04"
+    },
     "a_15ks3ixz": {
       "id": "a_15ks3ixz",
       "at": "2026-11-12T04:29:13.638Z",
@@ -7237,6 +7488,16 @@
       "title": "Reschedule the appointment I cancelled",
       "from": null,
       "to": "2026-11-05"
+    },
+    "a_20q76kfr": {
+      "id": "a_20q76kfr",
+      "at": "2026-12-04T00:05:55.584Z",
+      "src": "chat",
+      "type": "add",
+      "ref": "t_p3jb0a50",
+      "title": "Work on NCVS",
+      "from": null,
+      "to": "2026-12-04"
     },
     "a_225m3qwh": {
       "id": "a_225m3qwh",
@@ -7327,6 +7588,16 @@
       "title": "Start ABCD work for Jason",
       "from": "2026-11-09",
       "to": "2026-12-01"
+    },
+    "a_3yl2evha": {
+      "id": "a_3yl2evha",
+      "at": "2026-12-04T00:05:55.500Z",
+      "src": "chat",
+      "type": "add",
+      "ref": "t_oirax754",
+      "title": "Send along WPPSI report",
+      "from": null,
+      "to": "2026-12-04"
     },
     "a_3z2tblkf": {
       "id": "a_3z2tblkf",
@@ -7818,6 +8089,16 @@
       "from": null,
       "to": "2026-11-04"
     },
+    "a_cygi6kv7": {
+      "id": "a_cygi6kv7",
+      "at": "2026-12-04T00:05:55.087Z",
+      "src": "chat",
+      "type": "edit",
+      "ref": "t_951h4ng2",
+      "title": "Email Eva and Lauren Alloy about the TUBRIC position",
+      "from": null,
+      "to": "notes"
+    },
     "a_d1537h86": {
       "id": "a_d1537h86",
       "at": "2026-10-22T16:25:30.218Z",
@@ -7877,6 +8158,16 @@
       "title": "ABCD review meeting",
       "from": null,
       "to": "due,notes"
+    },
+    "a_dzc647c1": {
+      "id": "a_dzc647c1",
+      "at": "2026-12-04T00:05:56.012Z",
+      "src": "chat",
+      "type": "add",
+      "ref": "t_d39s0fl7",
+      "title": "Virtual school task with Teij",
+      "from": null,
+      "to": null
     },
     "a_ebnlbqdq": {
       "id": "a_ebnlbqdq",
@@ -7965,6 +8256,16 @@
       "type": "done",
       "ref": "t_qu7ix4eb",
       "title": "PSC: reach out to set up a call for Wednesday",
+      "from": null,
+      "to": null
+    },
+    "a_gtb6slnn": {
+      "id": "a_gtb6slnn",
+      "at": "2026-12-04T00:05:55.843Z",
+      "src": "chat",
+      "type": "add",
+      "ref": "t_90xk937v",
+      "title": "Make social motivation task for Chloe",
       "from": null,
       "to": null
     },
@@ -8158,6 +8459,26 @@
       "from": null,
       "to": null
     },
+    "a_kmihobqm": {
+      "id": "a_kmihobqm",
+      "at": "2026-12-04T00:05:55.329Z",
+      "src": "chat",
+      "type": "add",
+      "ref": "t_l9sc2fp2",
+      "title": "Email DTI draft",
+      "from": null,
+      "to": "2026-12-04"
+    },
+    "a_lfiesrkh": {
+      "id": "a_lfiesrkh",
+      "at": "2026-12-04T00:05:55.928Z",
+      "src": "chat",
+      "type": "add",
+      "ref": "t_fc21k4yj",
+      "title": "Work on Chloe project",
+      "from": null,
+      "to": null
+    },
     "a_liiye4wn": {
       "id": "a_liiye4wn",
       "at": "2026-10-21T05:14:50.635Z",
@@ -8228,6 +8549,16 @@
       "from": null,
       "to": "2026-10-31"
     },
+    "a_o8nd64ei": {
+      "id": "a_o8nd64ei",
+      "at": "2026-12-04T00:05:55.243Z",
+      "src": "chat",
+      "type": "add",
+      "ref": "t_8u9qp5ty",
+      "title": "Send Ryan TUBRIC stuff",
+      "from": null,
+      "to": "2026-12-04"
+    },
     "a_ofcbwo5q": {
       "id": "a_ofcbwo5q",
       "at": "2026-10-27T13:28:47.618Z",
@@ -8257,6 +8588,16 @@
       "title": "Sent session reminder texts",
       "from": null,
       "to": null
+    },
+    "a_oujywk1d": {
+      "id": "a_oujywk1d",
+      "at": "2026-12-04T00:05:55.757Z",
+      "src": "chat",
+      "type": "add",
+      "ref": "t_2uhe0jez",
+      "title": "Make sure class registration is good",
+      "from": null,
+      "to": "2026-12-09"
     },
     "a_pgf62yte": {
       "id": "a_pgf62yte",
@@ -8688,6 +9029,16 @@
       "from": null,
       "to": null
     },
+    "a_wcflylkg": {
+      "id": "a_wcflylkg",
+      "at": "2026-12-04T00:05:55.413Z",
+      "src": "chat",
+      "type": "add",
+      "ref": "t_jnyyqrsk",
+      "title": "Finish the two ADIS packet uploads",
+      "from": null,
+      "to": "2026-12-04"
+    },
     "a_wd5sqoul": {
       "id": "a_wd5sqoul",
       "at": "2026-10-27T13:28:48.166Z",
@@ -8698,6 +9049,16 @@
       "from": null,
       "to": "2026-10-26"
     },
+    "a_wg32zh24": {
+      "id": "a_wg32zh24",
+      "at": "2026-12-04T00:05:55.016Z",
+      "src": "chat",
+      "type": "move",
+      "ref": "t_951h4ng2",
+      "title": "Email Eva and Lauren Alloy about the TUBRIC position",
+      "from": "2026-11-17",
+      "to": "2027-01-11"
+    },
     "a_wi9rnlxn": {
       "id": "a_wi9rnlxn",
       "at": "2026-10-30T22:12:44.832Z",
@@ -8707,6 +9068,16 @@
       "title": "RSA: analyses fix",
       "from": null,
       "to": "2026-10-30"
+    },
+    "a_wj7r6xba": {
+      "id": "a_wj7r6xba",
+      "at": "2026-12-04T00:05:55.158Z",
+      "src": "chat",
+      "type": "done",
+      "ref": "t_6l3rwhoz",
+      "title": "Register for classes",
+      "from": null,
+      "to": null
     },
     "a_wqxzii3i": {
       "id": "a_wqxzii3i",
