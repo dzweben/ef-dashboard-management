@@ -23,16 +23,15 @@
     "capOverrides": {}
   },
   "brief": {
-    "at": "2026-12-04T01:59:40.826Z",
-    "headline": "1 thing today.",
+    "at": "2026-12-04T13:58:48.571Z",
+    "headline": "7 things today.",
     "lines": [
-      "CHORES // TUBRIC LinkedIn post. Most overdue: TUBRIC LinkedIn post (24d since last).",
-      "TOMORROW // Fri 12/4: Email DTI draft · Email Suzie from Ballentine · Finish the two ADIS packet uploads · Send along WPPSI report · +2 more",
-      "DONE // 1 today"
+      "CHORES // TUBRIC LinkedIn post. Most overdue: TUBRIC LinkedIn post (25d since last).",
+      "TOMORROW // Sat 12/5: nothing on the list yet"
     ],
     "asks": [
-      "Anything coming up for Undergrad?",
-      "Anything coming up for Grad roles?"
+      "Anything coming up for EF?",
+      "Anything coming up for Meetings?"
     ],
     "focus": []
   },
@@ -40,8 +39,8 @@
     "active": false
   },
   "sync": {
-    "lastClaudeSync": "2026-12-04T01:59:39.371Z",
-    "lastActivitySeen": "2026-12-04T01:59:39.371Z"
+    "lastClaudeSync": "2026-12-04T13:58:46.832Z",
+    "lastActivitySeen": "2026-12-04T13:58:46.832Z"
   },
   "cats": {
     "admin": {
