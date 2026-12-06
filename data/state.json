@@ -23,12 +23,11 @@
     "capOverrides": {}
   },
   "brief": {
-    "at": "2026-12-06T06:38:00.758Z",
+    "at": "2026-12-06T06:38:12.965Z",
     "headline": "7 things today.",
     "lines": [
       "CHORES // TUBRIC LinkedIn post · Clean first floor · Laundry · Water plants. Most overdue: TUBRIC LinkedIn post (27d since last).",
-      "TOMORROW // Mon 12/7: nothing on the list yet",
-      "DONE // 1 today"
+      "TOMORROW // Mon 12/7: nothing on the list yet"
     ],
     "asks": [
       "Dev projects: nothing open and quiet for 3+ weeks. Still active, or archive it?",
@@ -4347,8 +4346,8 @@
       "moved": 0,
       "win": false,
       "created": "2026-12-04T00:05:55.329Z",
-      "updated": "2026-12-06T06:38:00.593Z",
-      "doneAt": "2026-12-06T06:38:00.593Z",
+      "updated": "2026-12-06T06:38:12.815Z",
+      "doneAt": "2026-12-05T16:00:00.000Z",
       "src": "chat"
     },
     "t_lg3wleia": {
@@ -7999,6 +7998,16 @@
       "from": null,
       "to": "2026-10-30"
     },
+    "a_ciwlylrq": {
+      "id": "a_ciwlylrq",
+      "at": "2026-12-06T06:38:12.747Z",
+      "src": "chat",
+      "type": "undone",
+      "ref": "t_l9sc2fp2",
+      "title": "Email DTI draft",
+      "from": null,
+      "to": null
+    },
     "a_cr74f46z": {
       "id": "a_cr74f46z",
       "at": "2026-10-31T18:40:11.691Z",
@@ -8196,6 +8205,16 @@
       "type": "done",
       "ref": "t_3e4d9blz",
       "title": "Department AI presentation",
+      "from": null,
+      "to": null
+    },
+    "a_gw9l1mwc": {
+      "id": "a_gw9l1mwc",
+      "at": "2026-12-06T06:38:12.815Z",
+      "src": "chat",
+      "type": "done",
+      "ref": "t_l9sc2fp2",
+      "title": "Email DTI draft",
       "from": null,
       "to": null
     },
