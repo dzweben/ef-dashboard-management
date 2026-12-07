@@ -23,15 +23,15 @@
     "capOverrides": {}
   },
   "brief": {
-    "at": "2026-12-07T01:59:45.744Z",
+    "at": "2026-12-07T13:58:38.672Z",
     "headline": "7 things today.",
     "lines": [
-      "CHORES // TUBRIC LinkedIn post · Clean first floor · Laundry · Water plants. Most overdue: TUBRIC LinkedIn post (27d since last).",
-      "TOMORROW // Mon 12/7: nothing on the list yet"
+      "CHORES // TUBRIC LinkedIn post · Clean first floor · Laundry · Water plants · +1 more. Most overdue: TUBRIC LinkedIn post (28d since last).",
+      "TOMORROW // Tue 12/8: nothing on the list yet"
     ],
     "asks": [
-      "Dev projects: nothing open and quiet for 3+ weeks. Still active, or archive it?",
-      "LEARN: nothing open and quiet for 3+ weeks. Still active, or archive it?"
+      "Fun: nothing open and quiet for 3+ weeks. Still active, or archive it?",
+      "Anything coming up for Undergrad?"
     ],
     "focus": []
   },
@@ -39,8 +39,8 @@
     "active": false
   },
   "sync": {
-    "lastClaudeSync": "2026-12-07T01:59:43.968Z",
-    "lastActivitySeen": "2026-12-07T01:59:43.968Z"
+    "lastClaudeSync": "2026-12-07T13:58:36.697Z",
+    "lastActivitySeen": "2026-12-07T13:58:36.697Z"
   },
   "cats": {
     "admin": {
@@ -8048,16 +8048,6 @@
       "from": null,
       "to": "notes"
     },
-    "a_d1537h86": {
-      "id": "a_d1537h86",
-      "at": "2026-10-22T16:25:30.218Z",
-      "src": "chat",
-      "type": "edit",
-      "ref": "p_ocd",
-      "title": "OCD presentation",
-      "from": null,
-      "to": "status"
-    },
     "a_d8apk0mo": {
       "id": "a_d8apk0mo",
       "at": "2026-11-10T05:20:17.009Z",
@@ -8575,16 +8565,6 @@
       "type": "done",
       "ref": "t_73aal7su",
       "title": "DTI write-up",
-      "from": null,
-      "to": null
-    },
-    "a_qs6lkwnp": {
-      "id": "a_qs6lkwnp",
-      "at": "2026-10-22T16:25:17.085Z",
-      "src": "chat",
-      "type": "done",
-      "ref": "t_ocdpresent",
-      "title": "OCD presentation in CBT",
       "from": null,
       "to": null
     },
