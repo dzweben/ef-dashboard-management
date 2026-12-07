@@ -23,10 +23,10 @@
     "capOverrides": {}
   },
   "brief": {
-    "at": "2026-12-07T13:58:38.672Z",
-    "headline": "7 things today.",
+    "at": "2026-12-07T21:41:31.808Z",
+    "headline": "8 things today.",
     "lines": [
-      "CHORES // TUBRIC LinkedIn post · Clean first floor · Laundry · Water plants · +1 more. Most overdue: TUBRIC LinkedIn post (28d since last).",
+      "CHORES // Clean first floor · Laundry. Most overdue: Clean first floor (8d since last).",
       "TOMORROW // Tue 12/8: nothing on the list yet"
     ],
     "asks": [
@@ -39,8 +39,8 @@
     "active": false
   },
   "sync": {
-    "lastClaudeSync": "2026-12-07T13:58:36.697Z",
-    "lastActivitySeen": "2026-12-07T13:58:36.697Z"
+    "lastClaudeSync": "2026-12-07T21:41:29.696Z",
+    "lastActivitySeen": "2026-12-07T21:41:29.696Z"
   },
   "cats": {
     "admin": {
@@ -6809,6 +6809,30 @@
       "doneAt": "2026-08-30T17:00:00.000Z",
       "src": "import"
     },
+    "t_y815sy6f": {
+      "id": "t_y815sy6f",
+      "title": "Send HC survey",
+      "cat": "inbox",
+      "status": "todo",
+      "due": null,
+      "time": null,
+      "plan": "2026-12-07",
+      "est": null,
+      "spent": 0,
+      "blocks": [],
+      "project": null,
+      "prio": 1,
+      "kind": "task",
+      "notes": "",
+      "subs": [],
+      "triage": false,
+      "moved": 0,
+      "win": false,
+      "created": "2026-12-07T21:41:31.347Z",
+      "updated": "2026-12-07T21:41:31.347Z",
+      "doneAt": null,
+      "src": "chat"
+    },
     "t_y8rk4oy1": {
       "id": "t_y8rk4oy1",
       "title": "RA tutorial",
@@ -7248,7 +7272,7 @@
       "cat": "home",
       "every": 7,
       "perDay": 1,
-      "last": "2026-11-30",
+      "last": "2026-12-07",
       "start": null,
       "log": [
         "2026-09-20",
@@ -7256,13 +7280,14 @@
         "2026-10-15",
         "2026-10-25",
         "2026-11-12",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
       "min": 5,
       "active": true,
       "notes": "",
       "created": "2026-10-05T04:00:00.000Z",
-      "updated": "2026-11-30T20:17:45.285Z"
+      "updated": "2026-12-07T21:41:31.542Z"
     },
     "c_k6mbnv2u": {
       "id": "c_k6mbnv2u",
@@ -7270,20 +7295,21 @@
       "cat": "tubric",
       "every": 7,
       "perDay": 1,
-      "last": "2026-11-09",
+      "last": "2026-12-07",
       "start": null,
       "log": [
         "2026-10-05",
         "2026-10-23",
         "2026-10-31",
         "2026-11-01",
-        "2026-11-09"
+        "2026-11-09",
+        "2026-12-07"
       ],
       "min": 5,
       "active": true,
       "notes": "",
       "created": "2026-10-05T16:28:10.441Z",
-      "updated": "2026-11-10T05:20:15.747Z"
+      "updated": "2026-12-07T21:41:31.632Z"
     },
     "c_laundry": {
       "id": "c_laundry",
@@ -7315,19 +7341,20 @@
       "cat": "home",
       "every": 7,
       "perDay": 1,
-      "last": "2026-11-29",
+      "last": "2026-12-07",
       "start": null,
       "log": [
         "2026-10-11",
         "2026-10-24",
         "2026-11-06",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-12-07"
       ],
       "min": 5,
       "active": true,
       "notes": "",
       "created": "2026-10-05T04:00:00.000Z",
-      "updated": "2026-11-30T00:58:02.964Z"
+      "updated": "2026-12-07T21:41:31.441Z"
     },
     "c_ziggy": {
       "id": "c_ziggy",
@@ -7548,6 +7575,16 @@
       "from": null,
       "to": null
     },
+    "a_3dzoidxh": {
+      "id": "a_3dzoidxh",
+      "at": "2026-12-07T21:41:31.542Z",
+      "src": "chat",
+      "type": "chore",
+      "ref": "c_groceries",
+      "title": "Grocery run",
+      "from": null,
+      "to": null
+    },
     "a_3i64ntmz": {
       "id": "a_3i64ntmz",
       "at": "2026-10-26T14:57:04.546Z",
@@ -7597,6 +7634,16 @@
       "title": "PSC client: send visit reminder for Thursday's session",
       "from": null,
       "to": "title"
+    },
+    "a_42sk732i": {
+      "id": "a_42sk732i",
+      "at": "2026-12-07T21:41:31.441Z",
+      "src": "chat",
+      "type": "chore",
+      "ref": "c_plants",
+      "title": "Water plants",
+      "from": null,
+      "to": null
     },
     "a_44ud5zca": {
       "id": "a_44ud5zca",
@@ -8065,6 +8112,16 @@
       "type": "done",
       "ref": "t_zzchdeop",
       "title": "Laundry: the rest",
+      "from": null,
+      "to": null
+    },
+    "a_djoia5vb": {
+      "id": "a_djoia5vb",
+      "at": "2026-12-07T21:41:31.632Z",
+      "src": "chat",
+      "type": "chore",
+      "ref": "c_k6mbnv2u",
+      "title": "TUBRIC LinkedIn post",
       "from": null,
       "to": null
     },
@@ -8817,6 +8874,16 @@
       "title": "Cancel Monday's appointment",
       "from": null,
       "to": "2026-10-31"
+    },
+    "a_vdd0947f": {
+      "id": "a_vdd0947f",
+      "at": "2026-12-07T21:41:31.347Z",
+      "src": "chat",
+      "type": "add",
+      "ref": "t_y815sy6f",
+      "title": "Send HC survey",
+      "from": null,
+      "to": "2026-12-07"
     },
     "a_viyipd62": {
       "id": "a_viyipd62",
