@@ -23,11 +23,12 @@
     "capOverrides": {}
   },
   "brief": {
-    "at": "2026-12-07T21:41:40.359Z",
-    "headline": "9 things today.",
+    "at": "2026-12-07T21:43:55.564Z",
+    "headline": "8 things today.",
     "lines": [
       "CHORES // Clean first floor. Most overdue: Clean first floor (8d since last).",
-      "TOMORROW // Tue 12/8: nothing on the list yet"
+      "TOMORROW // Tue 12/8: nothing on the list yet",
+      "DONE // 1 today"
     ],
     "asks": [
       "Fun: nothing open and quiet for 3+ weeks. Still active, or archive it?",
@@ -39,8 +40,8 @@
     "active": false
   },
   "sync": {
-    "lastClaudeSync": "2026-12-07T21:41:29.696Z",
-    "lastActivitySeen": "2026-12-07T21:41:29.696Z"
+    "lastClaudeSync": "2026-12-07T21:43:53.977Z",
+    "lastActivitySeen": "2026-12-07T21:43:53.977Z"
   },
   "cats": {
     "admin": {
@@ -5290,7 +5291,7 @@
       "id": "t_p3jb0a50",
       "title": "Work on NCVS",
       "cat": "manuscripts",
-      "status": "todo",
+      "status": "done",
       "due": null,
       "time": null,
       "plan": "2026-12-04",
@@ -5306,8 +5307,8 @@
       "moved": 0,
       "win": false,
       "created": "2026-12-04T00:05:55.584Z",
-      "updated": "2026-12-04T00:05:55.584Z",
-      "doneAt": null,
+      "updated": "2026-12-07T21:43:55.381Z",
+      "doneAt": "2026-12-07T21:43:55.381Z",
       "src": "chat"
     },
     "t_pj82uec1": {
@@ -9119,6 +9120,16 @@
       "title": "Convert a client's ROM",
       "from": null,
       "to": "title"
+    },
+    "a_zadphvjf": {
+      "id": "a_zadphvjf",
+      "at": "2026-12-07T21:43:55.381Z",
+      "src": "chat",
+      "type": "done",
+      "ref": "t_p3jb0a50",
+      "title": "Work on NCVS",
+      "from": null,
+      "to": null
     },
     "a_zbavd9xn": {
       "id": "a_zbavd9xn",
