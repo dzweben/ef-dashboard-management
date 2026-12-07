@@ -23,10 +23,10 @@
     "capOverrides": {}
   },
   "brief": {
-    "at": "2026-12-07T21:41:31.808Z",
-    "headline": "8 things today.",
+    "at": "2026-12-07T21:41:40.359Z",
+    "headline": "9 things today.",
     "lines": [
-      "CHORES // Clean first floor · Laundry. Most overdue: Clean first floor (8d since last).",
+      "CHORES // Clean first floor. Most overdue: Clean first floor (8d since last).",
       "TOMORROW // Tue 12/8: nothing on the list yet"
     ],
     "asks": [
@@ -3146,6 +3146,30 @@
       "created": "2026-10-13T16:25:11.762Z",
       "updated": "2026-10-17T01:11:49.998Z",
       "doneAt": "2026-10-17T01:11:49.998Z",
+      "src": "chat"
+    },
+    "t_eivieir8": {
+      "id": "t_eivieir8",
+      "title": "Laundry: another load",
+      "cat": "home",
+      "status": "todo",
+      "due": null,
+      "time": null,
+      "plan": "2026-12-07",
+      "est": null,
+      "spent": 0,
+      "blocks": [],
+      "project": null,
+      "prio": 1,
+      "kind": "task",
+      "notes": "",
+      "subs": [],
+      "triage": false,
+      "moved": 0,
+      "win": false,
+      "created": "2026-12-07T21:41:40.178Z",
+      "updated": "2026-12-07T21:41:40.178Z",
+      "doneAt": null,
       "src": "chat"
     },
     "t_elg4mzeb": {
@@ -7317,7 +7341,7 @@
       "cat": "home",
       "every": 7,
       "perDay": 1,
-      "last": "2026-11-29",
+      "last": "2026-12-07",
       "start": null,
       "log": [
         "2026-08-29",
@@ -7327,13 +7351,14 @@
         "2026-10-26",
         "2026-11-03",
         "2026-11-18",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-12-07"
       ],
       "min": 5,
       "active": true,
       "notes": "",
       "created": "2026-10-05T04:00:00.000Z",
-      "updated": "2026-11-30T00:52:48.326Z"
+      "updated": "2026-12-07T21:41:40.075Z"
     },
     "c_plants": {
       "id": "c_plants",
@@ -8175,6 +8200,16 @@
       "from": null,
       "to": "2026-11-12"
     },
+    "a_et4zf47w": {
+      "id": "a_et4zf47w",
+      "at": "2026-12-07T21:41:40.075Z",
+      "src": "chat",
+      "type": "chore",
+      "ref": "c_laundry",
+      "title": "Laundry",
+      "from": null,
+      "to": null
+    },
     "a_eyi5vyry": {
       "id": "a_eyi5vyry",
       "at": "2026-10-28T13:44:35.976Z",
@@ -8474,6 +8509,16 @@
       "title": "PSC client: reschedule Monday's session to Thursday",
       "from": null,
       "to": "title"
+    },
+    "a_nykcwmq1": {
+      "id": "a_nykcwmq1",
+      "at": "2026-12-07T21:41:40.178Z",
+      "src": "chat",
+      "type": "add",
+      "ref": "t_eivieir8",
+      "title": "Laundry: another load",
+      "from": null,
+      "to": "2026-12-07"
     },
     "a_o36flsue": {
       "id": "a_o36flsue",
