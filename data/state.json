@@ -23,12 +23,12 @@
     "capOverrides": {}
   },
   "brief": {
-    "at": "2026-12-08T01:59:44.086Z",
-    "headline": "8 things today.",
+    "at": "2026-12-08T02:46:16.451Z",
+    "headline": "7 things today.",
     "lines": [
       "CHORES // Clean first floor. Most overdue: Clean first floor (8d since last).",
       "TOMORROW // Tue 12/8: nothing on the list yet",
-      "DONE // 1 today"
+      "DONE // 2 today"
     ],
     "asks": [
       "Fun: nothing open and quiet for 3+ weeks. Still active, or archive it?",
@@ -40,8 +40,8 @@
     "active": false
   },
   "sync": {
-    "lastClaudeSync": "2026-12-08T01:59:42.463Z",
-    "lastActivitySeen": "2026-12-08T01:59:42.463Z"
+    "lastClaudeSync": "2026-12-08T02:46:14.503Z",
+    "lastActivitySeen": "2026-12-08T02:46:14.503Z"
   },
   "cats": {
     "admin": {
@@ -4739,7 +4739,7 @@
       "id": "t_nfdcg59b",
       "title": "Email Suzie from Ballentine",
       "cat": "admin",
-      "status": "todo",
+      "status": "done",
       "due": null,
       "time": null,
       "plan": "2026-12-04",
@@ -4755,8 +4755,8 @@
       "moved": 0,
       "win": false,
       "created": "2026-12-04T00:05:55.670Z",
-      "updated": "2026-12-04T00:05:55.670Z",
-      "doneAt": null,
+      "updated": "2026-12-08T02:46:16.179Z",
+      "doneAt": "2026-12-08T02:46:16.179Z",
       "src": "chat"
     },
     "t_no5bw3we": {
@@ -9090,6 +9090,16 @@
       "title": "Switch bill payments to Capital One / Check Chase for other bills to switch",
       "from": null,
       "to": "added"
+    },
+    "a_xw1ywd4m": {
+      "id": "a_xw1ywd4m",
+      "at": "2026-12-08T02:46:16.179Z",
+      "src": "chat",
+      "type": "done",
+      "ref": "t_nfdcg59b",
+      "title": "Email Suzie from Ballentine",
+      "from": null,
+      "to": null
     },
     "a_y3gydggv": {
       "id": "a_y3gydggv",
