@@ -23,16 +23,15 @@
     "capOverrides": {}
   },
   "brief": {
-    "at": "2026-12-08T02:46:16.451Z",
+    "at": "2026-12-08T13:58:31.607Z",
     "headline": "7 things today.",
     "lines": [
-      "CHORES // Clean first floor. Most overdue: Clean first floor (8d since last).",
-      "TOMORROW // Tue 12/8: nothing on the list yet",
-      "DONE // 2 today"
+      "CHORES // Clean first floor. Most overdue: Clean first floor (9d since last).",
+      "TOMORROW // Wed 12/9: Make sure class registration is good"
     ],
     "asks": [
-      "Fun: nothing open and quiet for 3+ weeks. Still active, or archive it?",
-      "Anything coming up for Undergrad?"
+      "Anything coming up for Grad roles?",
+      "Anything coming up for EF?"
     ],
     "focus": []
   },
@@ -40,8 +39,8 @@
     "active": false
   },
   "sync": {
-    "lastClaudeSync": "2026-12-08T02:46:14.503Z",
-    "lastActivitySeen": "2026-12-08T02:46:14.503Z"
+    "lastClaudeSync": "2026-12-08T13:58:29.636Z",
+    "lastActivitySeen": "2026-12-08T13:58:29.636Z"
   },
   "cats": {
     "admin": {
