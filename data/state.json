@@ -23,15 +23,15 @@
     "capOverrides": {}
   },
   "brief": {
-    "at": "2026-12-09T01:59:37.617Z",
-    "headline": "7 things today.",
+    "at": "2026-12-09T13:58:29.783Z",
+    "headline": "8 things today.",
     "lines": [
-      "CHORES // Clean first floor. Most overdue: Clean first floor (9d since last).",
-      "TOMORROW // Wed 12/9: Make sure class registration is good"
+      "CHORES // Clean first floor. Most overdue: Clean first floor (10d since last).",
+      "TOMORROW // Thu 12/10: nothing on the list yet"
     ],
     "asks": [
-      "Anything coming up for Grad roles?",
-      "Anything coming up for EF?"
+      "Anything coming up for Meetings?",
+      "Anything coming up for Ziggy?"
     ],
     "focus": []
   },
@@ -39,8 +39,8 @@
     "active": false
   },
   "sync": {
-    "lastClaudeSync": "2026-12-09T01:59:34.545Z",
-    "lastActivitySeen": "2026-12-09T01:59:34.545Z"
+    "lastClaudeSync": "2026-12-09T13:58:27.631Z",
+    "lastActivitySeen": "2026-12-09T13:58:27.631Z"
   },
   "cats": {
     "admin": {
