@@ -23,15 +23,15 @@
     "capOverrides": {}
   },
   "brief": {
-    "at": "2026-12-10T01:59:36.680Z",
-    "headline": "8 things today.",
+    "at": "2026-12-10T12:24:16.929Z",
+    "headline": "6 things today.",
     "lines": [
-      "CHORES // Clean first floor. Most overdue: Clean first floor (10d since last).",
-      "TOMORROW // Thu 12/10: nothing on the list yet"
+      "CHORES // Clean first floor. Most overdue: Clean first floor (11d since last).",
+      "TOMORROW // Fri 12/11: nothing on the list yet"
     ],
     "asks": [
-      "Anything coming up for Meetings?",
-      "Anything coming up for Ziggy?"
+      "Anything coming up for coursework?",
+      "Dev projects: nothing open and quiet for 3+ weeks. Still active, or archive it?"
     ],
     "focus": []
   },
@@ -39,8 +39,8 @@
     "active": false
   },
   "sync": {
-    "lastClaudeSync": "2026-12-10T01:59:34.958Z",
-    "lastActivitySeen": "2026-12-10T01:59:34.958Z"
+    "lastClaudeSync": "2026-12-10T12:24:11.361Z",
+    "lastActivitySeen": "2026-12-10T12:24:11.361Z"
   },
   "cats": {
     "admin": {
@@ -3152,7 +3152,7 @@
       "id": "t_eivieir8",
       "title": "Laundry: another load",
       "cat": "home",
-      "status": "todo",
+      "status": "done",
       "due": null,
       "time": null,
       "plan": "2026-12-07",
@@ -3168,8 +3168,8 @@
       "moved": 0,
       "win": false,
       "created": "2026-12-07T21:41:40.178Z",
-      "updated": "2026-12-07T21:41:40.178Z",
-      "doneAt": null,
+      "updated": "2026-12-10T12:24:16.582Z",
+      "doneAt": "2026-12-09T16:00:00.000Z",
       "src": "chat"
     },
     "t_elg4mzeb": {
@@ -5170,7 +5170,7 @@
       "id": "t_oirax754",
       "title": "Send along WPPSI report",
       "cat": "psc",
-      "status": "todo",
+      "status": "done",
       "due": null,
       "time": null,
       "plan": "2026-12-04",
@@ -5186,8 +5186,8 @@
       "moved": 0,
       "win": false,
       "created": "2026-12-04T00:05:55.500Z",
-      "updated": "2026-12-04T00:05:55.500Z",
-      "doneAt": null,
+      "updated": "2026-12-10T12:24:16.680Z",
+      "doneAt": "2026-12-09T16:00:00.000Z",
       "src": "chat"
     },
     "t_on561py9": {
@@ -7840,6 +7840,16 @@
       "from": null,
       "to": "2026-11-05"
     },
+    "a_8pc0vs8k": {
+      "id": "a_8pc0vs8k",
+      "at": "2026-12-10T12:24:16.680Z",
+      "src": "chat",
+      "type": "done",
+      "ref": "t_oirax754",
+      "title": "Send along WPPSI report",
+      "from": null,
+      "to": null
+    },
     "a_95gcmzjs": {
       "id": "a_95gcmzjs",
       "at": "2026-11-07T05:38:06.206Z",
@@ -8749,6 +8759,16 @@
       "title": "Finished all client rescheduling",
       "from": null,
       "to": "2026-11-05"
+    },
+    "a_t62ec8jj": {
+      "id": "a_t62ec8jj",
+      "at": "2026-12-10T12:24:16.582Z",
+      "src": "chat",
+      "type": "done",
+      "ref": "t_eivieir8",
+      "title": "Laundry: another load",
+      "from": null,
+      "to": null
     },
     "a_t8ahljwf": {
       "id": "a_t8ahljwf",
