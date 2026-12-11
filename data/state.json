@@ -23,15 +23,15 @@
     "capOverrides": {}
   },
   "brief": {
-    "at": "2026-12-11T02:18:50.880Z",
-    "headline": "5 things today.",
+    "at": "2026-12-11T13:58:36.014Z",
+    "headline": "7 things today.",
     "lines": [
-      "CHORES // Clean first floor. Most overdue: Clean first floor (11d since last).",
-      "TOMORROW // Fri 12/11: Send client survey · Send HC survey"
+      "CHORES // Clean first floor. Most overdue: Clean first floor (12d since last).",
+      "TOMORROW // Sat 12/12: nothing on the list yet"
     ],
     "asks": [
-      "Anything coming up for coursework?",
-      "Dev projects: nothing open and quiet for 3+ weeks. Still active, or archive it?"
+      "LEARN: nothing open and quiet for 3+ weeks. Still active, or archive it?",
+      "Fun: nothing open and quiet for 3+ weeks. Still active, or archive it?"
     ],
     "focus": []
   },
@@ -39,8 +39,8 @@
     "active": false
   },
   "sync": {
-    "lastClaudeSync": "2026-12-11T02:18:03.885Z",
-    "lastActivitySeen": "2026-12-11T02:18:03.885Z"
+    "lastClaudeSync": "2026-12-11T13:58:33.860Z",
+    "lastActivitySeen": "2026-12-11T13:58:33.860Z"
   },
   "cats": {
     "admin": {
@@ -7634,16 +7634,6 @@
       "from": null,
       "to": null
     },
-    "a_3i64ntmz": {
-      "id": "a_3i64ntmz",
-      "at": "2026-10-26T14:57:04.546Z",
-      "src": "chat",
-      "type": "done",
-      "ref": "t_cdhxbtfb",
-      "title": "AI pres: build slides + plan, send out",
-      "from": null,
-      "to": null
-    },
     "a_3n258xjj": {
       "id": "a_3n258xjj",
       "at": "2026-10-31T05:25:14.406Z",
@@ -7721,16 +7711,6 @@
       "type": "done",
       "ref": "t_kyc9nn75",
       "title": "Titanium planning",
-      "from": null,
-      "to": null
-    },
-    "a_4oi91txq": {
-      "id": "a_4oi91txq",
-      "at": "2026-10-26T14:57:03.779Z",
-      "src": "chat",
-      "type": "done",
-      "ref": "t_hats3lws",
-      "title": "TUBRIC LinkedIn post",
       "from": null,
       "to": null
     },
@@ -7974,16 +7954,6 @@
       "from": null,
       "to": "title"
     },
-    "a_asy3k7ss": {
-      "id": "a_asy3k7ss",
-      "at": "2026-10-26T14:57:04.683Z",
-      "src": "chat",
-      "type": "edit",
-      "ref": "t_rc0owh8i",
-      "title": "Rerun PPI for Teij email",
-      "from": null,
-      "to": "plan,notes"
-    },
     "a_awo2yegh": {
       "id": "a_awo2yegh",
       "at": "2026-11-12T04:29:14.271Z",
@@ -8113,16 +8083,6 @@
       "title": "Grocery run",
       "from": null,
       "to": null
-    },
-    "a_cepu52wv": {
-      "id": "a_cepu52wv",
-      "at": "2026-10-26T14:57:04.183Z",
-      "src": "chat",
-      "type": "chore",
-      "ref": "c_plants",
-      "title": "Water plants",
-      "from": null,
-      "to": "2026-10-24"
     },
     "a_cfzj5rwd": {
       "id": "a_cfzj5rwd",
@@ -8734,16 +8694,6 @@
       "from": null,
       "to": null
     },
-    "a_r05kmpao": {
-      "id": "a_r05kmpao",
-      "at": "2026-10-26T14:57:04.410Z",
-      "src": "chat",
-      "type": "chore",
-      "ref": "c_groceries",
-      "title": "Grocery run",
-      "from": null,
-      "to": "2026-10-25"
-    },
     "a_r9dwe72v": {
       "id": "a_r9dwe72v",
       "at": "2026-11-30T00:52:48.587Z",
@@ -8934,16 +8884,6 @@
       "from": null,
       "to": null
     },
-    "a_uvu4jepb": {
-      "id": "a_uvu4jepb",
-      "at": "2026-10-26T14:57:03.919Z",
-      "src": "chat",
-      "type": "done",
-      "ref": "t_8khp74co",
-      "title": "TUBRIC LinkedIn post #2",
-      "from": null,
-      "to": null
-    },
     "a_v1y6udwo": {
       "id": "a_v1y6udwo",
       "at": "2026-11-12T17:56:16.393Z",
@@ -9003,16 +8943,6 @@
       "title": "Send HC survey",
       "from": null,
       "to": "2026-12-07"
-    },
-    "a_viyipd62": {
-      "id": "a_viyipd62",
-      "at": "2026-10-26T14:57:04.054Z",
-      "src": "chat",
-      "type": "chore",
-      "ref": "c_k6mbnv2u",
-      "title": "TUBRIC LinkedIn post",
-      "from": null,
-      "to": "2026-10-23"
     },
     "a_w9yj23pd": {
       "id": "a_w9yj23pd",
