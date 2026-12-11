@@ -23,8 +23,8 @@
     "capOverrides": {}
   },
   "brief": {
-    "at": "2026-12-11T01:59:31.130Z",
-    "headline": "6 things today.",
+    "at": "2026-12-11T02:18:05.562Z",
+    "headline": "5 things today.",
     "lines": [
       "CHORES // Clean first floor. Most overdue: Clean first floor (11d since last).",
       "TOMORROW // Fri 12/11: nothing on the list yet"
@@ -39,8 +39,8 @@
     "active": false
   },
   "sync": {
-    "lastClaudeSync": "2026-12-11T01:59:29.090Z",
-    "lastActivitySeen": "2026-12-11T01:59:29.090Z"
+    "lastClaudeSync": "2026-12-11T02:18:03.885Z",
+    "lastActivitySeen": "2026-12-11T02:18:03.885Z"
   },
   "cats": {
     "admin": {
@@ -6837,7 +6837,7 @@
       "id": "t_y815sy6f",
       "title": "Send HC survey",
       "cat": "inbox",
-      "status": "todo",
+      "status": "dropped",
       "due": null,
       "time": null,
       "plan": "2026-12-07",
@@ -6853,7 +6853,7 @@
       "moved": 0,
       "win": false,
       "created": "2026-12-07T21:41:31.347Z",
-      "updated": "2026-12-07T21:41:31.347Z",
+      "updated": "2026-12-11T02:18:05.376Z",
       "doneAt": null,
       "src": "chat"
     },
@@ -8999,6 +8999,16 @@
       "title": "Email Eva and Lauren Alloy about the TUBRIC position",
       "from": "2026-11-17",
       "to": "2027-01-11"
+    },
+    "a_whvmcs9z": {
+      "id": "a_whvmcs9z",
+      "at": "2026-12-11T02:18:05.376Z",
+      "src": "chat",
+      "type": "drop",
+      "ref": "t_y815sy6f",
+      "title": "Send HC survey",
+      "from": null,
+      "to": null
     },
     "a_wi9rnlxn": {
       "id": "a_wi9rnlxn",
