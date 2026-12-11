@@ -23,11 +23,11 @@
     "capOverrides": {}
   },
   "brief": {
-    "at": "2026-12-11T02:18:05.562Z",
+    "at": "2026-12-11T02:18:50.880Z",
     "headline": "5 things today.",
     "lines": [
       "CHORES // Clean first floor. Most overdue: Clean first floor (11d since last).",
-      "TOMORROW // Fri 12/11: nothing on the list yet"
+      "TOMORROW // Fri 12/11: Send client survey · Send HC survey"
     ],
     "asks": [
       "Anything coming up for coursework?",
@@ -5406,6 +5406,30 @@
       "doneAt": "2026-10-31T17:31:30.979Z",
       "src": "chat"
     },
+    "t_pno7s68h": {
+      "id": "t_pno7s68h",
+      "title": "Send client survey",
+      "cat": "psc",
+      "status": "todo",
+      "due": null,
+      "time": null,
+      "plan": "2026-12-11",
+      "est": null,
+      "spent": 0,
+      "blocks": [],
+      "project": null,
+      "prio": 1,
+      "kind": "task",
+      "notes": "",
+      "subs": [],
+      "triage": false,
+      "moved": 0,
+      "win": false,
+      "created": "2026-12-11T02:18:50.677Z",
+      "updated": "2026-12-11T02:18:50.677Z",
+      "doneAt": null,
+      "src": "chat"
+    },
     "t_pwcr1u0p": {
       "id": "t_pwcr1u0p",
       "title": "To-do list overhaul (meta!)",
@@ -6837,10 +6861,10 @@
       "id": "t_y815sy6f",
       "title": "Send HC survey",
       "cat": "inbox",
-      "status": "dropped",
+      "status": "todo",
       "due": null,
       "time": null,
-      "plan": "2026-12-07",
+      "plan": "2026-12-11",
       "est": null,
       "spent": 0,
       "blocks": [],
@@ -6850,10 +6874,10 @@
       "notes": "",
       "subs": [],
       "triage": false,
-      "moved": 0,
+      "moved": 1,
       "win": false,
       "created": "2026-12-07T21:41:31.347Z",
-      "updated": "2026-12-11T02:18:05.376Z",
+      "updated": "2026-12-11T02:18:50.559Z",
       "doneAt": null,
       "src": "chat"
     },
@@ -7720,6 +7744,16 @@
       "from": null,
       "to": "2026-11-05"
     },
+    "a_5mnu1o30": {
+      "id": "a_5mnu1o30",
+      "at": "2026-12-11T02:18:50.677Z",
+      "src": "chat",
+      "type": "add",
+      "ref": "t_pno7s68h",
+      "title": "Send client survey",
+      "from": null,
+      "to": "2026-12-11"
+    },
     "a_5ngodjsd": {
       "id": "a_5ngodjsd",
       "at": "2026-11-02T14:09:11.702Z",
@@ -7810,6 +7844,16 @@
       "from": null,
       "to": null
     },
+    "a_7gyqtbb3": {
+      "id": "a_7gyqtbb3",
+      "at": "2026-12-11T02:18:50.462Z",
+      "src": "chat",
+      "type": "undone",
+      "ref": "t_y815sy6f",
+      "title": "Send HC survey",
+      "from": null,
+      "to": null
+    },
     "a_7h3078ev": {
       "id": "a_7h3078ev",
       "at": "2026-11-12T17:56:15.681Z",
@@ -7839,6 +7883,16 @@
       "title": "Closet reset",
       "from": null,
       "to": "2026-11-05"
+    },
+    "a_8ak8gd12": {
+      "id": "a_8ak8gd12",
+      "at": "2026-12-11T02:18:50.559Z",
+      "src": "chat",
+      "type": "move",
+      "ref": "t_y815sy6f",
+      "title": "Send HC survey",
+      "from": "2026-12-07",
+      "to": "2026-12-11"
     },
     "a_8pc0vs8k": {
       "id": "a_8pc0vs8k",
