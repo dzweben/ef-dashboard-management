@@ -23,15 +23,15 @@
     "capOverrides": {}
   },
   "brief": {
-    "at": "2026-12-12T01:59:49.008Z",
-    "headline": "7 things today.",
+    "at": "2026-12-12T05:34:56.526Z",
+    "headline": "6 things today.",
     "lines": [
-      "CHORES // Clean first floor. Most overdue: Clean first floor (12d since last).",
-      "TOMORROW // Sat 12/12: nothing on the list yet"
+      "CHORES // Clean first floor. Most overdue: Clean first floor (13d since last).",
+      "TOMORROW // Sun 12/13: nothing on the list yet"
     ],
     "asks": [
-      "LEARN: nothing open and quiet for 3+ weeks. Still active, or archive it?",
-      "Fun: nothing open and quiet for 3+ weeks. Still active, or archive it?"
+      "Anything coming up for Undergrad?",
+      "Anything coming up for Grad roles?"
     ],
     "focus": []
   },
@@ -39,8 +39,8 @@
     "active": false
   },
   "sync": {
-    "lastClaudeSync": "2026-12-12T01:59:47.166Z",
-    "lastActivitySeen": "2026-12-12T01:59:47.166Z"
+    "lastClaudeSync": "2026-12-12T05:34:49.107Z",
+    "lastActivitySeen": "2026-12-12T05:34:49.107Z"
   },
   "cats": {
     "admin": {
@@ -2024,7 +2024,7 @@
       "id": "t_72h9qejc",
       "title": "Switch bill payments to Capital One",
       "cat": "admin",
-      "status": "todo",
+      "status": "done",
       "due": null,
       "time": null,
       "plan": "2026-10-30",
@@ -2039,25 +2039,25 @@
         {
           "id": "s1",
           "t": "Electric bill",
-          "done": false
+          "done": true
         },
         {
           "id": "s2",
           "t": "Squarespace bill",
-          "done": false
+          "done": true
         },
         {
           "id": "s3",
           "t": "Check Chase for other bills to switch",
-          "done": false
+          "done": true
         }
       ],
       "triage": false,
       "moved": 1,
       "win": false,
       "created": "2026-10-10T15:23:12.236Z",
-      "updated": "2026-10-28T13:44:36.686Z",
-      "doneAt": null,
+      "updated": "2026-12-12T05:34:56.357Z",
+      "doneAt": "2026-12-11T16:00:00.000Z",
       "src": "chat"
     },
     "t_73aal7su": {
@@ -7794,6 +7794,16 @@
       "from": null,
       "to": null
     },
+    "a_79t3z9r3": {
+      "id": "a_79t3z9r3",
+      "at": "2026-12-12T05:34:56.357Z",
+      "src": "chat",
+      "type": "done",
+      "ref": "t_72h9qejc",
+      "title": "Switch bill payments to Capital One",
+      "from": null,
+      "to": null
+    },
     "a_7ad0ma0m": {
       "id": "a_7ad0ma0m",
       "at": "2026-11-19T17:32:03.526Z",
@@ -7923,16 +7933,6 @@
       "title": "RSA + impact analyses: big work session",
       "from": null,
       "to": "2026-11-09"
-    },
-    "a_akj30d8v": {
-      "id": "a_akj30d8v",
-      "at": "2026-10-27T13:28:48.047Z",
-      "src": "chat",
-      "type": "add",
-      "ref": "t_wa5uzzs6",
-      "title": "Clinical notes",
-      "from": null,
-      "to": "2026-11-02"
     },
     "a_an843xoy": {
       "id": "a_an843xoy",
@@ -8111,16 +8111,6 @@
       "type": "done",
       "ref": "t_qcok2qlp",
       "title": "Cancel Monday's appointment",
-      "from": null,
-      "to": null
-    },
-    "a_crw732v4": {
-      "id": "a_crw732v4",
-      "at": "2026-10-27T13:28:47.901Z",
-      "src": "chat",
-      "type": "done",
-      "ref": "t_vl25ur6v",
-      "title": "Clinical prep",
       "from": null,
       "to": null
     },
@@ -8304,16 +8294,6 @@
       "from": null,
       "to": null
     },
-    "a_gtc0x6w3": {
-      "id": "a_gtc0x6w3",
-      "at": "2026-10-27T13:28:47.054Z",
-      "src": "chat",
-      "type": "done",
-      "ref": "t_3e4d9blz",
-      "title": "Department AI presentation",
-      "from": null,
-      "to": null
-    },
     "a_gw9l1mwc": {
       "id": "a_gw9l1mwc",
       "at": "2026-12-06T06:38:12.815Z",
@@ -8373,16 +8353,6 @@
       "title": "Finish WPPSI write-up",
       "from": null,
       "to": null
-    },
-    "a_hqyzpn22": {
-      "id": "a_hqyzpn22",
-      "at": "2026-10-27T13:28:47.351Z",
-      "src": "chat",
-      "type": "edit",
-      "ref": "p_m7qpuz93",
-      "title": "Department AI presentation",
-      "from": null,
-      "to": "status"
     },
     "a_igqwjdm6": {
       "id": "a_igqwjdm6",
@@ -8564,16 +8534,6 @@
       "from": null,
       "to": "2026-12-04"
     },
-    "a_ofcbwo5q": {
-      "id": "a_ofcbwo5q",
-      "at": "2026-10-27T13:28:47.618Z",
-      "src": "chat",
-      "type": "edit",
-      "ref": "t_4e96u3u8",
-      "title": "Follow up with Jason",
-      "from": null,
-      "to": "plan,notes"
-    },
     "a_ofw3t1cn": {
       "id": "a_ofw3t1cn",
       "at": "2026-11-12T04:29:14.139Z",
@@ -8674,16 +8634,6 @@
       "from": null,
       "to": null
     },
-    "a_q7vsmdg7": {
-      "id": "a_q7vsmdg7",
-      "at": "2026-10-27T13:28:48.297Z",
-      "src": "chat",
-      "type": "add",
-      "ref": "t_46w5afv4",
-      "title": "Laundry: put away (other half)",
-      "from": null,
-      "to": "2026-10-27"
-    },
     "a_qpj83p5p": {
       "id": "a_qpj83p5p",
       "at": "2026-10-31T04:24:09.437Z",
@@ -8693,6 +8643,16 @@
       "title": "DTI write-up",
       "from": null,
       "to": null
+    },
+    "a_quz1rswx": {
+      "id": "a_quz1rswx",
+      "at": "2026-12-12T05:34:56.126Z",
+      "src": "chat",
+      "type": "sub",
+      "ref": "t_72h9qejc",
+      "title": "Switch bill payments to Capital One / Electric bill",
+      "from": null,
+      "to": "done"
     },
     "a_r9dwe72v": {
       "id": "a_r9dwe72v",
@@ -8744,6 +8704,16 @@
       "from": null,
       "to": "added"
     },
+    "a_s4cbun9f": {
+      "id": "a_s4cbun9f",
+      "at": "2026-12-12T05:34:56.203Z",
+      "src": "chat",
+      "type": "sub",
+      "ref": "t_72h9qejc",
+      "title": "Switch bill payments to Capital One / Squarespace bill",
+      "from": null,
+      "to": "done"
+    },
     "a_scj65iz7": {
       "id": "a_scj65iz7",
       "at": "2026-10-31T17:33:08.208Z",
@@ -8794,16 +8764,6 @@
       "from": null,
       "to": "title"
     },
-    "a_tfzaegd3": {
-      "id": "a_tfzaegd3",
-      "at": "2026-10-27T13:28:47.762Z",
-      "src": "chat",
-      "type": "add",
-      "ref": "t_vl25ur6v",
-      "title": "Clinical prep",
-      "from": null,
-      "to": "2026-10-26"
-    },
     "a_timug94v": {
       "id": "a_timug94v",
       "at": "2026-11-12T17:56:16.501Z",
@@ -8813,16 +8773,6 @@
       "title": "ADIS reports: final wrap-up (99% done) / ADIS report 2",
       "from": null,
       "to": "added"
-    },
-    "a_tqfidyzh": {
-      "id": "a_tqfidyzh",
-      "at": "2026-10-27T13:28:47.488Z",
-      "src": "chat",
-      "type": "edit",
-      "ref": "t_abcdjason",
-      "title": "Start ABCD work for Jason",
-      "from": null,
-      "to": "plan,notes"
     },
     "a_tt1xiyc2": {
       "id": "a_tt1xiyc2",
@@ -8944,6 +8894,16 @@
       "from": null,
       "to": "2026-12-07"
     },
+    "a_vf9fe86s": {
+      "id": "a_vf9fe86s",
+      "at": "2026-12-12T05:34:56.282Z",
+      "src": "chat",
+      "type": "sub",
+      "ref": "t_72h9qejc",
+      "title": "Switch bill payments to Capital One / Check Chase for other bills to switch",
+      "from": null,
+      "to": "done"
+    },
     "a_w9yj23pd": {
       "id": "a_w9yj23pd",
       "at": "2026-11-30T00:58:02.964Z",
@@ -8963,16 +8923,6 @@
       "title": "Finish the two ADIS packet uploads",
       "from": null,
       "to": "2026-12-04"
-    },
-    "a_wd5sqoul": {
-      "id": "a_wd5sqoul",
-      "at": "2026-10-27T13:28:48.166Z",
-      "src": "chat",
-      "type": "chore",
-      "ref": "c_laundry",
-      "title": "Laundry",
-      "from": null,
-      "to": "2026-10-26"
     },
     "a_wg32zh24": {
       "id": "a_wg32zh24",
@@ -9073,16 +9023,6 @@
       "title": "ADIS reports: final wrap-up (99% done) / ADIS report 2",
       "from": null,
       "to": "done"
-    },
-    "a_x98j2blj": {
-      "id": "a_x98j2blj",
-      "at": "2026-10-27T13:28:47.191Z",
-      "src": "chat",
-      "type": "done",
-      "ref": "t_bgaw290s",
-      "title": "AI pres: convert voice transcripts",
-      "from": null,
-      "to": null
     },
     "a_xjfy95en": {
       "id": "a_xjfy95en",
