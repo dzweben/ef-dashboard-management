@@ -23,12 +23,12 @@
     "capOverrides": {}
   },
   "brief": {
-    "at": "2026-12-12T13:58:56.009Z",
+    "at": "2026-12-12T22:55:28.369Z",
     "headline": "6 things today.",
     "lines": [
       "INCOMING // Collect Ziggy's stool sample Tue 12/15 (3d)",
       "CHORES // Clean first floor. Most overdue: Clean first floor (13d since last).",
-      "TOMORROW // Sun 12/13: Sign two DocuSigns"
+      "TOMORROW // Sun 12/13: Resend Judith the WPPSI report · Sign two DocuSigns"
     ],
     "asks": [
       "LEARN: nothing open and quiet for 3+ weeks. Still active, or archive it?",
@@ -40,8 +40,8 @@
     "active": false
   },
   "sync": {
-    "lastClaudeSync": "2026-12-12T13:58:54.399Z",
-    "lastActivitySeen": "2026-12-12T13:58:54.399Z"
+    "lastClaudeSync": "2026-12-12T22:55:26.649Z",
+    "lastActivitySeen": "2026-12-12T22:55:26.649Z"
   },
   "cats": {
     "admin": {
@@ -2524,6 +2524,30 @@
       "updated": "2026-09-16T17:00:00.000Z",
       "doneAt": "2026-09-16T17:00:00.000Z",
       "src": "import"
+    },
+    "t_a2e7wenx": {
+      "id": "t_a2e7wenx",
+      "title": "Resend Judith the WPPSI report",
+      "cat": "psc",
+      "status": "todo",
+      "due": null,
+      "time": null,
+      "plan": "2026-12-13",
+      "est": null,
+      "spent": 0,
+      "blocks": [],
+      "project": null,
+      "prio": 1,
+      "kind": "task",
+      "notes": "",
+      "subs": [],
+      "triage": false,
+      "moved": 0,
+      "win": false,
+      "created": "2026-12-12T22:55:28.207Z",
+      "updated": "2026-12-12T22:55:28.207Z",
+      "doneAt": null,
+      "src": "chat"
     },
     "t_abcdjason": {
       "id": "t_abcdjason",
@@ -7963,6 +7987,16 @@
       "title": "Send along WPPSI report",
       "from": null,
       "to": null
+    },
+    "a_91scn91p": {
+      "id": "a_91scn91p",
+      "at": "2026-12-12T22:55:28.207Z",
+      "src": "chat",
+      "type": "add",
+      "ref": "t_a2e7wenx",
+      "title": "Resend Judith the WPPSI report",
+      "from": null,
+      "to": "2026-12-13"
     },
     "a_95gcmzjs": {
       "id": "a_95gcmzjs",
