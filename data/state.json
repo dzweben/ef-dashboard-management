@@ -23,15 +23,16 @@
     "capOverrides": {}
   },
   "brief": {
-    "at": "2026-12-12T05:38:18.633Z",
+    "at": "2026-12-12T07:59:29.914Z",
     "headline": "6 things today.",
     "lines": [
+      "INCOMING // Collect Ziggy's stool sample Tue 12/15 (3d)",
       "CHORES // Clean first floor. Most overdue: Clean first floor (13d since last).",
-      "TOMORROW // Sun 12/13: nothing on the list yet"
+      "TOMORROW // Sun 12/13: Sign two DocuSigns"
     ],
     "asks": [
-      "Anything coming up for Undergrad?",
-      "Anything coming up for Grad roles?"
+      "LEARN: nothing open and quiet for 3+ weeks. Still active, or archive it?",
+      "Fun: nothing open and quiet for 3+ weeks. Still active, or archive it?"
     ],
     "focus": []
   },
@@ -39,8 +40,8 @@
     "active": false
   },
   "sync": {
-    "lastClaudeSync": "2026-12-12T05:38:17.222Z",
-    "lastActivitySeen": "2026-12-12T05:38:17.222Z"
+    "lastClaudeSync": "2026-12-12T07:59:23.533Z",
+    "lastActivitySeen": "2026-12-12T07:59:23.533Z"
   },
   "cats": {
     "admin": {
@@ -2473,6 +2474,30 @@
       "win": false,
       "created": "2026-10-31T17:33:48.728Z",
       "updated": "2026-12-04T00:05:55.087Z",
+      "doneAt": null,
+      "src": "chat"
+    },
+    "t_9mhjmvkd": {
+      "id": "t_9mhjmvkd",
+      "title": "Collect Ziggy's stool sample",
+      "cat": "ziggy",
+      "status": "todo",
+      "due": "2026-12-15",
+      "time": null,
+      "plan": "2026-12-15",
+      "est": null,
+      "spent": 0,
+      "blocks": [],
+      "project": null,
+      "prio": 1,
+      "kind": "task",
+      "notes": "For the vet appointment Tue 3pm",
+      "subs": [],
+      "triage": false,
+      "moved": 0,
+      "win": false,
+      "created": "2026-12-12T07:59:25.334Z",
+      "updated": "2026-12-12T07:59:25.334Z",
       "doneAt": null,
       "src": "chat"
     },
@@ -5166,6 +5191,41 @@
       "doneAt": "2026-10-18T16:00:00.000Z",
       "src": "import"
     },
+    "t_ogvy9khe": {
+      "id": "t_ogvy9khe",
+      "title": "Sign two DocuSigns",
+      "cat": "admin",
+      "status": "todo",
+      "due": null,
+      "time": null,
+      "plan": "2026-12-13",
+      "est": null,
+      "spent": 0,
+      "blocks": [],
+      "project": null,
+      "prio": 1,
+      "kind": "task",
+      "notes": "",
+      "subs": [
+        {
+          "id": "s1",
+          "t": "Ballentine joinder agreement",
+          "done": false
+        },
+        {
+          "id": "s2",
+          "t": "Fidelity transfer papers",
+          "done": false
+        }
+      ],
+      "triage": false,
+      "moved": 0,
+      "win": false,
+      "created": "2026-12-12T07:59:25.515Z",
+      "updated": "2026-12-12T07:59:29.759Z",
+      "doneAt": null,
+      "src": "chat"
+    },
     "t_oirax754": {
       "id": "t_oirax754",
       "title": "Send along WPPSI report",
@@ -7724,6 +7784,16 @@
       "from": null,
       "to": "2026-11-05"
     },
+    "a_5aftiosm": {
+      "id": "a_5aftiosm",
+      "at": "2026-12-12T07:59:29.759Z",
+      "src": "chat",
+      "type": "sub",
+      "ref": "t_ogvy9khe",
+      "title": "Sign two DocuSigns / Fidelity transfer papers",
+      "from": null,
+      "to": "added"
+    },
     "a_5mnu1o30": {
       "id": "a_5mnu1o30",
       "at": "2026-12-11T02:18:50.677Z",
@@ -8414,6 +8484,16 @@
       "from": null,
       "to": null
     },
+    "a_kh19lm4b": {
+      "id": "a_kh19lm4b",
+      "at": "2026-12-12T07:59:25.334Z",
+      "src": "chat",
+      "type": "add",
+      "ref": "t_9mhjmvkd",
+      "title": "Collect Ziggy's stool sample",
+      "from": null,
+      "to": "2026-12-15"
+    },
     "a_kkc67tca": {
       "id": "a_kkc67tca",
       "at": "2026-11-12T17:56:16.011Z",
@@ -8974,6 +9054,16 @@
       "from": null,
       "to": null
     },
+    "a_wvz74hzq": {
+      "id": "a_wvz74hzq",
+      "at": "2026-12-12T07:59:29.693Z",
+      "src": "chat",
+      "type": "sub",
+      "ref": "t_ogvy9khe",
+      "title": "Sign two DocuSigns / Ballentine joinder agreement",
+      "from": null,
+      "to": "added"
+    },
     "a_wwot19ok": {
       "id": "a_wwot19ok",
       "at": "2026-11-12T17:56:16.165Z",
@@ -9113,6 +9203,16 @@
       "title": "Clinical notes: finish the rest",
       "from": null,
       "to": null
+    },
+    "a_zd8fayh9": {
+      "id": "a_zd8fayh9",
+      "at": "2026-12-12T07:59:25.515Z",
+      "src": "chat",
+      "type": "add",
+      "ref": "t_ogvy9khe",
+      "title": "Sign two DocuSigns",
+      "from": null,
+      "to": "2026-12-13"
     },
     "a_zvaw56ot": {
       "id": "a_zvaw56ot",
