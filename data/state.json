@@ -23,12 +23,12 @@
     "capOverrides": {}
   },
   "brief": {
-    "at": "2026-12-13T23:08:38.338Z",
+    "at": "2026-12-13T23:10:08.659Z",
     "headline": "5 things today.",
     "lines": [
       "INCOMING // Collect Ziggy's stool sample Tue 12/15 (2d)",
       "CHORES // Closet reset. Most overdue: Closet reset (14d since last).",
-      "TOMORROW // Mon 12/14: nothing on the list yet",
+      "TOMORROW // Mon 12/14: Send one more WPPSI email to the parents",
       "DONE // 3 today"
     ],
     "asks": [
@@ -41,8 +41,8 @@
     "active": false
   },
   "sync": {
-    "lastClaudeSync": "2026-12-13T23:08:36.366Z",
-    "lastActivitySeen": "2026-12-13T23:08:36.366Z"
+    "lastClaudeSync": "2026-12-13T23:10:07.124Z",
+    "lastActivitySeen": "2026-12-13T23:10:07.124Z"
   },
   "cats": {
     "admin": {
@@ -3847,6 +3847,30 @@
       "updated": "2026-09-11T17:00:00.000Z",
       "doneAt": "2026-09-11T17:00:00.000Z",
       "src": "import"
+    },
+    "t_hoump2xw": {
+      "id": "t_hoump2xw",
+      "title": "Send one more WPPSI email to the parents",
+      "cat": "psc",
+      "status": "todo",
+      "due": null,
+      "time": null,
+      "plan": "2026-12-14",
+      "est": null,
+      "spent": 0,
+      "blocks": [],
+      "project": null,
+      "prio": 1,
+      "kind": "task",
+      "notes": "",
+      "subs": [],
+      "triage": false,
+      "moved": 0,
+      "win": false,
+      "created": "2026-12-13T23:10:08.489Z",
+      "updated": "2026-12-13T23:10:08.489Z",
+      "doneAt": null,
+      "src": "chat"
     },
     "t_i92hm3ui": {
       "id": "t_i92hm3ui",
@@ -8429,6 +8453,16 @@
       "title": "Clean first floor",
       "from": null,
       "to": "2026-11-04"
+    },
+    "a_hf42y62c": {
+      "id": "a_hf42y62c",
+      "at": "2026-12-13T23:10:08.489Z",
+      "src": "chat",
+      "type": "add",
+      "ref": "t_hoump2xw",
+      "title": "Send one more WPPSI email to the parents",
+      "from": null,
+      "to": "2026-12-14"
     },
     "a_hj2hr0wt": {
       "id": "a_hj2hr0wt",
