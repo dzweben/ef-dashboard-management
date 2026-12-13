@@ -23,16 +23,16 @@
     "capOverrides": {}
   },
   "brief": {
-    "at": "2026-12-13T02:00:03.253Z",
-    "headline": "6 things today.",
+    "at": "2026-12-13T13:58:54.933Z",
+    "headline": "8 things today.",
     "lines": [
-      "INCOMING // Collect Ziggy's stool sample Tue 12/15 (3d)",
-      "CHORES // Clean first floor. Most overdue: Clean first floor (13d since last).",
-      "TOMORROW // Sun 12/13: Resend Judith the WPPSI report · Sign two DocuSigns"
+      "INCOMING // Collect Ziggy's stool sample Tue 12/15 (2d)",
+      "CHORES // Clean first floor · Closet reset. Most overdue: Clean first floor (14d since last).",
+      "TOMORROW // Mon 12/14: nothing on the list yet"
     ],
     "asks": [
-      "LEARN: nothing open and quiet for 3+ weeks. Still active, or archive it?",
-      "Fun: nothing open and quiet for 3+ weeks. Still active, or archive it?"
+      "Anything coming up for Undergrad?",
+      "Anything coming up for Grad roles?"
     ],
     "focus": []
   },
@@ -40,8 +40,8 @@
     "active": false
   },
   "sync": {
-    "lastClaudeSync": "2026-12-13T02:00:01.713Z",
-    "lastActivitySeen": "2026-12-13T02:00:01.713Z"
+    "lastClaudeSync": "2026-12-13T13:58:53.148Z",
+    "lastActivitySeen": "2026-12-13T13:58:53.148Z"
   },
   "cats": {
     "admin": {
@@ -7788,16 +7788,6 @@
       "from": "2026-11-01",
       "to": "2026-11-02"
     },
-    "a_4nwmdto4": {
-      "id": "a_4nwmdto4",
-      "at": "2026-10-28T13:44:36.113Z",
-      "src": "chat",
-      "type": "done",
-      "ref": "t_kyc9nn75",
-      "title": "Titanium planning",
-      "from": null,
-      "to": null
-    },
     "a_4p3xmld6": {
       "id": "a_4p3xmld6",
       "at": "2026-11-05T18:26:29.038Z",
@@ -7907,16 +7897,6 @@
       "title": "Laundry + tidy up (tonight)",
       "from": null,
       "to": null
-    },
-    "a_7afvatap": {
-      "id": "a_7afvatap",
-      "at": "2026-10-28T13:44:36.417Z",
-      "src": "chat",
-      "type": "edit",
-      "ref": "t_72h9qejc",
-      "title": "Switch bill payments to Capital One",
-      "from": null,
-      "to": "title"
     },
     "a_7c1omgpo": {
       "id": "a_7c1omgpo",
@@ -8048,16 +8028,6 @@
       "from": null,
       "to": null
     },
-    "a_anu6w65q": {
-      "id": "a_anu6w65q",
-      "at": "2026-10-28T13:44:45.641Z",
-      "src": "chat",
-      "type": "edit",
-      "ref": "t_obh7ymh9",
-      "title": "RSA prep for Tuesday",
-      "from": null,
-      "to": "title"
-    },
     "a_awo2yegh": {
       "id": "a_awo2yegh",
       "at": "2026-11-12T04:29:14.271Z",
@@ -8157,16 +8127,6 @@
       "title": "Laundry: put away (other half)",
       "from": null,
       "to": null
-    },
-    "a_bufjlcal": {
-      "id": "a_bufjlcal",
-      "at": "2026-10-28T13:44:36.509Z",
-      "src": "chat",
-      "type": "sub",
-      "ref": "t_72h9qejc",
-      "title": "Switch bill payments to Capital One / Electric bill",
-      "from": null,
-      "to": "added"
     },
     "a_bxe64tti": {
       "id": "a_bxe64tti",
@@ -8328,16 +8288,6 @@
       "from": null,
       "to": null
     },
-    "a_eyi5vyry": {
-      "id": "a_eyi5vyry",
-      "at": "2026-10-28T13:44:35.976Z",
-      "src": "chat",
-      "type": "add",
-      "ref": "t_kyc9nn75",
-      "title": "Titanium planning",
-      "from": null,
-      "to": "2026-10-27"
-    },
     "a_fcf45bvz": {
       "id": "a_fcf45bvz",
       "at": "2026-11-21T03:40:00.978Z",
@@ -8347,16 +8297,6 @@
       "title": "ADIS reports: final wrap-up (99% done)",
       "from": null,
       "to": "title"
-    },
-    "a_fwfnib18": {
-      "id": "a_fwfnib18",
-      "at": "2026-10-28T13:44:35.742Z",
-      "src": "chat",
-      "type": "add",
-      "ref": "t_6xqcqbe6",
-      "title": "Clinical notes",
-      "from": null,
-      "to": "2026-10-27"
     },
     "a_fz4j4vz1": {
       "id": "a_fz4j4vz1",
@@ -8808,16 +8748,6 @@
       "from": null,
       "to": "2026-11-01"
     },
-    "a_s1ui68hs": {
-      "id": "a_s1ui68hs",
-      "at": "2026-10-28T13:44:36.593Z",
-      "src": "chat",
-      "type": "sub",
-      "ref": "t_72h9qejc",
-      "title": "Switch bill payments to Capital One / Squarespace bill",
-      "from": null,
-      "to": "added"
-    },
     "a_s4cbun9f": {
       "id": "a_s4cbun9f",
       "at": "2026-12-12T05:34:56.203Z",
@@ -8918,16 +8848,6 @@
       "from": null,
       "to": "title"
     },
-    "a_u76o3t5k": {
-      "id": "a_u76o3t5k",
-      "at": "2026-10-28T13:44:36.330Z",
-      "src": "chat",
-      "type": "done",
-      "ref": "t_obh7ymh9",
-      "title": "RSA prep for Tuesday",
-      "from": null,
-      "to": null
-    },
     "a_uby42ryn": {
       "id": "a_uby42ryn",
       "at": "2026-10-31T05:25:14.192Z",
@@ -8937,16 +8857,6 @@
       "title": "PSC client: scheduling for Monday's session",
       "from": null,
       "to": "title"
-    },
-    "a_usw1lg2a": {
-      "id": "a_usw1lg2a",
-      "at": "2026-10-28T13:44:35.842Z",
-      "src": "chat",
-      "type": "done",
-      "ref": "t_6xqcqbe6",
-      "title": "Clinical notes",
-      "from": null,
-      "to": null
     },
     "a_v1y6udwo": {
       "id": "a_v1y6udwo",
@@ -9118,16 +9028,6 @@
       "from": null,
       "to": "2026-11-09"
     },
-    "a_x39hjmzi": {
-      "id": "a_x39hjmzi",
-      "at": "2026-10-28T13:44:36.245Z",
-      "src": "chat",
-      "type": "add",
-      "ref": "t_obh7ymh9",
-      "title": "RSA prep for Tuesday",
-      "from": null,
-      "to": "2026-10-27"
-    },
     "a_x68d7fvs": {
       "id": "a_x68d7fvs",
       "at": "2026-11-10T05:20:15.747Z",
@@ -9157,16 +9057,6 @@
       "title": "PSC client: send visit reminder for Thursday's session",
       "from": null,
       "to": "2026-11-01"
-    },
-    "a_xkinhlv5": {
-      "id": "a_xkinhlv5",
-      "at": "2026-10-28T13:44:36.686Z",
-      "src": "chat",
-      "type": "sub",
-      "ref": "t_72h9qejc",
-      "title": "Switch bill payments to Capital One / Check Chase for other bills to switch",
-      "from": null,
-      "to": "added"
     },
     "a_xw1ywd4m": {
       "id": "a_xw1ywd4m",
