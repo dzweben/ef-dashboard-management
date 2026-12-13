@@ -23,12 +23,13 @@
     "capOverrides": {}
   },
   "brief": {
-    "at": "2026-12-13T13:58:54.933Z",
-    "headline": "8 things today.",
+    "at": "2026-12-13T17:09:51.157Z",
+    "headline": "7 things today.",
     "lines": [
       "INCOMING // Collect Ziggy's stool sample Tue 12/15 (2d)",
       "CHORES // Clean first floor · Closet reset. Most overdue: Clean first floor (14d since last).",
-      "TOMORROW // Mon 12/14: nothing on the list yet"
+      "TOMORROW // Mon 12/14: nothing on the list yet",
+      "DONE // 1 today"
     ],
     "asks": [
       "Anything coming up for Undergrad?",
@@ -40,8 +41,8 @@
     "active": false
   },
   "sync": {
-    "lastClaudeSync": "2026-12-13T13:58:53.148Z",
-    "lastActivitySeen": "2026-12-13T13:58:53.148Z"
+    "lastClaudeSync": "2026-12-13T17:09:49.349Z",
+    "lastActivitySeen": "2026-12-13T17:09:49.349Z"
   },
   "cats": {
     "admin": {
@@ -5219,7 +5220,7 @@
       "id": "t_ogvy9khe",
       "title": "Sign two DocuSigns",
       "cat": "admin",
-      "status": "todo",
+      "status": "done",
       "due": null,
       "time": null,
       "plan": "2026-12-13",
@@ -5234,20 +5235,20 @@
         {
           "id": "s1",
           "t": "Ballentine joinder agreement",
-          "done": false
+          "done": true
         },
         {
           "id": "s2",
           "t": "Fidelity transfer papers",
-          "done": false
+          "done": true
         }
       ],
       "triage": false,
       "moved": 0,
       "win": false,
       "created": "2026-12-12T07:59:25.515Z",
-      "updated": "2026-12-12T07:59:29.759Z",
-      "doneAt": null,
+      "updated": "2026-12-13T17:09:50.989Z",
+      "doneAt": "2026-12-13T17:09:50.989Z",
       "src": "chat"
     },
     "t_oirax754": {
@@ -7658,6 +7659,16 @@
       "from": null,
       "to": null
     },
+    "a_22jliapv": {
+      "id": "a_22jliapv",
+      "at": "2026-12-13T17:09:50.989Z",
+      "src": "chat",
+      "type": "done",
+      "ref": "t_ogvy9khe",
+      "title": "Sign two DocuSigns",
+      "from": null,
+      "to": null
+    },
     "a_24znkp2y": {
       "id": "a_24znkp2y",
       "at": "2026-10-31T17:33:48.728Z",
@@ -7677,6 +7688,16 @@
       "title": "Water plants",
       "from": null,
       "to": "2026-11-06"
+    },
+    "a_2i1b58tb": {
+      "id": "a_2i1b58tb",
+      "at": "2026-12-13T17:09:50.910Z",
+      "src": "chat",
+      "type": "sub",
+      "ref": "t_ogvy9khe",
+      "title": "Sign two DocuSigns / Fidelity transfer papers",
+      "from": null,
+      "to": "done"
     },
     "a_2l9e6fz1": {
       "id": "a_2l9e6fz1",
@@ -8347,6 +8368,16 @@
       "title": "Email DTI draft",
       "from": null,
       "to": null
+    },
+    "a_gx2tm9r4": {
+      "id": "a_gx2tm9r4",
+      "at": "2026-12-13T17:09:50.818Z",
+      "src": "chat",
+      "type": "sub",
+      "ref": "t_ogvy9khe",
+      "title": "Sign two DocuSigns / Ballentine joinder agreement",
+      "from": null,
+      "to": "done"
     },
     "a_h3nxqwui": {
       "id": "a_h3nxqwui",
