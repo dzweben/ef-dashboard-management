@@ -23,13 +23,13 @@
     "capOverrides": {}
   },
   "brief": {
-    "at": "2026-12-13T23:10:08.659Z",
-    "headline": "5 things today.",
+    "at": "2026-12-13T23:32:55.681Z",
+    "headline": "3 things today.",
     "lines": [
       "INCOMING // Collect Ziggy's stool sample Tue 12/15 (2d)",
       "CHORES // Closet reset. Most overdue: Closet reset (14d since last).",
       "TOMORROW // Mon 12/14: Send one more WPPSI email to the parents",
-      "DONE // 3 today"
+      "DONE // 5 today"
     ],
     "asks": [
       "Anything coming up for Undergrad?",
@@ -41,8 +41,8 @@
     "active": false
   },
   "sync": {
-    "lastClaudeSync": "2026-12-13T23:10:07.124Z",
-    "lastActivitySeen": "2026-12-13T23:10:07.124Z"
+    "lastClaudeSync": "2026-12-13T23:32:44.609Z",
+    "lastActivitySeen": "2026-12-13T23:32:44.609Z"
   },
   "cats": {
     "admin": {
@@ -5519,7 +5519,7 @@
       "id": "t_pno7s68h",
       "title": "Send client survey",
       "cat": "psc",
-      "status": "todo",
+      "status": "done",
       "due": null,
       "time": null,
       "plan": "2026-12-11",
@@ -5535,8 +5535,8 @@
       "moved": 0,
       "win": false,
       "created": "2026-12-11T02:18:50.677Z",
-      "updated": "2026-12-11T02:18:50.677Z",
-      "doneAt": null,
+      "updated": "2026-12-13T23:32:55.539Z",
+      "doneAt": "2026-12-13T23:32:55.539Z",
       "src": "chat"
     },
     "t_pwcr1u0p": {
@@ -6968,9 +6968,9 @@
     },
     "t_y815sy6f": {
       "id": "t_y815sy6f",
-      "title": "Send HC survey",
+      "title": "Send client survey",
       "cat": "inbox",
-      "status": "todo",
+      "status": "done",
       "due": null,
       "time": null,
       "plan": "2026-12-11",
@@ -6986,8 +6986,8 @@
       "moved": 1,
       "win": false,
       "created": "2026-12-07T21:41:31.347Z",
-      "updated": "2026-12-11T02:18:50.559Z",
-      "doneAt": null,
+      "updated": "2026-12-13T23:32:55.473Z",
+      "doneAt": "2026-12-13T23:32:55.473Z",
       "src": "chat"
     },
     "t_y8rk4oy1": {
@@ -7714,6 +7714,16 @@
       "from": null,
       "to": "2026-11-06"
     },
+    "a_2ceatslj": {
+      "id": "a_2ceatslj",
+      "at": "2026-12-13T23:32:55.539Z",
+      "src": "chat",
+      "type": "done",
+      "ref": "t_pno7s68h",
+      "title": "Send client survey",
+      "from": null,
+      "to": null
+    },
     "a_2i1b58tb": {
       "id": "a_2i1b58tb",
       "at": "2026-12-13T17:09:50.910Z",
@@ -7960,7 +7970,7 @@
       "src": "chat",
       "type": "undone",
       "ref": "t_y815sy6f",
-      "title": "Send HC survey",
+      "title": "Send client survey",
       "from": null,
       "to": null
     },
@@ -8010,7 +8020,7 @@
       "src": "chat",
       "type": "move",
       "ref": "t_y815sy6f",
-      "title": "Send HC survey",
+      "title": "Send client survey",
       "from": "2026-12-07",
       "to": "2026-12-11"
     },
@@ -8824,6 +8834,16 @@
       "from": null,
       "to": "title,notes"
     },
+    "a_rv50bw60": {
+      "id": "a_rv50bw60",
+      "at": "2026-12-13T23:32:55.400Z",
+      "src": "chat",
+      "type": "edit",
+      "ref": null,
+      "title": "Privacy scrub",
+      "from": null,
+      "to": "5 fields"
+    },
     "a_rxyrf4f8": {
       "id": "a_rxyrf4f8",
       "at": "2026-11-02T14:09:11.553Z",
@@ -8833,6 +8853,16 @@
       "title": "TUBRIC LinkedIn post",
       "from": null,
       "to": "2026-11-01"
+    },
+    "a_s0e1iavi": {
+      "id": "a_s0e1iavi",
+      "at": "2026-12-13T23:32:55.473Z",
+      "src": "chat",
+      "type": "done",
+      "ref": "t_y815sy6f",
+      "title": "Send client survey",
+      "from": null,
+      "to": null
     },
     "a_s4cbun9f": {
       "id": "a_s4cbun9f",
@@ -9010,7 +9040,7 @@
       "src": "chat",
       "type": "add",
       "ref": "t_y815sy6f",
-      "title": "Send HC survey",
+      "title": "Send client survey",
       "from": null,
       "to": "2026-12-07"
     },
@@ -9060,7 +9090,7 @@
       "src": "chat",
       "type": "drop",
       "ref": "t_y815sy6f",
-      "title": "Send HC survey",
+      "title": "Send client survey",
       "from": null,
       "to": null
     },
