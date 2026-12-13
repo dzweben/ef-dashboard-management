@@ -23,13 +23,13 @@
     "capOverrides": {}
   },
   "brief": {
-    "at": "2026-12-13T17:09:51.157Z",
-    "headline": "7 things today.",
+    "at": "2026-12-13T23:08:38.338Z",
+    "headline": "5 things today.",
     "lines": [
       "INCOMING // Collect Ziggy's stool sample Tue 12/15 (2d)",
-      "CHORES // Clean first floor · Closet reset. Most overdue: Clean first floor (14d since last).",
+      "CHORES // Closet reset. Most overdue: Closet reset (14d since last).",
       "TOMORROW // Mon 12/14: nothing on the list yet",
-      "DONE // 1 today"
+      "DONE // 3 today"
     ],
     "asks": [
       "Anything coming up for Undergrad?",
@@ -41,8 +41,8 @@
     "active": false
   },
   "sync": {
-    "lastClaudeSync": "2026-12-13T17:09:49.349Z",
-    "lastActivitySeen": "2026-12-13T17:09:49.349Z"
+    "lastClaudeSync": "2026-12-13T23:08:36.366Z",
+    "lastActivitySeen": "2026-12-13T23:08:36.366Z"
   },
   "cats": {
     "admin": {
@@ -2530,7 +2530,7 @@
       "id": "t_a2e7wenx",
       "title": "Resend Judith the WPPSI report",
       "cat": "psc",
-      "status": "todo",
+      "status": "done",
       "due": null,
       "time": null,
       "plan": "2026-12-13",
@@ -2546,8 +2546,8 @@
       "moved": 0,
       "win": false,
       "created": "2026-12-12T22:55:28.207Z",
-      "updated": "2026-12-12T22:55:28.207Z",
-      "doneAt": null,
+      "updated": "2026-12-13T23:08:38.182Z",
+      "doneAt": "2026-12-13T23:08:38.182Z",
       "src": "chat"
     },
     "t_abcdjason": {
@@ -4092,7 +4092,7 @@
       "id": "t_jnyyqrsk",
       "title": "Finish the two ADIS packet uploads",
       "cat": "caadc",
-      "status": "todo",
+      "status": "done",
       "due": null,
       "time": null,
       "plan": "2026-12-04",
@@ -4108,8 +4108,8 @@
       "moved": 0,
       "win": false,
       "created": "2026-12-04T00:05:55.413Z",
-      "updated": "2026-12-04T00:05:55.413Z",
-      "doneAt": null,
+      "updated": "2026-12-13T23:08:38.113Z",
+      "doneAt": "2026-12-13T23:08:38.113Z",
       "src": "chat"
     },
     "t_johanna": {
@@ -7381,7 +7381,7 @@
       "cat": "home",
       "every": 7,
       "perDay": 1,
-      "last": "2026-11-29",
+      "last": "2026-12-13",
       "start": null,
       "log": [
         "2026-08-30",
@@ -7391,13 +7391,14 @@
         "2026-11-04",
         "2026-11-12",
         "2026-11-18",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-12-13"
       ],
       "min": 5,
       "active": true,
       "notes": "",
       "created": "2026-10-05T04:00:00.000Z",
-      "updated": "2026-11-30T00:52:48.459Z"
+      "updated": "2026-12-13T23:08:38.033Z"
     },
     "c_groceries": {
       "id": "c_groceries",
@@ -7969,6 +7970,16 @@
       "from": null,
       "to": "2026-11-05"
     },
+    "a_89jw73g0": {
+      "id": "a_89jw73g0",
+      "at": "2026-12-13T23:08:38.033Z",
+      "src": "chat",
+      "type": "chore",
+      "ref": "c_floor1",
+      "title": "Clean first floor",
+      "from": null,
+      "to": null
+    },
     "a_8ak8gd12": {
       "id": "a_8ak8gd12",
       "at": "2026-12-11T02:18:50.559Z",
@@ -8328,6 +8339,16 @@
       "title": "Start ABCD work for Jason",
       "from": "2026-11-04",
       "to": "2026-11-09"
+    },
+    "a_g07ondqj": {
+      "id": "a_g07ondqj",
+      "at": "2026-12-13T23:08:38.182Z",
+      "src": "chat",
+      "type": "done",
+      "ref": "t_a2e7wenx",
+      "title": "Resend Judith the WPPSI report",
+      "from": null,
+      "to": null
     },
     "a_gafi6l1v": {
       "id": "a_gafi6l1v",
@@ -8826,6 +8847,16 @@
       "type": "done",
       "ref": "t_zcn644r1",
       "title": "Clinical review with client",
+      "from": null,
+      "to": null
+    },
+    "a_tblgnf44": {
+      "id": "a_tblgnf44",
+      "at": "2026-12-13T23:08:38.113Z",
+      "src": "chat",
+      "type": "done",
+      "ref": "t_jnyyqrsk",
+      "title": "Finish the two ADIS packet uploads",
       "from": null,
       "to": null
     },
