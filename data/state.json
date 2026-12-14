@@ -23,17 +23,16 @@
     "capOverrides": {}
   },
   "brief": {
-    "at": "2026-12-14T01:59:53.338Z",
-    "headline": "3 things today.",
+    "at": "2026-12-14T13:58:54.842Z",
+    "headline": "4 things today.",
     "lines": [
-      "INCOMING // Collect Ziggy's stool sample Tue 12/15 (2d)",
-      "CHORES // Closet reset. Most overdue: Closet reset (14d since last).",
-      "TOMORROW // Mon 12/14: Send one more WPPSI email to the parents",
-      "DONE // 5 today"
+      "INCOMING // Collect Ziggy's stool sample Tue 12/15 (1d)",
+      "CHORES // Closet reset · Grocery run · Laundry · TUBRIC LinkedIn post · +1 more. Most overdue: Closet reset (15d since last).",
+      "TOMORROW // Tue 12/15: DUE Collect Ziggy's stool sample · Start ABCD work for Jason"
     ],
     "asks": [
-      "Anything coming up for Undergrad?",
-      "Anything coming up for Grad roles?"
+      "Anything coming up for EF?",
+      "Anything coming up for Meetings?"
     ],
     "focus": []
   },
@@ -41,8 +40,8 @@
     "active": false
   },
   "sync": {
-    "lastClaudeSync": "2026-12-14T01:59:51.725Z",
-    "lastActivitySeen": "2026-12-14T01:59:51.725Z"
+    "lastClaudeSync": "2026-12-14T13:58:53.105Z",
+    "lastActivitySeen": "2026-12-14T13:58:53.105Z"
   },
   "cats": {
     "admin": {
