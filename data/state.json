@@ -23,11 +23,11 @@
     "capOverrides": {}
   },
   "brief": {
-    "at": "2026-12-14T13:58:54.842Z",
+    "at": "2026-12-14T18:38:37.392Z",
     "headline": "4 things today.",
     "lines": [
       "INCOMING // Collect Ziggy's stool sample Tue 12/15 (1d)",
-      "CHORES // Closet reset · Grocery run · Laundry · TUBRIC LinkedIn post · +1 more. Most overdue: Closet reset (15d since last).",
+      "CHORES // Closet reset · Grocery run · Laundry · TUBRIC LinkedIn post. Most overdue: Closet reset (15d since last).",
       "TOMORROW // Tue 12/15: DUE Collect Ziggy's stool sample · Start ABCD work for Jason"
     ],
     "asks": [
@@ -40,8 +40,8 @@
     "active": false
   },
   "sync": {
-    "lastClaudeSync": "2026-12-14T13:58:53.105Z",
-    "lastActivitySeen": "2026-12-14T13:58:53.105Z"
+    "lastClaudeSync": "2026-12-14T18:38:35.378Z",
+    "lastActivitySeen": "2026-12-14T18:38:35.378Z"
   },
   "cats": {
     "admin": {
@@ -7499,20 +7499,21 @@
       "cat": "home",
       "every": 7,
       "perDay": 1,
-      "last": "2026-12-07",
+      "last": "2026-12-14",
       "start": null,
       "log": [
         "2026-10-11",
         "2026-10-24",
         "2026-11-06",
         "2026-11-29",
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-14"
       ],
       "min": 5,
       "active": true,
       "notes": "",
       "created": "2026-10-05T04:00:00.000Z",
-      "updated": "2026-12-07T21:41:31.441Z"
+      "updated": "2026-12-14T18:38:37.169Z"
     },
     "c_ziggy": {
       "id": "c_ziggy",
@@ -8762,6 +8763,16 @@
       "title": "PSC client: scheduling for Monday's session",
       "from": null,
       "to": "2026-10-31"
+    },
+    "a_pw397ua1": {
+      "id": "a_pw397ua1",
+      "at": "2026-12-14T18:38:37.169Z",
+      "src": "chat",
+      "type": "chore",
+      "ref": "c_plants",
+      "title": "Water plants",
+      "from": null,
+      "to": null
     },
     "a_px2nmfh4": {
       "id": "a_px2nmfh4",
