@@ -23,16 +23,16 @@
     "capOverrides": {}
   },
   "brief": {
-    "at": "2026-12-15T01:59:45.310Z",
-    "headline": "4 things today.",
+    "at": "2026-12-15T13:58:33.856Z",
+    "headline": "6 things today.",
     "lines": [
-      "INCOMING // Collect Ziggy's stool sample Tue 12/15 (1d)",
-      "CHORES // Closet reset · Grocery run · Laundry · TUBRIC LinkedIn post. Most overdue: Closet reset (15d since last).",
-      "TOMORROW // Tue 12/15: DUE Collect Ziggy's stool sample · Start ABCD work for Jason"
+      "DUE TODAY // Collect Ziggy's stool sample",
+      "CHORES // Closet reset · Grocery run · Laundry · TUBRIC LinkedIn post. Most overdue: Closet reset (16d since last).",
+      "TOMORROW // Wed 12/16: nothing on the list yet"
     ],
     "asks": [
-      "Anything coming up for EF?",
-      "Anything coming up for Meetings?"
+      "Anything coming up for coursework?",
+      "Dev projects: nothing open and quiet for 3+ weeks. Still active, or archive it?"
     ],
     "focus": []
   },
@@ -40,8 +40,8 @@
     "active": false
   },
   "sync": {
-    "lastClaudeSync": "2026-12-15T01:59:43.437Z",
-    "lastActivitySeen": "2026-12-15T01:59:43.437Z"
+    "lastClaudeSync": "2026-12-15T13:58:31.693Z",
+    "lastActivitySeen": "2026-12-15T13:58:31.693Z"
   },
   "cats": {
     "admin": {
@@ -8214,16 +8214,6 @@
       "from": null,
       "to": null
     },
-    "a_cfzj5rwd": {
-      "id": "a_cfzj5rwd",
-      "at": "2026-10-30T22:12:44.634Z",
-      "src": "chat",
-      "type": "add",
-      "ref": "t_73aal7su",
-      "title": "DTI write-up",
-      "from": null,
-      "to": "2026-10-30"
-    },
     "a_ciwlylrq": {
       "id": "a_ciwlylrq",
       "at": "2026-12-06T06:38:12.747Z",
@@ -8243,16 +8233,6 @@
       "title": "Cancel Monday's appointment",
       "from": null,
       "to": null
-    },
-    "a_cw481id1": {
-      "id": "a_cw481id1",
-      "at": "2026-10-30T22:12:43.626Z",
-      "src": "chat",
-      "type": "move",
-      "ref": "t_abcdjason",
-      "title": "Start ABCD work for Jason",
-      "from": null,
-      "to": "2026-11-04"
     },
     "a_cygi6kv7": {
       "id": "a_cygi6kv7",
@@ -8293,26 +8273,6 @@
       "title": "TUBRIC LinkedIn post",
       "from": null,
       "to": null
-    },
-    "a_dt5i624s": {
-      "id": "a_dt5i624s",
-      "at": "2026-10-30T22:12:44.006Z",
-      "src": "chat",
-      "type": "add",
-      "ref": "t_76wb31ss",
-      "title": "Closet reset",
-      "from": null,
-      "to": "2026-10-31"
-    },
-    "a_dwfbkrez": {
-      "id": "a_dwfbkrez",
-      "at": "2026-10-30T22:12:43.470Z",
-      "src": "chat",
-      "type": "edit",
-      "ref": "t_abcdmeet",
-      "title": "ABCD review meeting",
-      "from": null,
-      "to": "due,notes"
     },
     "a_dzc647c1": {
       "id": "a_dzc647c1",
@@ -8523,16 +8483,6 @@
       "title": "Closet reset: another round",
       "from": null,
       "to": "2026-12-06"
-    },
-    "a_jh8sjkaz": {
-      "id": "a_jh8sjkaz",
-      "at": "2026-10-30T22:12:43.773Z",
-      "src": "chat",
-      "type": "chore",
-      "ref": "c_floor1",
-      "title": "Clean first floor",
-      "from": null,
-      "to": "2026-10-29"
     },
     "a_jnpn6tpo": {
       "id": "a_jnpn6tpo",
@@ -8774,16 +8724,6 @@
       "from": null,
       "to": null
     },
-    "a_px2nmfh4": {
-      "id": "a_px2nmfh4",
-      "at": "2026-10-30T22:12:52.928Z",
-      "src": "chat",
-      "type": "add",
-      "ref": "t_zcn644r1",
-      "title": "Clinical review with client",
-      "from": null,
-      "to": "2026-10-30"
-    },
     "a_q65w6hyy": {
       "id": "a_q65w6hyy",
       "at": "2026-11-12T04:29:14.510Z",
@@ -8911,16 +8851,6 @@
       "type": "done",
       "ref": "t_eivieir8",
       "title": "Laundry: another load",
-      "from": null,
-      "to": null
-    },
-    "a_t8ahljwf": {
-      "id": "a_t8ahljwf",
-      "at": "2026-10-30T22:12:53.113Z",
-      "src": "chat",
-      "type": "done",
-      "ref": "t_zcn644r1",
-      "title": "Clinical review with client",
       "from": null,
       "to": null
     },
@@ -9103,16 +9033,6 @@
       "title": "Send client survey",
       "from": null,
       "to": null
-    },
-    "a_wi9rnlxn": {
-      "id": "a_wi9rnlxn",
-      "at": "2026-10-30T22:12:44.832Z",
-      "src": "chat",
-      "type": "add",
-      "ref": "t_rtgnqdky",
-      "title": "RSA: analyses fix",
-      "from": null,
-      "to": "2026-10-30"
     },
     "a_wj7r6xba": {
       "id": "a_wj7r6xba",
