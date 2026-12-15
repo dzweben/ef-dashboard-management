@@ -23,8 +23,8 @@
     "capOverrides": {}
   },
   "brief": {
-    "at": "2026-12-15T14:35:53.909Z",
-    "headline": "5 things today.",
+    "at": "2026-12-15T14:36:24.609Z",
+    "headline": "4 things today.",
     "lines": [
       "DUE TODAY // Collect Ziggy's stool sample",
       "CHORES // Closet reset · Grocery run · Laundry · TUBRIC LinkedIn post. Most overdue: Closet reset (16d since last).",
@@ -40,8 +40,8 @@
     "active": false
   },
   "sync": {
-    "lastClaudeSync": "2026-12-15T14:35:49.360Z",
-    "lastActivitySeen": "2026-12-15T14:35:49.360Z"
+    "lastClaudeSync": "2026-12-15T14:36:22.010Z",
+    "lastActivitySeen": "2026-12-15T14:36:22.010Z"
   },
   "cats": {
     "admin": {
@@ -1225,7 +1225,7 @@
       "status": "todo",
       "due": null,
       "time": null,
-      "plan": "2026-12-09",
+      "plan": "2026-12-17",
       "est": null,
       "spent": 0,
       "blocks": [],
@@ -1235,10 +1235,10 @@
       "notes": "",
       "subs": [],
       "triage": false,
-      "moved": 0,
+      "moved": 1,
       "win": false,
       "created": "2026-12-04T00:05:55.757Z",
-      "updated": "2026-12-04T00:05:55.757Z",
+      "updated": "2026-12-15T14:36:24.135Z",
       "doneAt": null,
       "src": "chat"
     },
@@ -9213,6 +9213,16 @@
       "title": "Sign two DocuSigns",
       "from": null,
       "to": "2026-12-13"
+    },
+    "a_zn5w711a": {
+      "id": "a_zn5w711a",
+      "at": "2026-12-15T14:36:24.135Z",
+      "src": "chat",
+      "type": "move",
+      "ref": "t_2uhe0jez",
+      "title": "Make sure class registration is good",
+      "from": "2026-12-09",
+      "to": "2026-12-17"
     },
     "a_zvaw56ot": {
       "id": "a_zvaw56ot",
