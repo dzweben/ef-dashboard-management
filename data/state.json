@@ -23,8 +23,8 @@
     "capOverrides": {}
   },
   "brief": {
-    "at": "2026-12-15T13:58:33.856Z",
-    "headline": "6 things today.",
+    "at": "2026-12-15T14:35:53.909Z",
+    "headline": "5 things today.",
     "lines": [
       "DUE TODAY // Collect Ziggy's stool sample",
       "CHORES // Closet reset · Grocery run · Laundry · TUBRIC LinkedIn post. Most overdue: Closet reset (16d since last).",
@@ -40,8 +40,8 @@
     "active": false
   },
   "sync": {
-    "lastClaudeSync": "2026-12-15T13:58:31.693Z",
-    "lastActivitySeen": "2026-12-15T13:58:31.693Z"
+    "lastClaudeSync": "2026-12-15T14:35:49.360Z",
+    "lastActivitySeen": "2026-12-15T14:35:49.360Z"
   },
   "cats": {
     "admin": {
@@ -2556,20 +2556,20 @@
       "status": "todo",
       "due": null,
       "time": null,
-      "plan": "2026-12-15",
+      "plan": "2027-01-10",
       "est": 90,
       "spent": 0,
       "blocks": [],
       "project": null,
       "prio": 1,
       "kind": "task",
-      "notes": "Starts Tue 12/15 (start day, not a due date)",
+      "notes": "Start day, not a due date",
       "subs": [],
       "triage": false,
-      "moved": 0,
+      "moved": 1,
       "win": false,
       "created": "2026-10-05T04:00:00.000Z",
-      "updated": "2026-11-30T00:52:54.500Z",
+      "updated": "2026-12-15T14:35:53.396Z",
       "doneAt": null,
       "src": "import"
     },
@@ -7754,6 +7754,16 @@
       "from": null,
       "to": null
     },
+    "a_2p799h51": {
+      "id": "a_2p799h51",
+      "at": "2026-12-15T14:35:53.396Z",
+      "src": "chat",
+      "type": "edit",
+      "ref": "t_abcdjason",
+      "title": "Start ABCD work for Jason",
+      "from": null,
+      "to": "notes"
+    },
     "a_30xls6ul": {
       "id": "a_30xls6ul",
       "at": "2026-11-05T18:26:29.246Z",
@@ -8063,6 +8073,16 @@
       "title": "PSC client: scheduling for Monday's session",
       "from": null,
       "to": "title"
+    },
+    "a_9yx7ewrm": {
+      "id": "a_9yx7ewrm",
+      "at": "2026-12-15T14:35:53.173Z",
+      "src": "chat",
+      "type": "move",
+      "ref": "t_abcdjason",
+      "title": "Start ABCD work for Jason",
+      "from": "2026-12-15",
+      "to": "2027-01-10"
     },
     "a_adtlokrt": {
       "id": "a_adtlokrt",
