@@ -23,17 +23,15 @@
     "capOverrides": {}
   },
   "brief": {
-    "at": "2026-12-16T13:58:51.531Z",
-    "headline": "4 things today (1 overdue).",
+    "at": "2026-12-16T17:13:01.181Z",
+    "headline": "3 things today.",
     "lines": [
-      "OVERDUE // Collect Ziggy's stool sample (1d late)",
       "CHORES // Grocery run · Laundry · TUBRIC LinkedIn post · Closet reset. Most overdue: Grocery run (9d since last).",
       "TOMORROW // Thu 12/17: Make sure class registration is good"
     ],
     "asks": [
-      "'Collect Ziggy's stool sample' is 1d late. Still on? New date or drop it?",
-      "LEARN: nothing open and quiet for 3+ weeks. Still active, or archive it?",
-      "Fun: nothing open and quiet for 3+ weeks. Still active, or archive it?"
+      "Fun: nothing open and quiet for 3+ weeks. Still active, or archive it?",
+      "Anything coming up for Undergrad?"
     ],
     "focus": []
   },
@@ -41,8 +39,8 @@
     "active": false
   },
   "sync": {
-    "lastClaudeSync": "2026-12-16T13:58:48.158Z",
-    "lastActivitySeen": "2026-12-16T13:58:48.158Z"
+    "lastClaudeSync": "2026-12-16T17:12:59.555Z",
+    "lastActivitySeen": "2026-12-16T17:12:59.555Z"
   },
   "cats": {
     "admin": {
@@ -2482,7 +2480,7 @@
       "id": "t_9mhjmvkd",
       "title": "Collect Ziggy's stool sample",
       "cat": "ziggy",
-      "status": "todo",
+      "status": "done",
       "due": "2026-12-15",
       "time": null,
       "plan": "2026-12-15",
@@ -2498,8 +2496,8 @@
       "moved": 0,
       "win": false,
       "created": "2026-12-12T07:59:25.334Z",
-      "updated": "2026-12-12T07:59:25.334Z",
-      "doneAt": null,
+      "updated": "2026-12-16T17:13:01.004Z",
+      "doneAt": "2026-12-15T16:00:00.000Z",
       "src": "chat"
     },
     "t_9re4i0kn": {
@@ -8222,6 +8220,16 @@
       "type": "chore",
       "ref": "c_laundry",
       "title": "Laundry",
+      "from": null,
+      "to": null
+    },
+    "a_fa2f3q3t": {
+      "id": "a_fa2f3q3t",
+      "at": "2026-12-16T17:13:01.004Z",
+      "src": "chat",
+      "type": "done",
+      "ref": "t_9mhjmvkd",
+      "title": "Collect Ziggy's stool sample",
       "from": null,
       "to": null
     },
