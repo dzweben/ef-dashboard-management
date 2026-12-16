@@ -23,16 +23,17 @@
     "capOverrides": {}
   },
   "brief": {
-    "at": "2026-12-16T01:59:38.799Z",
-    "headline": "4 things today.",
+    "at": "2026-12-16T13:58:51.531Z",
+    "headline": "4 things today (1 overdue).",
     "lines": [
-      "DUE TODAY // Collect Ziggy's stool sample",
-      "CHORES // Closet reset · Grocery run · Laundry · TUBRIC LinkedIn post. Most overdue: Closet reset (16d since last).",
-      "TOMORROW // Wed 12/16: nothing on the list yet"
+      "OVERDUE // Collect Ziggy's stool sample (1d late)",
+      "CHORES // Grocery run · Laundry · TUBRIC LinkedIn post · Closet reset. Most overdue: Grocery run (9d since last).",
+      "TOMORROW // Thu 12/17: Make sure class registration is good"
     ],
     "asks": [
-      "Anything coming up for coursework?",
-      "Dev projects: nothing open and quiet for 3+ weeks. Still active, or archive it?"
+      "'Collect Ziggy's stool sample' is 1d late. Still on? New date or drop it?",
+      "LEARN: nothing open and quiet for 3+ weeks. Still active, or archive it?",
+      "Fun: nothing open and quiet for 3+ weeks. Still active, or archive it?"
     ],
     "focus": []
   },
@@ -40,8 +41,8 @@
     "active": false
   },
   "sync": {
-    "lastClaudeSync": "2026-12-16T01:59:36.719Z",
-    "lastActivitySeen": "2026-12-16T01:59:36.719Z"
+    "lastClaudeSync": "2026-12-16T13:58:48.158Z",
+    "lastActivitySeen": "2026-12-16T13:58:48.158Z"
   },
   "cats": {
     "admin": {
@@ -7634,16 +7635,6 @@
       "from": null,
       "to": "title,cat"
     },
-    "a_1f413evq": {
-      "id": "a_1f413evq",
-      "at": "2026-10-31T17:33:08.146Z",
-      "src": "chat",
-      "type": "add",
-      "ref": "t_ztes4t22",
-      "title": "Multivariate homework",
-      "from": null,
-      "to": "2026-11-01"
-    },
     "a_1ffta4p9": {
       "id": "a_1ffta4p9",
       "at": "2026-11-12T04:29:13.512Z",
@@ -7694,16 +7685,6 @@
       "from": null,
       "to": null
     },
-    "a_24znkp2y": {
-      "id": "a_24znkp2y",
-      "at": "2026-10-31T17:33:48.728Z",
-      "src": "chat",
-      "type": "add",
-      "ref": "t_951h4ng2",
-      "title": "Email Eva and Lauren Alloy about the TUBRIC position",
-      "from": null,
-      "to": "2026-11-02"
-    },
     "a_29u3kknt": {
       "id": "a_29u3kknt",
       "at": "2026-11-07T05:38:05.958Z",
@@ -7733,16 +7714,6 @@
       "title": "Sign two DocuSigns / Fidelity transfer papers",
       "from": null,
       "to": "done"
-    },
-    "a_2l9e6fz1": {
-      "id": "a_2l9e6fz1",
-      "at": "2026-10-31T17:46:22.269Z",
-      "src": "chat",
-      "type": "done",
-      "ref": "t_arm4xh5u",
-      "title": "PSC client: scheduling for Monday's session",
-      "from": null,
-      "to": null
     },
     "a_2ndtudlv": {
       "id": "a_2ndtudlv",
@@ -7784,16 +7755,6 @@
       "from": null,
       "to": null
     },
-    "a_3n258xjj": {
-      "id": "a_3n258xjj",
-      "at": "2026-10-31T05:25:14.406Z",
-      "src": "chat",
-      "type": "edit",
-      "ref": "t_qcok2qlp",
-      "title": "Cancel Monday's appointment",
-      "from": null,
-      "to": "title"
-    },
     "a_3pqm9479": {
       "id": "a_3pqm9479",
       "at": "2026-11-06T13:59:58.049Z",
@@ -7813,16 +7774,6 @@
       "title": "Send along WPPSI report",
       "from": null,
       "to": "2026-12-04"
-    },
-    "a_3z2tblkf": {
-      "id": "a_3z2tblkf",
-      "at": "2026-10-31T17:37:14.714Z",
-      "src": "chat",
-      "type": "edit",
-      "ref": "t_yz0tnrdk",
-      "title": "PSC client: send visit reminder for Thursday's session",
-      "from": null,
-      "to": "title"
     },
     "a_42sk732i": {
       "id": "a_42sk732i",
@@ -7933,16 +7884,6 @@
       "title": "Watered 1/3 of the plants",
       "from": null,
       "to": "2026-11-05"
-    },
-    "a_712do2il": {
-      "id": "a_712do2il",
-      "at": "2026-10-31T18:40:11.524Z",
-      "src": "chat",
-      "type": "chore",
-      "ref": "c_k6mbnv2u",
-      "title": "TUBRIC LinkedIn post",
-      "from": null,
-      "to": null
     },
     "a_79t3z9r3": {
       "id": "a_79t3z9r3",
@@ -8064,16 +8005,6 @@
       "from": null,
       "to": null
     },
-    "a_9ab2f6pv": {
-      "id": "a_9ab2f6pv",
-      "at": "2026-10-31T17:37:14.311Z",
-      "src": "chat",
-      "type": "edit",
-      "ref": "t_arm4xh5u",
-      "title": "PSC client: scheduling for Monday's session",
-      "from": null,
-      "to": "title"
-    },
     "a_9yx7ewrm": {
       "id": "a_9yx7ewrm",
       "at": "2026-12-15T14:35:53.173Z",
@@ -8134,16 +8065,6 @@
       "from": null,
       "to": null
     },
-    "a_b1x7ltu7": {
-      "id": "a_b1x7ltu7",
-      "at": "2026-10-31T04:24:09.792Z",
-      "src": "chat",
-      "type": "done",
-      "ref": "t_ot1bquuw",
-      "title": "Built neuromelanin tool for SPARK",
-      "from": null,
-      "to": null
-    },
     "a_b4syrb1a": {
       "id": "a_b4syrb1a",
       "at": "2026-11-19T17:31:44.282Z",
@@ -8161,26 +8082,6 @@
       "type": "done",
       "ref": "t_np7nqsxj",
       "title": "Attended TUBRIC scan",
-      "from": null,
-      "to": null
-    },
-    "a_b7255qme": {
-      "id": "a_b7255qme",
-      "at": "2026-10-31T04:24:09.693Z",
-      "src": "chat",
-      "type": "add",
-      "ref": "t_ot1bquuw",
-      "title": "Built neuromelanin tool for SPARK",
-      "from": null,
-      "to": "2026-10-30"
-    },
-    "a_bb057uen": {
-      "id": "a_bb057uen",
-      "at": "2026-10-31T17:31:30.979Z",
-      "src": "chat",
-      "type": "done",
-      "ref": "t_pnnjnz0a",
-      "title": "Made lunch for me and Lily + cleanup",
       "from": null,
       "to": null
     },
@@ -8241,16 +8142,6 @@
       "type": "undone",
       "ref": "t_l9sc2fp2",
       "title": "Email DTI draft",
-      "from": null,
-      "to": null
-    },
-    "a_cr74f46z": {
-      "id": "a_cr74f46z",
-      "at": "2026-10-31T18:40:11.691Z",
-      "src": "chat",
-      "type": "done",
-      "ref": "t_qcok2qlp",
-      "title": "Cancel Monday's appointment",
       "from": null,
       "to": null
     },
@@ -8604,26 +8495,6 @@
       "from": null,
       "to": null
     },
-    "a_nuphps4t": {
-      "id": "a_nuphps4t",
-      "at": "2026-10-31T17:31:21.551Z",
-      "src": "chat",
-      "type": "add",
-      "ref": "t_qu7ix4eb",
-      "title": "PSC: reach out to set up a call for Wednesday",
-      "from": null,
-      "to": "2026-11-02"
-    },
-    "a_nygb69e4": {
-      "id": "a_nygb69e4",
-      "at": "2026-10-31T18:40:12.016Z",
-      "src": "chat",
-      "type": "edit",
-      "ref": "t_v3h0fe51",
-      "title": "PSC client: reschedule Monday's session to Thursday",
-      "from": null,
-      "to": "title"
-    },
     "a_nykcwmq1": {
       "id": "a_nykcwmq1",
       "at": "2026-12-07T21:41:40.178Z",
@@ -8633,16 +8504,6 @@
       "title": "Laundry: another load",
       "from": null,
       "to": "2026-12-07"
-    },
-    "a_o36flsue": {
-      "id": "a_o36flsue",
-      "at": "2026-10-31T17:31:30.841Z",
-      "src": "chat",
-      "type": "add",
-      "ref": "t_pnnjnz0a",
-      "title": "Made lunch for me and Lily + cleanup",
-      "from": null,
-      "to": "2026-10-31"
     },
     "a_o8nd64ei": {
       "id": "a_o8nd64ei",
@@ -8704,16 +8565,6 @@
       "from": null,
       "to": "2026-11-11"
     },
-    "a_ppo5kw29": {
-      "id": "a_ppo5kw29",
-      "at": "2026-10-31T18:40:11.869Z",
-      "src": "chat",
-      "type": "add",
-      "ref": "t_v3h0fe51",
-      "title": "PSC client: reschedule Monday's session to Thursday",
-      "from": null,
-      "to": "2026-11-01"
-    },
     "a_pqdibgkh": {
       "id": "a_pqdibgkh",
       "at": "2026-11-12T17:56:16.290Z",
@@ -8723,16 +8574,6 @@
       "title": "ADIS reports: final wrap-up (99% done)",
       "from": null,
       "to": "2026-11-16"
-    },
-    "a_pt5h801f": {
-      "id": "a_pt5h801f",
-      "at": "2026-10-31T05:25:14.090Z",
-      "src": "chat",
-      "type": "add",
-      "ref": "t_arm4xh5u",
-      "title": "PSC client: scheduling for Monday's session",
-      "from": null,
-      "to": "2026-10-31"
     },
     "a_pw397ua1": {
       "id": "a_pw397ua1",
@@ -8751,16 +8592,6 @@
       "type": "done",
       "ref": "t_7yrhhri6",
       "title": "Cooked dinner",
-      "from": null,
-      "to": null
-    },
-    "a_qpj83p5p": {
-      "id": "a_qpj83p5p",
-      "at": "2026-10-31T04:24:09.437Z",
-      "src": "chat",
-      "type": "done",
-      "ref": "t_73aal7su",
-      "title": "DTI write-up",
       "from": null,
       "to": null
     },
@@ -8793,16 +8624,6 @@
       "title": "RSA + impact analyses: big work session",
       "from": null,
       "to": null
-    },
-    "a_rjwalamj": {
-      "id": "a_rjwalamj",
-      "at": "2026-10-31T04:24:09.899Z",
-      "src": "chat",
-      "type": "edit",
-      "ref": "t_46w5afv4",
-      "title": "Laundry: put away (other half)",
-      "from": null,
-      "to": "title,notes"
     },
     "a_rv50bw60": {
       "id": "a_rv50bw60",
@@ -8844,16 +8665,6 @@
       "from": null,
       "to": "done"
     },
-    "a_scj65iz7": {
-      "id": "a_scj65iz7",
-      "at": "2026-10-31T17:33:08.208Z",
-      "src": "chat",
-      "type": "add",
-      "ref": "t_o0derl3f",
-      "title": "Email Phil my report for the CAADC",
-      "from": null,
-      "to": "2026-11-01"
-    },
     "a_syiui4pu": {
       "id": "a_syiui4pu",
       "at": "2026-11-06T14:00:10.274Z",
@@ -8884,16 +8695,6 @@
       "from": null,
       "to": null
     },
-    "a_tfq8gjpr": {
-      "id": "a_tfq8gjpr",
-      "at": "2026-10-31T17:31:21.681Z",
-      "src": "chat",
-      "type": "edit",
-      "ref": "t_qu7ix4eb",
-      "title": "PSC: reach out to set up a call for Wednesday",
-      "from": null,
-      "to": "title"
-    },
     "a_timug94v": {
       "id": "a_timug94v",
       "at": "2026-11-12T17:56:16.501Z",
@@ -8914,16 +8715,6 @@
       "from": null,
       "to": "done"
     },
-    "a_tto0ve46": {
-      "id": "a_tto0ve46",
-      "at": "2026-10-31T04:24:09.551Z",
-      "src": "chat",
-      "type": "done",
-      "ref": "t_rtgnqdky",
-      "title": "RSA: analyses fix",
-      "from": null,
-      "to": null
-    },
     "a_u4vliqku": {
       "id": "a_u4vliqku",
       "at": "2026-11-05T18:26:29.498Z",
@@ -8931,16 +8722,6 @@
       "type": "edit",
       "ref": "t_r39hsx0f",
       "title": "Reschedule the appointment I cancelled",
-      "from": null,
-      "to": "title"
-    },
-    "a_uby42ryn": {
-      "id": "a_uby42ryn",
-      "at": "2026-10-31T05:25:14.192Z",
-      "src": "chat",
-      "type": "edit",
-      "ref": "t_arm4xh5u",
-      "title": "PSC client: scheduling for Monday's session",
       "from": null,
       "to": "title"
     },
@@ -8983,16 +8764,6 @@
       "title": "Reschedule the appointment I cancelled",
       "from": null,
       "to": null
-    },
-    "a_vc2kpa2i": {
-      "id": "a_vc2kpa2i",
-      "at": "2026-10-31T05:25:14.313Z",
-      "src": "chat",
-      "type": "add",
-      "ref": "t_qcok2qlp",
-      "title": "Cancel Monday's appointment",
-      "from": null,
-      "to": "2026-10-31"
     },
     "a_vdd0947f": {
       "id": "a_vdd0947f",
@@ -9123,16 +8894,6 @@
       "title": "ADIS reports: final wrap-up (99% done) / ADIS report 2",
       "from": null,
       "to": "done"
-    },
-    "a_xjfy95en": {
-      "id": "a_xjfy95en",
-      "at": "2026-10-31T17:37:14.527Z",
-      "src": "chat",
-      "type": "add",
-      "ref": "t_yz0tnrdk",
-      "title": "PSC client: send visit reminder for Thursday's session",
-      "from": null,
-      "to": "2026-11-01"
     },
     "a_xw1ywd4m": {
       "id": "a_xw1ywd4m",
