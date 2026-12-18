@@ -23,15 +23,15 @@
     "capOverrides": {}
   },
   "brief": {
-    "at": "2026-12-18T01:59:42.685Z",
+    "at": "2026-12-18T13:58:44.486Z",
     "headline": "4 things today.",
     "lines": [
-      "CHORES // Grocery run · Laundry · TUBRIC LinkedIn post · Closet reset. Most overdue: Grocery run (10d since last).",
-      "TOMORROW // Fri 12/18: nothing on the list yet"
+      "CHORES // Grocery run · Laundry · TUBRIC LinkedIn post · Closet reset. Most overdue: Grocery run (11d since last).",
+      "TOMORROW // Sat 12/19: nothing on the list yet"
     ],
     "asks": [
-      "Anything coming up for Grad roles?",
-      "Anything coming up for EF?"
+      "Anything coming up for Meetings?",
+      "Anything coming up for Ziggy?"
     ],
     "focus": []
   },
@@ -39,8 +39,8 @@
     "active": false
   },
   "sync": {
-    "lastClaudeSync": "2026-12-18T01:59:40.544Z",
-    "lastActivitySeen": "2026-12-18T01:59:40.544Z"
+    "lastClaudeSync": "2026-12-18T13:58:42.355Z",
+    "lastActivitySeen": "2026-12-18T13:58:42.355Z"
   },
   "cats": {
     "admin": {
@@ -7623,16 +7623,6 @@
       "from": "2026-11-16",
       "to": "2026-11-23"
     },
-    "a_1cz03lr6": {
-      "id": "a_1cz03lr6",
-      "at": "2026-11-02T20:31:24.997Z",
-      "src": "chat",
-      "type": "edit",
-      "ref": "t_o0derl3f",
-      "title": "Email Phil my report for the CAADC",
-      "from": null,
-      "to": "title,cat"
-    },
     "a_1ffta4p9": {
       "id": "a_1ffta4p9",
       "at": "2026-11-12T04:29:13.512Z",
@@ -7793,16 +7783,6 @@
       "from": null,
       "to": null
     },
-    "a_4e829mfp": {
-      "id": "a_4e829mfp",
-      "at": "2026-11-02T14:09:21.672Z",
-      "src": "chat",
-      "type": "move",
-      "ref": "t_6gvlanfd",
-      "title": "Laundry: one more push",
-      "from": "2026-11-01",
-      "to": "2026-11-02"
-    },
     "a_4p3xmld6": {
       "id": "a_4p3xmld6",
       "at": "2026-11-05T18:26:29.038Z",
@@ -7832,16 +7812,6 @@
       "title": "Send client survey",
       "from": null,
       "to": "2026-12-11"
-    },
-    "a_5ngodjsd": {
-      "id": "a_5ngodjsd",
-      "at": "2026-11-02T14:09:11.702Z",
-      "src": "chat",
-      "type": "done",
-      "ref": "t_v3h0fe51",
-      "title": "PSC client: reschedule Monday's session to Thursday",
-      "from": null,
-      "to": null
     },
     "a_5nx69zyg": {
       "id": "a_5nx69zyg",
@@ -7932,16 +7902,6 @@
       "title": "Email Phil my report for the CAADC",
       "from": null,
       "to": null
-    },
-    "a_7uh9a1ps": {
-      "id": "a_7uh9a1ps",
-      "at": "2026-11-02T14:09:12.008Z",
-      "src": "chat",
-      "type": "add",
-      "ref": "t_6gvlanfd",
-      "title": "Laundry: one more push",
-      "from": null,
-      "to": "2026-11-01"
     },
     "a_86p8zmfa": {
       "id": "a_86p8zmfa",
@@ -8103,16 +8063,6 @@
       "from": null,
       "to": null
     },
-    "a_bmr4hiyy": {
-      "id": "a_bmr4hiyy",
-      "at": "2026-11-02T14:09:11.825Z",
-      "src": "chat",
-      "type": "done",
-      "ref": "t_46w5afv4",
-      "title": "Laundry: put away (other half)",
-      "from": null,
-      "to": null
-    },
     "a_bxe64tti": {
       "id": "a_bxe64tti",
       "at": "2026-11-10T05:20:16.652Z",
@@ -8262,16 +8212,6 @@
       "title": "Resend Judith the WPPSI report",
       "from": null,
       "to": null
-    },
-    "a_gafi6l1v": {
-      "id": "a_gafi6l1v",
-      "at": "2026-11-02T14:20:54.230Z",
-      "src": "chat",
-      "type": "edit",
-      "ref": "t_yz0tnrdk",
-      "title": "PSC client: send visit reminder for Thursday's session",
-      "from": null,
-      "to": "title,plan"
     },
     "a_glcidzaz": {
       "id": "a_glcidzaz",
@@ -8473,16 +8413,6 @@
       "from": null,
       "to": null
     },
-    "a_lygn43vx": {
-      "id": "a_lygn43vx",
-      "at": "2026-11-02T14:09:12.133Z",
-      "src": "chat",
-      "type": "move",
-      "ref": "t_o0derl3f",
-      "title": "Email Phil my report for the CAADC",
-      "from": "2026-11-01",
-      "to": "2026-11-02"
-    },
     "a_m02lni5y": {
       "id": "a_m02lni5y",
       "at": "2026-11-12T17:58:35.760Z",
@@ -8642,16 +8572,6 @@
       "title": "Privacy scrub",
       "from": null,
       "to": "5 fields"
-    },
-    "a_rxyrf4f8": {
-      "id": "a_rxyrf4f8",
-      "at": "2026-11-02T14:09:11.553Z",
-      "src": "chat",
-      "type": "chore",
-      "ref": "c_k6mbnv2u",
-      "title": "TUBRIC LinkedIn post",
-      "from": null,
-      "to": "2026-11-01"
     },
     "a_s0e1iavi": {
       "id": "a_s0e1iavi",
