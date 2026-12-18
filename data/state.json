@@ -23,11 +23,12 @@
     "capOverrides": {}
   },
   "brief": {
-    "at": "2026-12-18T13:58:44.486Z",
-    "headline": "4 things today.",
+    "at": "2026-12-18T16:26:29.922Z",
+    "headline": "3 things today.",
     "lines": [
       "CHORES // Grocery run · Laundry · TUBRIC LinkedIn post · Closet reset. Most overdue: Grocery run (11d since last).",
-      "TOMORROW // Sat 12/19: nothing on the list yet"
+      "TOMORROW // Sat 12/19: nothing on the list yet",
+      "DONE // 1 today"
     ],
     "asks": [
       "Anything coming up for Meetings?",
@@ -39,8 +40,8 @@
     "active": false
   },
   "sync": {
-    "lastClaudeSync": "2026-12-18T13:58:42.355Z",
-    "lastActivitySeen": "2026-12-18T13:58:42.355Z"
+    "lastClaudeSync": "2026-12-18T16:26:27.912Z",
+    "lastActivitySeen": "2026-12-18T16:26:27.912Z"
   },
   "cats": {
     "admin": {
@@ -1221,7 +1222,7 @@
       "id": "t_2uhe0jez",
       "title": "Make sure class registration is good",
       "cat": "admin",
-      "status": "todo",
+      "status": "done",
       "due": null,
       "time": null,
       "plan": "2026-12-17",
@@ -1237,8 +1238,8 @@
       "moved": 1,
       "win": false,
       "created": "2026-12-04T00:05:55.757Z",
-      "updated": "2026-12-15T14:36:24.135Z",
-      "doneAt": null,
+      "updated": "2026-12-18T16:26:29.696Z",
+      "doneAt": "2026-12-18T16:26:29.696Z",
       "src": "chat"
     },
     "t_2zenoc5j": {
@@ -8422,6 +8423,16 @@
       "title": "Laundry + tidy up (tonight)",
       "from": null,
       "to": "2026-11-12"
+    },
+    "a_mmlmxovw": {
+      "id": "a_mmlmxovw",
+      "at": "2026-12-18T16:26:29.696Z",
+      "src": "chat",
+      "type": "done",
+      "ref": "t_2uhe0jez",
+      "title": "Make sure class registration is good",
+      "from": null,
+      "to": null
     },
     "a_mvci2s1u": {
       "id": "a_mvci2s1u",
