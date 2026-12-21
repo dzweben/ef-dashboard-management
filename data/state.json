@@ -23,15 +23,15 @@
     "capOverrides": {}
   },
   "brief": {
-    "at": "2026-12-21T01:59:56.833Z",
+    "at": "2026-12-21T13:58:43.566Z",
     "headline": "3 things today.",
     "lines": [
-      "CHORES // Grocery run · Laundry · TUBRIC LinkedIn post · Closet reset · +1 more. Most overdue: Grocery run (13d since last).",
-      "TOMORROW // Mon 12/21: nothing on the list yet"
+      "CHORES // Grocery run · Laundry · TUBRIC LinkedIn post · Closet reset · +2 more. Most overdue: Grocery run (14d since last).",
+      "TOMORROW // Tue 12/22: nothing on the list yet"
     ],
     "asks": [
-      "LEARN: nothing open and quiet for 3+ weeks. Still active, or archive it?",
-      "Fun: nothing open and quiet for 3+ weeks. Still active, or archive it?"
+      "Anything coming up for Undergrad?",
+      "Anything coming up for Grad roles?"
     ],
     "focus": []
   },
@@ -39,8 +39,8 @@
     "active": false
   },
   "sync": {
-    "lastClaudeSync": "2026-12-21T01:59:54.921Z",
-    "lastActivitySeen": "2026-12-21T01:59:54.921Z"
+    "lastClaudeSync": "2026-12-21T13:58:41.410Z",
+    "lastActivitySeen": "2026-12-21T13:58:41.410Z"
   },
   "cats": {
     "admin": {
@@ -7633,16 +7633,6 @@
       "from": null,
       "to": null
     },
-    "a_1spq7wjh": {
-      "id": "a_1spq7wjh",
-      "at": "2026-11-05T18:26:29.388Z",
-      "src": "chat",
-      "type": "add",
-      "ref": "t_r39hsx0f",
-      "title": "Reschedule the appointment I cancelled",
-      "from": null,
-      "to": "2026-11-05"
-    },
     "a_20q76kfr": {
       "id": "a_20q76kfr",
       "at": "2026-12-04T00:05:55.584Z",
@@ -7723,16 +7713,6 @@
       "from": null,
       "to": "notes"
     },
-    "a_30xls6ul": {
-      "id": "a_30xls6ul",
-      "at": "2026-11-05T18:26:29.246Z",
-      "src": "chat",
-      "type": "done",
-      "ref": "t_yz0tnrdk",
-      "title": "PSC client: send visit reminder for Thursday's session",
-      "from": null,
-      "to": null
-    },
     "a_3dzoidxh": {
       "id": "a_3dzoidxh",
       "at": "2026-12-07T21:41:31.542Z",
@@ -7782,16 +7762,6 @@
       "title": "Laundry",
       "from": null,
       "to": null
-    },
-    "a_4p3xmld6": {
-      "id": "a_4p3xmld6",
-      "at": "2026-11-05T18:26:29.038Z",
-      "src": "chat",
-      "type": "add",
-      "ref": "t_44gq52ga",
-      "title": "Clinical notes: finish the rest",
-      "from": null,
-      "to": "2026-11-05"
     },
     "a_5aftiosm": {
       "id": "a_5aftiosm",
@@ -7993,16 +7963,6 @@
       "from": null,
       "to": "2026-11-09"
     },
-    "a_an843xoy": {
-      "id": "a_an843xoy",
-      "at": "2026-11-05T18:26:28.910Z",
-      "src": "chat",
-      "type": "done",
-      "ref": "t_wa5uzzs6",
-      "title": "Clinical notes",
-      "from": null,
-      "to": null
-    },
     "a_awo2yegh": {
       "id": "a_awo2yegh",
       "at": "2026-11-12T04:29:14.271Z",
@@ -8193,16 +8153,6 @@
       "from": null,
       "to": "title"
     },
-    "a_fz4j4vz1": {
-      "id": "a_fz4j4vz1",
-      "at": "2026-11-05T18:26:28.775Z",
-      "src": "chat",
-      "type": "move",
-      "ref": "t_abcdjason",
-      "title": "Start ABCD work for Jason",
-      "from": "2026-11-04",
-      "to": "2026-11-09"
-    },
     "a_g07ondqj": {
       "id": "a_g07ondqj",
       "at": "2026-12-13T23:08:38.182Z",
@@ -8210,16 +8160,6 @@
       "type": "done",
       "ref": "t_a2e7wenx",
       "title": "Resend Judith the WPPSI report",
-      "from": null,
-      "to": null
-    },
-    "a_glcidzaz": {
-      "id": "a_glcidzaz",
-      "at": "2026-11-05T18:26:29.141Z",
-      "src": "chat",
-      "type": "done",
-      "ref": "t_qu7ix4eb",
-      "title": "PSC: reach out to set up a call for Wednesday",
       "from": null,
       "to": null
     },
@@ -8272,16 +8212,6 @@
       "title": "Convert a client's ROM",
       "from": null,
       "to": "title"
-    },
-    "a_hduodqp7": {
-      "id": "a_hduodqp7",
-      "at": "2026-11-05T18:26:28.637Z",
-      "src": "chat",
-      "type": "chore",
-      "ref": "c_floor1",
-      "title": "Clean first floor",
-      "from": null,
-      "to": "2026-11-04"
     },
     "a_hf42y62c": {
       "id": "a_hf42y62c",
@@ -8653,16 +8583,6 @@
       "from": null,
       "to": "done"
     },
-    "a_u4vliqku": {
-      "id": "a_u4vliqku",
-      "at": "2026-11-05T18:26:29.498Z",
-      "src": "chat",
-      "type": "edit",
-      "ref": "t_r39hsx0f",
-      "title": "Reschedule the appointment I cancelled",
-      "from": null,
-      "to": "title"
-    },
     "a_v1y6udwo": {
       "id": "a_v1y6udwo",
       "at": "2026-11-12T17:56:16.393Z",
@@ -8682,16 +8602,6 @@
       "title": "Clinical prep reading (50-100 pages)",
       "from": null,
       "to": "2026-11-09"
-    },
-    "a_v823wgd2": {
-      "id": "a_v823wgd2",
-      "at": "2026-11-05T18:26:28.529Z",
-      "src": "chat",
-      "type": "chore",
-      "ref": "c_laundry",
-      "title": "Laundry",
-      "from": null,
-      "to": "2026-11-03"
     },
     "a_vbl5j8zp": {
       "id": "a_vbl5j8zp",
@@ -8850,16 +8760,6 @@
       "type": "drop",
       "ref": "t_sjv8ghxt",
       "title": "Convert a client's ROM",
-      "from": null,
-      "to": null
-    },
-    "a_ysuqpbfn": {
-      "id": "a_ysuqpbfn",
-      "at": "2026-11-05T18:26:28.424Z",
-      "src": "chat",
-      "type": "done",
-      "ref": "t_6gvlanfd",
-      "title": "Laundry: one more push",
       "from": null,
       "to": null
     },
