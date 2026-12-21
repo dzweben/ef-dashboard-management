@@ -23,8 +23,8 @@
     "capOverrides": {}
   },
   "brief": {
-    "at": "2026-12-21T13:58:43.566Z",
-    "headline": "3 things today.",
+    "at": "2026-12-21T20:53:43.421Z",
+    "headline": "6 things today.",
     "lines": [
       "CHORES // Grocery run · Laundry · TUBRIC LinkedIn post · Closet reset · +2 more. Most overdue: Grocery run (14d since last).",
       "TOMORROW // Tue 12/22: nothing on the list yet"
@@ -39,8 +39,8 @@
     "active": false
   },
   "sync": {
-    "lastClaudeSync": "2026-12-21T13:58:41.410Z",
-    "lastActivitySeen": "2026-12-21T13:58:41.410Z"
+    "lastClaudeSync": "2026-12-21T20:53:41.215Z",
+    "lastActivitySeen": "2026-12-21T20:53:41.215Z"
   },
   "cats": {
     "admin": {
@@ -881,6 +881,30 @@
     }
   },
   "tasks": {
+    "t_0854d21j": {
+      "id": "t_0854d21j",
+      "title": "Therapy notes for current clients",
+      "cat": "psc",
+      "status": "todo",
+      "due": null,
+      "time": null,
+      "plan": "2026-12-21",
+      "est": null,
+      "spent": 0,
+      "blocks": [],
+      "project": null,
+      "prio": 1,
+      "kind": "task",
+      "notes": "",
+      "subs": [],
+      "triage": false,
+      "moved": 0,
+      "win": false,
+      "created": "2026-12-21T20:53:43.198Z",
+      "updated": "2026-12-21T20:53:43.198Z",
+      "doneAt": null,
+      "src": "chat"
+    },
     "t_0hh5ulmb": {
       "id": "t_0hh5ulmb",
       "title": "Packed Lily a lunch + made her breakfast",
@@ -5657,6 +5681,30 @@
       "doneAt": "2026-11-09T16:00:00.000Z",
       "src": "chat"
     },
+    "t_r4f7c9ti": {
+      "id": "t_r4f7c9ti",
+      "title": "Titanium closeouts: both WPPSIs",
+      "cat": "psc",
+      "status": "todo",
+      "due": null,
+      "time": null,
+      "plan": "2026-12-21",
+      "est": null,
+      "spent": 0,
+      "blocks": [],
+      "project": null,
+      "prio": 1,
+      "kind": "task",
+      "notes": "",
+      "subs": [],
+      "triage": false,
+      "moved": 0,
+      "win": false,
+      "created": "2026-12-21T20:53:42.981Z",
+      "updated": "2026-12-21T20:53:42.981Z",
+      "doneAt": null,
+      "src": "chat"
+    },
     "t_rc0owh8i": {
       "id": "t_rc0owh8i",
       "title": "Rerun PPI for Teij email",
@@ -7132,6 +7180,30 @@
       "doneAt": "2026-08-14T17:00:00.000Z",
       "src": "import"
     },
+    "t_yua1xzus": {
+      "id": "t_yua1xzus",
+      "title": "Titanium closeouts: 4 inactive cases",
+      "cat": "psc",
+      "status": "todo",
+      "due": null,
+      "time": null,
+      "plan": "2026-12-21",
+      "est": null,
+      "spent": 0,
+      "blocks": [],
+      "project": null,
+      "prio": 1,
+      "kind": "task",
+      "notes": "",
+      "subs": [],
+      "triage": false,
+      "moved": 0,
+      "win": false,
+      "created": "2026-12-21T20:53:43.089Z",
+      "updated": "2026-12-21T20:53:43.089Z",
+      "doneAt": null,
+      "src": "chat"
+    },
     "t_yz0tnrdk": {
       "id": "t_yz0tnrdk",
       "title": "PSC client: send visit reminder for Thursday's session",
@@ -7913,6 +7985,16 @@
       "from": null,
       "to": null
     },
+    "a_8yq63r0g": {
+      "id": "a_8yq63r0g",
+      "at": "2026-12-21T20:53:43.198Z",
+      "src": "chat",
+      "type": "add",
+      "ref": "t_0854d21j",
+      "title": "Therapy notes for current clients",
+      "from": null,
+      "to": "2026-12-21"
+    },
     "a_91scn91p": {
       "id": "a_91scn91p",
       "at": "2026-12-12T22:55:28.207Z",
@@ -8353,6 +8435,16 @@
       "from": null,
       "to": "2026-11-12"
     },
+    "a_mjydck8c": {
+      "id": "a_mjydck8c",
+      "at": "2026-12-21T20:53:42.981Z",
+      "src": "chat",
+      "type": "add",
+      "ref": "t_r4f7c9ti",
+      "title": "Titanium closeouts: both WPPSIs",
+      "from": null,
+      "to": "2026-12-21"
+    },
     "a_mmlmxovw": {
       "id": "a_mmlmxovw",
       "at": "2026-12-18T16:26:29.696Z",
@@ -8582,6 +8674,16 @@
       "title": "ADIS reports: final wrap-up (99% done) / ADIS report 1",
       "from": null,
       "to": "done"
+    },
+    "a_uto34173": {
+      "id": "a_uto34173",
+      "at": "2026-12-21T20:53:43.089Z",
+      "src": "chat",
+      "type": "add",
+      "ref": "t_yua1xzus",
+      "title": "Titanium closeouts: 4 inactive cases",
+      "from": null,
+      "to": "2026-12-21"
     },
     "a_v1y6udwo": {
       "id": "a_v1y6udwo",
