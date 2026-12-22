@@ -23,15 +23,15 @@
     "capOverrides": {}
   },
   "brief": {
-    "at": "2026-12-22T01:59:38.606Z",
+    "at": "2026-12-22T13:58:35.572Z",
     "headline": "6 things today.",
     "lines": [
-      "CHORES // Grocery run · Laundry · TUBRIC LinkedIn post · Closet reset · +2 more. Most overdue: Grocery run (14d since last).",
-      "TOMORROW // Tue 12/22: nothing on the list yet"
+      "CHORES // Grocery run · Laundry · TUBRIC LinkedIn post · Closet reset · +2 more. Most overdue: Grocery run (15d since last).",
+      "TOMORROW // Wed 12/23: nothing on the list yet"
     ],
     "asks": [
-      "Anything coming up for Undergrad?",
-      "Anything coming up for Grad roles?"
+      "Anything coming up for EF?",
+      "Anything coming up for Meetings?"
     ],
     "focus": []
   },
@@ -39,8 +39,8 @@
     "active": false
   },
   "sync": {
-    "lastClaudeSync": "2026-12-22T01:59:36.295Z",
-    "lastActivitySeen": "2026-12-22T01:59:36.295Z"
+    "lastClaudeSync": "2026-12-22T13:58:33.124Z",
+    "lastActivitySeen": "2026-12-22T13:58:33.124Z"
   },
   "cats": {
     "admin": {
@@ -7715,16 +7715,6 @@
       "from": null,
       "to": "2026-12-04"
     },
-    "a_225m3qwh": {
-      "id": "a_225m3qwh",
-      "at": "2026-11-06T14:00:10.484Z",
-      "src": "chat",
-      "type": "done",
-      "ref": "t_76wb31ss",
-      "title": "Closet reset",
-      "from": null,
-      "to": null
-    },
     "a_22jliapv": {
       "id": "a_22jliapv",
       "at": "2026-12-13T17:09:50.989Z",
@@ -7795,16 +7785,6 @@
       "from": null,
       "to": null
     },
-    "a_3pqm9479": {
-      "id": "a_3pqm9479",
-      "at": "2026-11-06T13:59:58.049Z",
-      "src": "chat",
-      "type": "move",
-      "ref": "t_abcdjason",
-      "title": "Start ABCD work for Jason",
-      "from": "2026-11-09",
-      "to": "2026-12-01"
-    },
     "a_3yl2evha": {
       "id": "a_3yl2evha",
       "at": "2026-12-04T00:05:55.500Z",
@@ -7855,16 +7835,6 @@
       "from": null,
       "to": "2026-12-11"
     },
-    "a_5nx69zyg": {
-      "id": "a_5nx69zyg",
-      "at": "2026-11-06T13:59:58.171Z",
-      "src": "chat",
-      "type": "add",
-      "ref": "t_sjv8ghxt",
-      "title": "Convert a client's ROM",
-      "from": null,
-      "to": "2026-11-06"
-    },
     "a_60c4s334": {
       "id": "a_60c4s334",
       "at": "2026-11-19T17:32:25.418Z",
@@ -7884,16 +7854,6 @@
       "title": "Closet reset",
       "from": null,
       "to": null
-    },
-    "a_6vxsy981": {
-      "id": "a_6vxsy981",
-      "at": "2026-11-06T14:00:10.044Z",
-      "src": "chat",
-      "type": "add",
-      "ref": "t_73ki1zwh",
-      "title": "Watered 1/3 of the plants",
-      "from": null,
-      "to": "2026-11-05"
     },
     "a_79t3z9r3": {
       "id": "a_79t3z9r3",
@@ -7944,16 +7904,6 @@
       "title": "Email Phil my report for the CAADC",
       "from": null,
       "to": null
-    },
-    "a_86p8zmfa": {
-      "id": "a_86p8zmfa",
-      "at": "2026-11-06T14:00:10.587Z",
-      "src": "chat",
-      "type": "chore",
-      "ref": "c_closet",
-      "title": "Closet reset",
-      "from": null,
-      "to": "2026-11-05"
     },
     "a_89jw73g0": {
       "id": "a_89jw73g0",
@@ -8185,16 +8135,6 @@
       "from": null,
       "to": null
     },
-    "a_ebnlbqdq": {
-      "id": "a_ebnlbqdq",
-      "at": "2026-11-06T14:00:10.382Z",
-      "src": "chat",
-      "type": "done",
-      "ref": "t_h4q9tele",
-      "title": "Finished all client rescheduling",
-      "from": null,
-      "to": null
-    },
     "a_ehkl89l9": {
       "id": "a_ehkl89l9",
       "at": "2026-11-12T17:56:15.895Z",
@@ -8285,16 +8225,6 @@
       "from": null,
       "to": "2026-11-18"
     },
-    "a_h7j4hwzn": {
-      "id": "a_h7j4hwzn",
-      "at": "2026-11-06T13:59:58.279Z",
-      "src": "chat",
-      "type": "edit",
-      "ref": "t_sjv8ghxt",
-      "title": "Convert a client's ROM",
-      "from": null,
-      "to": "title"
-    },
     "a_hf42y62c": {
       "id": "a_hf42y62c",
       "at": "2026-12-13T23:10:08.489Z",
@@ -8364,16 +8294,6 @@
       "title": "Cooked dinner",
       "from": null,
       "to": "2026-11-11"
-    },
-    "a_jwx3i93l": {
-      "id": "a_jwx3i93l",
-      "at": "2026-11-06T14:00:10.156Z",
-      "src": "chat",
-      "type": "done",
-      "ref": "t_73ki1zwh",
-      "title": "Watered 1/3 of the plants",
-      "from": null,
-      "to": null
     },
     "a_kh19lm4b": {
       "id": "a_kh19lm4b",
@@ -8624,16 +8544,6 @@
       "title": "Switch bill payments to Capital One / Squarespace bill",
       "from": null,
       "to": "done"
-    },
-    "a_syiui4pu": {
-      "id": "a_syiui4pu",
-      "at": "2026-11-06T14:00:10.274Z",
-      "src": "chat",
-      "type": "add",
-      "ref": "t_h4q9tele",
-      "title": "Finished all client rescheduling",
-      "from": null,
-      "to": "2026-11-05"
     },
     "a_t62ec8jj": {
       "id": "a_t62ec8jj",
