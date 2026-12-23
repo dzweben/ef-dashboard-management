@@ -23,8 +23,8 @@
     "capOverrides": {}
   },
   "brief": {
-    "at": "2026-12-23T05:51:21.590Z",
-    "headline": "7 things today.",
+    "at": "2026-12-23T05:51:46.126Z",
+    "headline": "8 things today.",
     "lines": [
       "CHORES // Grocery run · Laundry · TUBRIC LinkedIn post · Closet reset · +2 more. Most overdue: Grocery run (16d since last).",
       "TOMORROW // Thu 12/24: nothing on the list yet"
@@ -39,8 +39,8 @@
     "active": false
   },
   "sync": {
-    "lastClaudeSync": "2026-12-23T05:51:14.058Z",
-    "lastActivitySeen": "2026-12-23T05:51:14.058Z"
+    "lastClaudeSync": "2026-12-23T05:51:44.500Z",
+    "lastActivitySeen": "2026-12-23T05:51:44.500Z"
   },
   "cats": {
     "admin": {
@@ -3917,6 +3917,30 @@
       "updated": "2026-07-08T17:00:00.000Z",
       "doneAt": "2026-07-08T17:00:00.000Z",
       "src": "import"
+    },
+    "t_ia1xmmb8": {
+      "id": "t_ia1xmmb8",
+      "title": "2 e-ADIS for SDN: completions + uploads",
+      "cat": "sdn",
+      "status": "todo",
+      "due": null,
+      "time": null,
+      "plan": "2026-12-23",
+      "est": null,
+      "spent": 0,
+      "blocks": [],
+      "project": null,
+      "prio": 1,
+      "kind": "task",
+      "notes": "",
+      "subs": [],
+      "triage": false,
+      "moved": 0,
+      "win": false,
+      "created": "2026-12-23T05:51:45.961Z",
+      "updated": "2026-12-23T05:51:45.961Z",
+      "doneAt": null,
+      "src": "chat"
     },
     "t_irm5bjiz": {
       "id": "t_irm5bjiz",
@@ -7818,6 +7842,16 @@
       "title": "Laundry",
       "from": null,
       "to": null
+    },
+    "a_4zjrk0jg": {
+      "id": "a_4zjrk0jg",
+      "at": "2026-12-23T05:51:45.961Z",
+      "src": "chat",
+      "type": "add",
+      "ref": "t_ia1xmmb8",
+      "title": "2 e-ADIS for SDN: completions + uploads",
+      "from": null,
+      "to": "2026-12-23"
     },
     "a_5aftiosm": {
       "id": "a_5aftiosm",
