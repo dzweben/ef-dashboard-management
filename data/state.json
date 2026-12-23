@@ -23,7 +23,7 @@
     "capOverrides": {}
   },
   "brief": {
-    "at": "2026-12-23T05:51:46.126Z",
+    "at": "2026-12-23T05:52:07.010Z",
     "headline": "8 things today.",
     "lines": [
       "CHORES // Grocery run · Laundry · TUBRIC LinkedIn post · Closet reset · +2 more. Most overdue: Grocery run (16d since last).",
@@ -39,8 +39,8 @@
     "active": false
   },
   "sync": {
-    "lastClaudeSync": "2026-12-23T05:51:44.500Z",
-    "lastActivitySeen": "2026-12-23T05:51:44.500Z"
+    "lastClaudeSync": "2026-12-23T05:52:05.559Z",
+    "lastActivitySeen": "2026-12-23T05:52:05.559Z"
   },
   "cats": {
     "admin": {
@@ -5443,7 +5443,7 @@
     },
     "t_p2iv9lz6": {
       "id": "t_p2iv9lz6",
-      "title": "CAADC: both uploads",
+      "title": "CAADC: 3 uploads",
       "cat": "caadc",
       "status": "todo",
       "due": null,
@@ -5461,7 +5461,7 @@
       "moved": 0,
       "win": false,
       "created": "2026-12-23T05:51:21.426Z",
-      "updated": "2026-12-23T05:51:21.426Z",
+      "updated": "2026-12-23T05:52:06.840Z",
       "doneAt": null,
       "src": "chat"
     },
@@ -7753,6 +7753,16 @@
       "from": null,
       "to": "2026-12-04"
     },
+    "a_21tnbnoa": {
+      "id": "a_21tnbnoa",
+      "at": "2026-12-23T05:52:06.840Z",
+      "src": "chat",
+      "type": "edit",
+      "ref": "t_p2iv9lz6",
+      "title": "CAADC: 3 uploads",
+      "from": null,
+      "to": "title"
+    },
     "a_22jliapv": {
       "id": "a_22jliapv",
       "at": "2026-12-13T17:09:50.989Z",
@@ -8799,7 +8809,7 @@
       "src": "chat",
       "type": "add",
       "ref": "t_p2iv9lz6",
-      "title": "CAADC: both uploads",
+      "title": "CAADC: 3 uploads",
       "from": null,
       "to": "2026-12-23"
     },
