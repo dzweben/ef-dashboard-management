@@ -23,15 +23,15 @@
     "capOverrides": {}
   },
   "brief": {
-    "at": "2026-12-23T01:59:39.944Z",
-    "headline": "6 things today.",
+    "at": "2026-12-23T05:51:21.590Z",
+    "headline": "7 things today.",
     "lines": [
-      "CHORES // Grocery run · Laundry · TUBRIC LinkedIn post · Closet reset · +2 more. Most overdue: Grocery run (15d since last).",
-      "TOMORROW // Wed 12/23: nothing on the list yet"
+      "CHORES // Grocery run · Laundry · TUBRIC LinkedIn post · Closet reset · +2 more. Most overdue: Grocery run (16d since last).",
+      "TOMORROW // Thu 12/24: nothing on the list yet"
     ],
     "asks": [
-      "Anything coming up for EF?",
-      "Anything coming up for Meetings?"
+      "Anything coming up for Ziggy?",
+      "Anything coming up for coursework?"
     ],
     "focus": []
   },
@@ -39,8 +39,8 @@
     "active": false
   },
   "sync": {
-    "lastClaudeSync": "2026-12-23T01:59:37.771Z",
-    "lastActivitySeen": "2026-12-23T01:59:37.771Z"
+    "lastClaudeSync": "2026-12-23T05:51:14.058Z",
+    "lastActivitySeen": "2026-12-23T05:51:14.058Z"
   },
   "cats": {
     "admin": {
@@ -5417,6 +5417,30 @@
       "doneAt": "2026-08-03T17:00:00.000Z",
       "src": "import"
     },
+    "t_p2iv9lz6": {
+      "id": "t_p2iv9lz6",
+      "title": "CAADC: both uploads",
+      "cat": "caadc",
+      "status": "todo",
+      "due": null,
+      "time": null,
+      "plan": "2026-12-23",
+      "est": null,
+      "spent": 0,
+      "blocks": [],
+      "project": null,
+      "prio": 1,
+      "kind": "task",
+      "notes": "",
+      "subs": [],
+      "triage": false,
+      "moved": 0,
+      "win": false,
+      "created": "2026-12-23T05:51:21.426Z",
+      "updated": "2026-12-23T05:51:21.426Z",
+      "doneAt": null,
+      "src": "chat"
+    },
     "t_p3jb0a50": {
       "id": "t_p3jb0a50",
       "title": "Work on NCVS",
@@ -7645,16 +7669,6 @@
     }
   },
   "activity": {
-    "a_08j7voq0": {
-      "id": "a_08j7voq0",
-      "at": "2026-11-07T05:38:06.048Z",
-      "src": "chat",
-      "type": "add",
-      "ref": "t_drnf04dv",
-      "title": "Pruned the plants",
-      "from": null,
-      "to": "2026-11-06"
-    },
     "a_0ekcddyp": {
       "id": "a_0ekcddyp",
       "at": "2026-11-30T00:52:48.459Z",
@@ -7724,16 +7738,6 @@
       "title": "Sign two DocuSigns",
       "from": null,
       "to": null
-    },
-    "a_29u3kknt": {
-      "id": "a_29u3kknt",
-      "at": "2026-11-07T05:38:05.958Z",
-      "src": "chat",
-      "type": "chore",
-      "ref": "c_plants",
-      "title": "Water plants",
-      "from": null,
-      "to": "2026-11-06"
     },
     "a_2ceatslj": {
       "id": "a_2ceatslj",
@@ -7954,16 +7958,6 @@
       "title": "Resend Judith the WPPSI report",
       "from": null,
       "to": "2026-12-13"
-    },
-    "a_95gcmzjs": {
-      "id": "a_95gcmzjs",
-      "at": "2026-11-07T05:38:06.206Z",
-      "src": "chat",
-      "type": "done",
-      "ref": "t_ztes4t22",
-      "title": "Multivariate homework",
-      "from": null,
-      "to": null
     },
     "a_9yx7ewrm": {
       "id": "a_9yx7ewrm",
@@ -8425,16 +8419,6 @@
       "from": null,
       "to": "2026-12-09"
     },
-    "a_pho1hrz9": {
-      "id": "a_pho1hrz9",
-      "at": "2026-11-07T05:38:06.128Z",
-      "src": "chat",
-      "type": "done",
-      "ref": "t_drnf04dv",
-      "title": "Pruned the plants",
-      "from": null,
-      "to": null
-    },
     "a_pjliji3z": {
       "id": "a_pjliji3z",
       "at": "2026-11-19T17:32:03.692Z",
@@ -8775,15 +8759,15 @@
       "from": null,
       "to": null
     },
-    "a_z4ee9k13": {
-      "id": "a_z4ee9k13",
-      "at": "2026-11-07T05:38:06.297Z",
+    "a_z9ffaalg": {
+      "id": "a_z9ffaalg",
+      "at": "2026-12-23T05:51:21.426Z",
       "src": "chat",
-      "type": "edit",
-      "ref": "t_sjv8ghxt",
-      "title": "Convert a client's ROM",
+      "type": "add",
+      "ref": "t_p2iv9lz6",
+      "title": "CAADC: both uploads",
       "from": null,
-      "to": "title"
+      "to": "2026-12-23"
     },
     "a_zadphvjf": {
       "id": "a_zadphvjf",
