@@ -23,8 +23,8 @@
     "capOverrides": {}
   },
   "brief": {
-    "at": "2026-12-24T13:58:48.578Z",
-    "headline": "8 things today.",
+    "at": "2026-12-24T19:34:09.269Z",
+    "headline": "10 things today.",
     "lines": [
       "CHORES // Grocery run · Laundry · TUBRIC LinkedIn post · Closet reset · +2 more. Most overdue: Grocery run (17d since last).",
       "TOMORROW // Fri 12/25: nothing on the list yet"
@@ -39,8 +39,8 @@
     "active": false
   },
   "sync": {
-    "lastClaudeSync": "2026-12-24T13:58:46.250Z",
-    "lastActivitySeen": "2026-12-24T13:58:46.250Z"
+    "lastClaudeSync": "2026-12-24T19:34:01.515Z",
+    "lastActivitySeen": "2026-12-24T19:34:01.515Z"
   },
   "cats": {
     "admin": {
@@ -1792,6 +1792,30 @@
       "updated": "2026-08-04T17:00:00.000Z",
       "doneAt": "2026-08-04T17:00:00.000Z",
       "src": "import"
+    },
+    "t_643nu1x3": {
+      "id": "t_643nu1x3",
+      "title": "Check my SDN server for fixes",
+      "cat": "sdn",
+      "status": "todo",
+      "due": null,
+      "time": null,
+      "plan": "2026-12-24",
+      "est": null,
+      "spent": 0,
+      "blocks": [],
+      "project": null,
+      "prio": 1,
+      "kind": "task",
+      "notes": "",
+      "subs": [],
+      "triage": false,
+      "moved": 0,
+      "win": false,
+      "created": "2026-12-24T19:34:09.105Z",
+      "updated": "2026-12-24T19:34:09.105Z",
+      "doneAt": null,
+      "src": "chat"
     },
     "t_66n5ygjv": {
       "id": "t_66n5ygjv",
@@ -7180,6 +7204,30 @@
       "doneAt": "2026-10-05T14:17:13.279Z",
       "src": "chat"
     },
+    "t_ym69l3z7": {
+      "id": "t_ym69l3z7",
+      "title": "Set up the applicant interviews",
+      "cat": "admin",
+      "status": "todo",
+      "due": null,
+      "time": null,
+      "plan": "2026-12-24",
+      "est": null,
+      "spent": 0,
+      "blocks": [],
+      "project": null,
+      "prio": 1,
+      "kind": "task",
+      "notes": "",
+      "subs": [],
+      "triage": false,
+      "moved": 0,
+      "win": false,
+      "created": "2026-12-24T19:34:09.009Z",
+      "updated": "2026-12-24T19:34:09.009Z",
+      "doneAt": null,
+      "src": "chat"
+    },
     "t_yp5czq0q": {
       "id": "t_yp5czq0q",
       "title": "RA tutorial",
@@ -7973,6 +8021,16 @@
       "from": "2026-12-07",
       "to": "2026-12-11"
     },
+    "a_8giv84jm": {
+      "id": "a_8giv84jm",
+      "at": "2026-12-24T19:34:09.009Z",
+      "src": "chat",
+      "type": "add",
+      "ref": "t_ym69l3z7",
+      "title": "Set up the applicant interviews",
+      "from": null,
+      "to": "2026-12-24"
+    },
     "a_8pc0vs8k": {
       "id": "a_8pc0vs8k",
       "at": "2026-12-10T12:24:16.680Z",
@@ -8222,6 +8280,16 @@
       "title": "Resend Judith the WPPSI report",
       "from": null,
       "to": null
+    },
+    "a_gpf002v0": {
+      "id": "a_gpf002v0",
+      "at": "2026-12-24T19:34:09.105Z",
+      "src": "chat",
+      "type": "add",
+      "ref": "t_643nu1x3",
+      "title": "Check my SDN server for fixes",
+      "from": null,
+      "to": "2026-12-24"
     },
     "a_gtb6slnn": {
       "id": "a_gtb6slnn",
