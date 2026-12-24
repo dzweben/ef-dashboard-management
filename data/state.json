@@ -23,15 +23,15 @@
     "capOverrides": {}
   },
   "brief": {
-    "at": "2026-12-24T01:59:50.564Z",
+    "at": "2026-12-24T13:58:48.578Z",
     "headline": "8 things today.",
     "lines": [
-      "CHORES // Grocery run · Laundry · TUBRIC LinkedIn post · Closet reset · +2 more. Most overdue: Grocery run (16d since last).",
-      "TOMORROW // Thu 12/24: nothing on the list yet"
+      "CHORES // Grocery run · Laundry · TUBRIC LinkedIn post · Closet reset · +2 more. Most overdue: Grocery run (17d since last).",
+      "TOMORROW // Fri 12/25: nothing on the list yet"
     ],
     "asks": [
-      "Anything coming up for Ziggy?",
-      "Anything coming up for coursework?"
+      "Dev projects: nothing open and quiet for 3+ weeks. Still active, or archive it?",
+      "LEARN: nothing open and quiet for 3+ weeks. Still active, or archive it?"
     ],
     "focus": []
   },
@@ -39,8 +39,8 @@
     "active": false
   },
   "sync": {
-    "lastClaudeSync": "2026-12-24T01:59:47.506Z",
-    "lastActivitySeen": "2026-12-24T01:59:47.506Z"
+    "lastClaudeSync": "2026-12-24T13:58:46.250Z",
+    "lastActivitySeen": "2026-12-24T13:58:46.250Z"
   },
   "cats": {
     "admin": {
