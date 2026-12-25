@@ -23,12 +23,12 @@
     "capOverrides": {}
   },
   "brief": {
-    "at": "2026-12-25T16:26:20.752Z",
-    "headline": "8 things today.",
+    "at": "2026-12-25T16:56:39.851Z",
+    "headline": "7 things today.",
     "lines": [
       "CHORES // Grocery run · Laundry · TUBRIC LinkedIn post · Closet reset · +2 more. Most overdue: Grocery run (18d since last).",
       "TOMORROW // Sat 12/26: nothing on the list yet",
-      "DONE // 1 today · streak 2d"
+      "DONE // 2 today · streak 2d"
     ],
     "asks": [
       "Fun: nothing open and quiet for 3+ weeks. Still active, or archive it?",
@@ -40,8 +40,8 @@
     "active": false
   },
   "sync": {
-    "lastClaudeSync": "2026-12-25T16:26:19.146Z",
-    "lastActivitySeen": "2026-12-25T16:26:19.146Z"
+    "lastClaudeSync": "2026-12-25T16:56:38.180Z",
+    "lastActivitySeen": "2026-12-25T16:56:38.180Z"
   },
   "cats": {
     "admin": {
@@ -1798,7 +1798,7 @@
       "id": "t_643nu1x3",
       "title": "Check my SDN server for fixes",
       "cat": "sdn",
-      "status": "todo",
+      "status": "done",
       "due": null,
       "time": null,
       "plan": "2026-12-24",
@@ -1814,8 +1814,8 @@
       "moved": 0,
       "win": false,
       "created": "2026-12-24T19:34:09.105Z",
-      "updated": "2026-12-24T19:34:09.105Z",
-      "doneAt": null,
+      "updated": "2026-12-25T16:56:39.693Z",
+      "doneAt": "2026-12-25T16:56:39.693Z",
       "src": "chat"
     },
     "t_66n5ygjv": {
@@ -7742,6 +7742,16 @@
     }
   },
   "activity": {
+    "a_0c2pf369": {
+      "id": "a_0c2pf369",
+      "at": "2026-12-25T16:56:39.693Z",
+      "src": "chat",
+      "type": "done",
+      "ref": "t_643nu1x3",
+      "title": "Check my SDN server for fixes",
+      "from": null,
+      "to": null
+    },
     "a_0ekcddyp": {
       "id": "a_0ekcddyp",
       "at": "2026-11-30T00:52:48.459Z",
