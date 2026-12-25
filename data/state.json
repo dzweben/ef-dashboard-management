@@ -23,11 +23,12 @@
     "capOverrides": {}
   },
   "brief": {
-    "at": "2026-12-24T19:34:09.269Z",
-    "headline": "10 things today.",
+    "at": "2026-12-25T00:37:53.795Z",
+    "headline": "9 things today.",
     "lines": [
       "CHORES // Grocery run · Laundry · TUBRIC LinkedIn post · Closet reset · +2 more. Most overdue: Grocery run (17d since last).",
-      "TOMORROW // Fri 12/25: nothing on the list yet"
+      "TOMORROW // Fri 12/25: nothing on the list yet",
+      "DONE // 1 today"
     ],
     "asks": [
       "Dev projects: nothing open and quiet for 3+ weeks. Still active, or archive it?",
@@ -39,8 +40,8 @@
     "active": false
   },
   "sync": {
-    "lastClaudeSync": "2026-12-24T19:34:01.515Z",
-    "lastActivitySeen": "2026-12-24T19:34:01.515Z"
+    "lastClaudeSync": "2026-12-25T00:37:47.179Z",
+    "lastActivitySeen": "2026-12-25T00:37:47.179Z"
   },
   "cats": {
     "admin": {
@@ -3898,7 +3899,7 @@
       "id": "t_hoump2xw",
       "title": "Send one more WPPSI email to the parents",
       "cat": "psc",
-      "status": "todo",
+      "status": "done",
       "due": null,
       "time": null,
       "plan": "2026-12-14",
@@ -3914,8 +3915,8 @@
       "moved": 0,
       "win": false,
       "created": "2026-12-13T23:10:08.489Z",
-      "updated": "2026-12-13T23:10:08.489Z",
-      "doneAt": null,
+      "updated": "2026-12-25T00:37:53.630Z",
+      "doneAt": "2026-12-25T00:37:53.630Z",
       "src": "chat"
     },
     "t_i92hm3ui": {
@@ -8050,6 +8051,16 @@
       "title": "Therapy notes for current clients",
       "from": null,
       "to": "2026-12-21"
+    },
+    "a_9094zg1p": {
+      "id": "a_9094zg1p",
+      "at": "2026-12-25T00:37:53.630Z",
+      "src": "chat",
+      "type": "done",
+      "ref": "t_hoump2xw",
+      "title": "Send one more WPPSI email to the parents",
+      "from": null,
+      "to": null
     },
     "a_91scn91p": {
       "id": "a_91scn91p",
