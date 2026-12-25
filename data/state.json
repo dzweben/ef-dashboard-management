@@ -23,11 +23,12 @@
     "capOverrides": {}
   },
   "brief": {
-    "at": "2026-12-25T13:58:52.481Z",
-    "headline": "9 things today.",
+    "at": "2026-12-25T16:26:20.752Z",
+    "headline": "8 things today.",
     "lines": [
       "CHORES // Grocery run · Laundry · TUBRIC LinkedIn post · Closet reset · +2 more. Most overdue: Grocery run (18d since last).",
-      "TOMORROW // Sat 12/26: nothing on the list yet"
+      "TOMORROW // Sat 12/26: nothing on the list yet",
+      "DONE // 1 today · streak 2d"
     ],
     "asks": [
       "Fun: nothing open and quiet for 3+ weeks. Still active, or archive it?",
@@ -39,8 +40,8 @@
     "active": false
   },
   "sync": {
-    "lastClaudeSync": "2026-12-25T13:58:50.788Z",
-    "lastActivitySeen": "2026-12-25T13:58:50.788Z"
+    "lastClaudeSync": "2026-12-25T16:26:19.146Z",
+    "lastActivitySeen": "2026-12-25T16:26:19.146Z"
   },
   "cats": {
     "admin": {
@@ -7208,7 +7209,7 @@
       "id": "t_ym69l3z7",
       "title": "Set up the applicant interviews",
       "cat": "admin",
-      "status": "todo",
+      "status": "done",
       "due": null,
       "time": null,
       "plan": "2026-12-24",
@@ -7224,8 +7225,8 @@
       "moved": 0,
       "win": false,
       "created": "2026-12-24T19:34:09.009Z",
-      "updated": "2026-12-24T19:34:09.009Z",
-      "doneAt": null,
+      "updated": "2026-12-25T16:26:20.587Z",
+      "doneAt": "2026-12-25T16:26:20.587Z",
       "src": "chat"
     },
     "t_yp5czq0q": {
@@ -8878,6 +8879,16 @@
       "type": "drop",
       "ref": "t_sjv8ghxt",
       "title": "Convert a client's ROM",
+      "from": null,
+      "to": null
+    },
+    "a_z1n3w38h": {
+      "id": "a_z1n3w38h",
+      "at": "2026-12-25T16:26:20.587Z",
+      "src": "chat",
+      "type": "done",
+      "ref": "t_ym69l3z7",
+      "title": "Set up the applicant interviews",
       "from": null,
       "to": null
     },
