@@ -23,10 +23,10 @@
     "capOverrides": {}
   },
   "brief": {
-    "at": "2026-12-25T16:56:39.851Z",
-    "headline": "7 things today.",
+    "at": "2026-12-25T16:58:00.384Z",
+    "headline": "6 things today.",
     "lines": [
-      "CHORES // Grocery run · Laundry · TUBRIC LinkedIn post · Closet reset · +2 more. Most overdue: Grocery run (18d since last).",
+      "CHORES // Grocery run · Laundry · TUBRIC LinkedIn post · Clean first floor · +1 more. Most overdue: Grocery run (18d since last).",
       "TOMORROW // Sat 12/26: nothing on the list yet",
       "DONE // 2 today · streak 2d"
     ],
@@ -40,8 +40,8 @@
     "active": false
   },
   "sync": {
-    "lastClaudeSync": "2026-12-25T16:56:38.180Z",
-    "lastActivitySeen": "2026-12-25T16:56:38.180Z"
+    "lastClaudeSync": "2026-12-25T16:57:53.988Z",
+    "lastActivitySeen": "2026-12-25T16:57:53.988Z"
   },
   "cats": {
     "admin": {
@@ -2865,7 +2865,7 @@
       "id": "t_caldxhnr",
       "title": "Closet reset: another round",
       "cat": "home",
-      "status": "todo",
+      "status": "done",
       "due": null,
       "time": null,
       "plan": "2026-12-06",
@@ -2881,8 +2881,8 @@
       "moved": 0,
       "win": false,
       "created": "2026-11-30T00:58:03.073Z",
-      "updated": "2026-11-30T00:58:03.073Z",
-      "doneAt": null,
+      "updated": "2026-12-25T16:57:55.476Z",
+      "doneAt": "2026-12-24T16:00:00.000Z",
       "src": "chat"
     },
     "t_cdhxbtfb": {
@@ -7547,9 +7547,9 @@
       "id": "c_closet",
       "title": "Closet reset",
       "cat": "home",
-      "every": 14,
+      "every": 40,
       "perDay": 1,
-      "last": "2026-11-29",
+      "last": "2026-12-24",
       "start": null,
       "log": [
         "2026-07-24",
@@ -7558,13 +7558,14 @@
         "2026-08-18",
         "2026-10-06",
         "2026-11-05",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-12-24"
       ],
       "min": 5,
       "active": true,
       "notes": "",
       "created": "2026-10-05T04:00:00.000Z",
-      "updated": "2026-11-30T00:58:02.867Z"
+      "updated": "2026-12-25T16:57:55.626Z"
     },
     "c_floor1": {
       "id": "c_floor1",
@@ -7802,6 +7803,16 @@
       "from": null,
       "to": null
     },
+    "a_1n3pz3w3": {
+      "id": "a_1n3pz3w3",
+      "at": "2026-12-25T16:57:55.626Z",
+      "src": "chat",
+      "type": "edit",
+      "ref": "c_closet",
+      "title": "Closet reset",
+      "from": null,
+      "to": "every"
+    },
     "a_20q76kfr": {
       "id": "a_20q76kfr",
       "at": "2026-12-04T00:05:55.584Z",
@@ -7871,6 +7882,16 @@
       "title": "Start ABCD work for Jason",
       "from": null,
       "to": "notes"
+    },
+    "a_35sy3ty4": {
+      "id": "a_35sy3ty4",
+      "at": "2026-12-25T16:57:55.552Z",
+      "src": "chat",
+      "type": "chore",
+      "ref": "c_closet",
+      "title": "Closet reset",
+      "from": null,
+      "to": "2026-12-24"
     },
     "a_3dzoidxh": {
       "id": "a_3dzoidxh",
@@ -8541,6 +8562,16 @@
       "title": "E-ADIS: big work session",
       "from": null,
       "to": "2026-11-11"
+    },
+    "a_orpnw4tt": {
+      "id": "a_orpnw4tt",
+      "at": "2026-12-25T16:57:55.476Z",
+      "src": "chat",
+      "type": "done",
+      "ref": "t_caldxhnr",
+      "title": "Closet reset: another round",
+      "from": null,
+      "to": null
     },
     "a_oujywk1d": {
       "id": "a_oujywk1d",
