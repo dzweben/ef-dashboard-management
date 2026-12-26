@@ -23,16 +23,15 @@
     "capOverrides": {}
   },
   "brief": {
-    "at": "2026-12-26T01:59:57.314Z",
+    "at": "2026-12-26T13:58:37.930Z",
     "headline": "6 things today.",
     "lines": [
-      "CHORES // Grocery run · Laundry · TUBRIC LinkedIn post · Clean first floor · +1 more. Most overdue: Grocery run (18d since last).",
-      "TOMORROW // Sat 12/26: nothing on the list yet",
-      "DONE // 2 today · streak 2d"
+      "CHORES // Grocery run · Laundry · TUBRIC LinkedIn post · Clean first floor · +1 more. Most overdue: Grocery run (19d since last).",
+      "TOMORROW // Sun 12/27: nothing on the list yet"
     ],
     "asks": [
-      "Fun: nothing open and quiet for 3+ weeks. Still active, or archive it?",
-      "Anything coming up for Undergrad?"
+      "Anything coming up for Grad roles?",
+      "Anything coming up for EF?"
     ],
     "focus": []
   },
@@ -40,8 +39,8 @@
     "active": false
   },
   "sync": {
-    "lastClaudeSync": "2026-12-26T01:59:55.033Z",
-    "lastActivitySeen": "2026-12-26T01:59:55.033Z"
+    "lastClaudeSync": "2026-12-26T13:58:35.943Z",
+    "lastActivitySeen": "2026-12-26T13:58:35.943Z"
   },
   "cats": {
     "admin": {
@@ -7863,16 +7862,6 @@
       "from": null,
       "to": "done"
     },
-    "a_2ndtudlv": {
-      "id": "a_2ndtudlv",
-      "at": "2026-11-10T05:20:16.769Z",
-      "src": "chat",
-      "type": "done",
-      "ref": "t_5a950qh7",
-      "title": "Lab meeting",
-      "from": null,
-      "to": null
-    },
     "a_2p799h51": {
       "id": "a_2p799h51",
       "at": "2026-12-15T14:35:53.396Z",
@@ -8123,16 +8112,6 @@
       "from": null,
       "to": "2026-11-11"
     },
-    "a_aj19g4pb": {
-      "id": "a_aj19g4pb",
-      "at": "2026-11-10T05:20:15.879Z",
-      "src": "chat",
-      "type": "add",
-      "ref": "t_elg4mzeb",
-      "title": "RSA + impact analyses: big work session",
-      "from": null,
-      "to": "2026-11-09"
-    },
     "a_awo2yegh": {
       "id": "a_awo2yegh",
       "at": "2026-11-12T04:29:14.271Z",
@@ -8163,26 +8142,6 @@
       "from": "2026-12-01",
       "to": "2026-12-15"
     },
-    "a_b5n3ju04": {
-      "id": "a_b5n3ju04",
-      "at": "2026-11-10T05:20:16.504Z",
-      "src": "chat",
-      "type": "done",
-      "ref": "t_np7nqsxj",
-      "title": "Attended TUBRIC scan",
-      "from": null,
-      "to": null
-    },
-    "a_bfebafl1": {
-      "id": "a_bfebafl1",
-      "at": "2026-11-10T05:20:16.275Z",
-      "src": "chat",
-      "type": "done",
-      "ref": "t_j8irf972",
-      "title": "Neuromelanin: big work session",
-      "from": null,
-      "to": null
-    },
     "a_bjdrc0ih": {
       "id": "a_bjdrc0ih",
       "at": "2026-11-12T17:56:15.560Z",
@@ -8192,16 +8151,6 @@
       "title": "Clean first floor",
       "from": null,
       "to": null
-    },
-    "a_bxe64tti": {
-      "id": "a_bxe64tti",
-      "at": "2026-11-10T05:20:16.652Z",
-      "src": "chat",
-      "type": "add",
-      "ref": "t_5a950qh7",
-      "title": "Lab meeting",
-      "from": null,
-      "to": "2026-11-09"
     },
     "a_c57v1gjk": {
       "id": "a_c57v1gjk",
@@ -8232,16 +8181,6 @@
       "title": "Email Eva and Lauren Alloy about the TUBRIC position",
       "from": null,
       "to": "notes"
-    },
-    "a_d8apk0mo": {
-      "id": "a_d8apk0mo",
-      "at": "2026-11-10T05:20:17.009Z",
-      "src": "chat",
-      "type": "done",
-      "ref": "t_jgmz4cr6",
-      "title": "Clinical prep reading (50-100 pages)",
-      "from": null,
-      "to": null
     },
     "a_djbb9x80": {
       "id": "a_djbb9x80",
@@ -8412,16 +8351,6 @@
       "title": "Email Eva and Lauren Alloy about the TUBRIC position",
       "from": "2026-11-02",
       "to": "2026-11-17"
-    },
-    "a_ip03riw2": {
-      "id": "a_ip03riw2",
-      "at": "2026-11-10T05:20:16.393Z",
-      "src": "chat",
-      "type": "add",
-      "ref": "t_np7nqsxj",
-      "title": "Attended TUBRIC scan",
-      "from": null,
-      "to": "2026-11-09"
     },
     "a_ixy7nniu": {
       "id": "a_ixy7nniu",
@@ -8653,16 +8582,6 @@
       "from": null,
       "to": "notes"
     },
-    "a_rdhdwrb4": {
-      "id": "a_rdhdwrb4",
-      "at": "2026-11-10T05:20:15.991Z",
-      "src": "chat",
-      "type": "done",
-      "ref": "t_elg4mzeb",
-      "title": "RSA + impact analyses: big work session",
-      "from": null,
-      "to": null
-    },
     "a_rv50bw60": {
       "id": "a_rv50bw60",
       "at": "2026-12-13T23:32:55.400Z",
@@ -8752,26 +8671,6 @@
       "title": "ADIS reports: final wrap-up (99% done) / ADIS report 1",
       "from": null,
       "to": "added"
-    },
-    "a_v598u0z4": {
-      "id": "a_v598u0z4",
-      "at": "2026-11-10T05:20:16.895Z",
-      "src": "chat",
-      "type": "add",
-      "ref": "t_jgmz4cr6",
-      "title": "Clinical prep reading (50-100 pages)",
-      "from": null,
-      "to": "2026-11-09"
-    },
-    "a_vbl5j8zp": {
-      "id": "a_vbl5j8zp",
-      "at": "2026-11-10T05:20:15.634Z",
-      "src": "chat",
-      "type": "done",
-      "ref": "t_r39hsx0f",
-      "title": "Reschedule the appointment I cancelled",
-      "from": null,
-      "to": null
     },
     "a_vdd0947f": {
       "id": "a_vdd0947f",
@@ -8872,26 +8771,6 @@
       "title": "Register for classes",
       "from": null,
       "to": "2026-11-16"
-    },
-    "a_wy9vpsl1": {
-      "id": "a_wy9vpsl1",
-      "at": "2026-11-10T05:20:16.154Z",
-      "src": "chat",
-      "type": "add",
-      "ref": "t_j8irf972",
-      "title": "Neuromelanin: big work session",
-      "from": null,
-      "to": "2026-11-09"
-    },
-    "a_x68d7fvs": {
-      "id": "a_x68d7fvs",
-      "at": "2026-11-10T05:20:15.747Z",
-      "src": "chat",
-      "type": "chore",
-      "ref": "c_k6mbnv2u",
-      "title": "TUBRIC LinkedIn post",
-      "from": null,
-      "to": "2026-11-09"
     },
     "a_x6nnu7s8": {
       "id": "a_x6nnu7s8",
