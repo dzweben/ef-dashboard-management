@@ -23,15 +23,15 @@
     "capOverrides": {}
   },
   "brief": {
-    "at": "2026-12-27T01:59:50.926Z",
+    "at": "2026-12-27T13:58:41.989Z",
     "headline": "6 things today.",
     "lines": [
-      "CHORES // Grocery run · Laundry · TUBRIC LinkedIn post · Clean first floor · +1 more. Most overdue: Grocery run (19d since last).",
-      "TOMORROW // Sun 12/27: nothing on the list yet"
+      "CHORES // Grocery run · Laundry · TUBRIC LinkedIn post · Clean first floor · +1 more. Most overdue: Grocery run (20d since last).",
+      "TOMORROW // Mon 12/28: nothing on the list yet"
     ],
     "asks": [
-      "Anything coming up for Grad roles?",
-      "Anything coming up for EF?"
+      "Anything coming up for Meetings?",
+      "Anything coming up for Ziggy?"
     ],
     "focus": []
   },
@@ -39,8 +39,8 @@
     "active": false
   },
   "sync": {
-    "lastClaudeSync": "2026-12-27T01:59:48.852Z",
-    "lastActivitySeen": "2026-12-27T01:59:48.852Z"
+    "lastClaudeSync": "2026-12-27T13:58:40.036Z",
+    "lastActivitySeen": "2026-12-27T13:58:40.036Z"
   },
   "cats": {
     "admin": {
@@ -7772,16 +7772,6 @@
       "from": null,
       "to": "2026-12-04"
     },
-    "a_15ks3ixz": {
-      "id": "a_15ks3ixz",
-      "at": "2026-11-12T04:29:13.638Z",
-      "src": "chat",
-      "type": "add",
-      "ref": "t_v1e4yl1a",
-      "title": "Client session",
-      "from": null,
-      "to": "2026-11-11"
-    },
     "a_17itgfns": {
       "id": "a_17itgfns",
       "at": "2026-11-21T03:40:00.856Z",
@@ -7791,16 +7781,6 @@
       "title": "Register for classes",
       "from": "2026-11-16",
       "to": "2026-11-23"
-    },
-    "a_1ffta4p9": {
-      "id": "a_1ffta4p9",
-      "at": "2026-11-12T04:29:13.512Z",
-      "src": "chat",
-      "type": "done",
-      "ref": "t_817hg4tp",
-      "title": "Clinical prep (lots)",
-      "from": null,
-      "to": null
     },
     "a_1n3pz3w3": {
       "id": "a_1n3pz3w3",
@@ -8102,26 +8082,6 @@
       "from": "2026-12-15",
       "to": "2027-01-10"
     },
-    "a_adtlokrt": {
-      "id": "a_adtlokrt",
-      "at": "2026-11-12T04:29:13.878Z",
-      "src": "chat",
-      "type": "add",
-      "ref": "t_bgwvic07",
-      "title": "DTI paper: big work session",
-      "from": null,
-      "to": "2026-11-11"
-    },
-    "a_awo2yegh": {
-      "id": "a_awo2yegh",
-      "at": "2026-11-12T04:29:14.271Z",
-      "src": "chat",
-      "type": "done",
-      "ref": "t_j0rxycdw",
-      "title": "E-ADIS: big work session",
-      "from": null,
-      "to": null
-    },
     "a_az9v0jf8": {
       "id": "a_az9v0jf8",
       "at": "2026-12-06T06:38:00.593Z",
@@ -8322,16 +8282,6 @@
       "from": null,
       "to": "2026-12-14"
     },
-    "a_hj2hr0wt": {
-      "id": "a_hj2hr0wt",
-      "at": "2026-11-12T04:29:14.013Z",
-      "src": "chat",
-      "type": "done",
-      "ref": "t_bgwvic07",
-      "title": "DTI paper: big work session",
-      "from": null,
-      "to": null
-    },
     "a_hmzfqhrh": {
       "id": "a_hmzfqhrh",
       "at": "2026-11-21T03:40:00.742Z",
@@ -8361,16 +8311,6 @@
       "title": "Closet reset: another round",
       "from": null,
       "to": "2026-12-06"
-    },
-    "a_jnpn6tpo": {
-      "id": "a_jnpn6tpo",
-      "at": "2026-11-12T04:29:14.399Z",
-      "src": "chat",
-      "type": "add",
-      "ref": "t_7yrhhri6",
-      "title": "Cooked dinner",
-      "from": null,
-      "to": "2026-11-11"
     },
     "a_kh19lm4b": {
       "id": "a_kh19lm4b",
@@ -8482,16 +8422,6 @@
       "from": null,
       "to": "2026-12-04"
     },
-    "a_ofw3t1cn": {
-      "id": "a_ofw3t1cn",
-      "at": "2026-11-12T04:29:14.139Z",
-      "src": "chat",
-      "type": "add",
-      "ref": "t_j0rxycdw",
-      "title": "E-ADIS: big work session",
-      "from": null,
-      "to": "2026-11-11"
-    },
     "a_orpnw4tt": {
       "id": "a_orpnw4tt",
       "at": "2026-12-25T16:57:55.476Z",
@@ -8522,16 +8452,6 @@
       "from": null,
       "to": "2026-11-19"
     },
-    "a_pmgipw9o": {
-      "id": "a_pmgipw9o",
-      "at": "2026-11-12T04:29:13.394Z",
-      "src": "chat",
-      "type": "add",
-      "ref": "t_817hg4tp",
-      "title": "Clinical prep (lots)",
-      "from": null,
-      "to": "2026-11-11"
-    },
     "a_pqdibgkh": {
       "id": "a_pqdibgkh",
       "at": "2026-11-12T17:56:16.290Z",
@@ -8549,16 +8469,6 @@
       "type": "chore",
       "ref": "c_plants",
       "title": "Water plants",
-      "from": null,
-      "to": null
-    },
-    "a_q65w6hyy": {
-      "id": "a_q65w6hyy",
-      "at": "2026-11-12T04:29:14.510Z",
-      "src": "chat",
-      "type": "done",
-      "ref": "t_7yrhhri6",
-      "title": "Cooked dinner",
       "from": null,
       "to": null
     },
@@ -8739,16 +8649,6 @@
       "type": "done",
       "ref": "t_6l3rwhoz",
       "title": "Register for classes",
-      "from": null,
-      "to": null
-    },
-    "a_wqxzii3i": {
-      "id": "a_wqxzii3i",
-      "at": "2026-11-12T04:29:13.755Z",
-      "src": "chat",
-      "type": "done",
-      "ref": "t_v1e4yl1a",
-      "title": "Client session",
       "from": null,
       "to": null
     },
