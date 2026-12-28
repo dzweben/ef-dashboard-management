@@ -23,15 +23,15 @@
     "capOverrides": {}
   },
   "brief": {
-    "at": "2026-12-28T01:59:39.698Z",
+    "at": "2026-12-28T13:58:43.125Z",
     "headline": "6 things today.",
     "lines": [
-      "CHORES // Grocery run · Laundry · TUBRIC LinkedIn post · Clean first floor · +1 more. Most overdue: Grocery run (20d since last).",
-      "TOMORROW // Mon 12/28: nothing on the list yet"
+      "CHORES // Grocery run · Laundry · TUBRIC LinkedIn post · Clean first floor · +1 more. Most overdue: Grocery run (21d since last).",
+      "TOMORROW // Tue 12/29: nothing on the list yet"
     ],
     "asks": [
-      "Anything coming up for Meetings?",
-      "Anything coming up for Ziggy?"
+      "Anything coming up for Undergrad?",
+      "Anything coming up for Grad roles?"
     ],
     "focus": []
   },
@@ -39,8 +39,8 @@
     "active": false
   },
   "sync": {
-    "lastClaudeSync": "2026-12-28T01:59:37.963Z",
-    "lastActivitySeen": "2026-12-28T01:59:37.963Z"
+    "lastClaudeSync": "2026-12-28T13:58:41.206Z",
+    "lastActivitySeen": "2026-12-28T13:58:41.206Z"
   },
   "cats": {
     "admin": {
@@ -7992,16 +7992,6 @@
       "from": null,
       "to": null
     },
-    "a_7h3078ev": {
-      "id": "a_7h3078ev",
-      "at": "2026-11-12T17:56:15.681Z",
-      "src": "chat",
-      "type": "done",
-      "ref": "t_o0derl3f",
-      "title": "Email Phil my report for the CAADC",
-      "from": null,
-      "to": null
-    },
     "a_89jw73g0": {
       "id": "a_89jw73g0",
       "at": "2026-12-13T23:08:38.033Z",
@@ -8102,16 +8092,6 @@
       "from": "2026-12-01",
       "to": "2026-12-15"
     },
-    "a_bjdrc0ih": {
-      "id": "a_bjdrc0ih",
-      "at": "2026-11-12T17:56:15.560Z",
-      "src": "chat",
-      "type": "chore",
-      "ref": "c_floor1",
-      "title": "Clean first floor",
-      "from": null,
-      "to": null
-    },
     "a_c57v1gjk": {
       "id": "a_c57v1gjk",
       "at": "2026-11-30T20:17:45.285Z",
@@ -8171,16 +8151,6 @@
       "title": "Virtual school task with Teij",
       "from": null,
       "to": null
-    },
-    "a_ehkl89l9": {
-      "id": "a_ehkl89l9",
-      "at": "2026-11-12T17:56:15.895Z",
-      "src": "chat",
-      "type": "add",
-      "ref": "t_0nwips4f",
-      "title": "Emailed Judith about WPPSI dates",
-      "from": null,
-      "to": "2026-11-12"
     },
     "a_et4zf47w": {
       "id": "a_et4zf47w",
@@ -8292,16 +8262,6 @@
       "from": null,
       "to": null
     },
-    "a_igqwjdm6": {
-      "id": "a_igqwjdm6",
-      "at": "2026-11-12T17:56:15.782Z",
-      "src": "chat",
-      "type": "move",
-      "ref": "t_951h4ng2",
-      "title": "Email Eva and Lauren Alloy about the TUBRIC position",
-      "from": "2026-11-02",
-      "to": "2026-11-17"
-    },
     "a_ixy7nniu": {
       "id": "a_ixy7nniu",
       "at": "2026-11-30T00:58:03.073Z",
@@ -8321,16 +8281,6 @@
       "title": "Collect Ziggy's stool sample",
       "from": null,
       "to": "2026-12-15"
-    },
-    "a_kkc67tca": {
-      "id": "a_kkc67tca",
-      "at": "2026-11-12T17:56:16.011Z",
-      "src": "chat",
-      "type": "done",
-      "ref": "t_0nwips4f",
-      "title": "Emailed Judith about WPPSI dates",
-      "from": null,
-      "to": null
     },
     "a_klaemjo0": {
       "id": "a_klaemjo0",
@@ -8362,16 +8312,6 @@
       "from": null,
       "to": null
     },
-    "a_m02lni5y": {
-      "id": "a_m02lni5y",
-      "at": "2026-11-12T17:58:35.760Z",
-      "src": "chat",
-      "type": "add",
-      "ref": "t_o2n9e42b",
-      "title": "Laundry + tidy up (tonight)",
-      "from": null,
-      "to": "2026-11-12"
-    },
     "a_mjydck8c": {
       "id": "a_mjydck8c",
       "at": "2026-12-21T20:53:42.981Z",
@@ -8389,16 +8329,6 @@
       "type": "done",
       "ref": "t_2uhe0jez",
       "title": "Make sure class registration is good",
-      "from": null,
-      "to": null
-    },
-    "a_mvci2s1u": {
-      "id": "a_mvci2s1u",
-      "at": "2026-11-12T17:58:35.639Z",
-      "src": "chat",
-      "type": "chore",
-      "ref": "c_groceries",
-      "title": "Grocery run",
       "from": null,
       "to": null
     },
@@ -8451,16 +8381,6 @@
       "title": "Laundry: the rest",
       "from": null,
       "to": "2026-11-19"
-    },
-    "a_pqdibgkh": {
-      "id": "a_pqdibgkh",
-      "at": "2026-11-12T17:56:16.290Z",
-      "src": "chat",
-      "type": "add",
-      "ref": "t_6y9vjszh",
-      "title": "ADIS reports: final wrap-up (99% done)",
-      "from": null,
-      "to": "2026-11-16"
     },
     "a_pw397ua1": {
       "id": "a_pw397ua1",
@@ -8542,16 +8462,6 @@
       "from": null,
       "to": null
     },
-    "a_timug94v": {
-      "id": "a_timug94v",
-      "at": "2026-11-12T17:56:16.501Z",
-      "src": "chat",
-      "type": "sub",
-      "ref": "t_6y9vjszh",
-      "title": "ADIS reports: final wrap-up (99% done) / ADIS report 2",
-      "from": null,
-      "to": "added"
-    },
     "a_tt1xiyc2": {
       "id": "a_tt1xiyc2",
       "at": "2026-11-30T20:16:36.838Z",
@@ -8571,16 +8481,6 @@
       "title": "Titanium closeouts: 4 inactive cases",
       "from": null,
       "to": "2026-12-21"
-    },
-    "a_v1y6udwo": {
-      "id": "a_v1y6udwo",
-      "at": "2026-11-12T17:56:16.393Z",
-      "src": "chat",
-      "type": "sub",
-      "ref": "t_6y9vjszh",
-      "title": "ADIS reports: final wrap-up (99% done) / ADIS report 1",
-      "from": null,
-      "to": "added"
     },
     "a_vdd0947f": {
       "id": "a_vdd0947f",
@@ -8662,16 +8562,6 @@
       "from": null,
       "to": "added"
     },
-    "a_wwot19ok": {
-      "id": "a_wwot19ok",
-      "at": "2026-11-12T17:56:16.165Z",
-      "src": "chat",
-      "type": "add",
-      "ref": "t_6l3rwhoz",
-      "title": "Register for classes",
-      "from": null,
-      "to": "2026-11-16"
-    },
     "a_x6nnu7s8": {
       "id": "a_x6nnu7s8",
       "at": "2026-11-30T20:16:36.945Z",
@@ -8689,16 +8579,6 @@
       "type": "done",
       "ref": "t_nfdcg59b",
       "title": "Email Suzie from Ballentine",
-      "from": null,
-      "to": null
-    },
-    "a_y3gydggv": {
-      "id": "a_y3gydggv",
-      "at": "2026-11-12T17:56:15.337Z",
-      "src": "chat",
-      "type": "drop",
-      "ref": "t_sjv8ghxt",
-      "title": "Convert a client's ROM",
       "from": null,
       "to": null
     },
@@ -8741,16 +8621,6 @@
       "title": "Laundry",
       "from": null,
       "to": "2026-11-18"
-    },
-    "a_zbcy6n06": {
-      "id": "a_zbcy6n06",
-      "at": "2026-11-12T17:56:15.457Z",
-      "src": "chat",
-      "type": "done",
-      "ref": "t_44gq52ga",
-      "title": "Clinical notes: finish the rest",
-      "from": null,
-      "to": null
     },
     "a_zd8fayh9": {
       "id": "a_zd8fayh9",
