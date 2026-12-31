@@ -23,15 +23,15 @@
     "capOverrides": {}
   },
   "brief": {
-    "at": "2026-12-31T01:59:53.662Z",
-    "headline": "6 things today.",
+    "at": "2026-12-31T07:33:30.230Z",
+    "headline": "8 things today.",
     "lines": [
-      "CHORES // Grocery run · Laundry · TUBRIC LinkedIn post · Clean first floor · +1 more. Most overdue: Grocery run (23d since last).",
-      "TOMORROW // Thu 12/31: nothing on the list yet"
+      "CHORES // Grocery run · Laundry · TUBRIC LinkedIn post · Clean first floor · +1 more. Most overdue: Grocery run (24d since last).",
+      "TOMORROW // Fri 1/1: nothing on the list yet"
     ],
     "asks": [
-      "Anything coming up for Ziggy?",
-      "Anything coming up for coursework?"
+      "DTI: nothing open and quiet for 3+ weeks. Still active, or archive it?",
+      "Dev projects: nothing open and quiet for 3+ weeks. Still active, or archive it?"
     ],
     "focus": []
   },
@@ -39,8 +39,8 @@
     "active": false
   },
   "sync": {
-    "lastClaudeSync": "2026-12-31T01:59:51.968Z",
-    "lastActivitySeen": "2026-12-31T01:59:51.968Z"
+    "lastClaudeSync": "2026-12-31T07:33:23.069Z",
+    "lastActivitySeen": "2026-12-31T07:33:23.069Z"
   },
   "cats": {
     "admin": {
@@ -3436,6 +3436,30 @@
       "doneAt": null,
       "src": "chat"
     },
+    "t_fdhbqdkz": {
+      "id": "t_fdhbqdkz",
+      "title": "Email Nyx",
+      "cat": "rsa",
+      "status": "todo",
+      "due": null,
+      "time": null,
+      "plan": "2026-12-31",
+      "est": null,
+      "spent": 0,
+      "blocks": [],
+      "project": null,
+      "prio": 1,
+      "kind": "email",
+      "notes": "",
+      "subs": [],
+      "triage": false,
+      "moved": 0,
+      "win": false,
+      "created": "2026-12-31T07:33:30.089Z",
+      "updated": "2026-12-31T07:33:30.089Z",
+      "doneAt": null,
+      "src": "chat"
+    },
     "t_ff9fmzh1": {
       "id": "t_ff9fmzh1",
       "title": "Clinical notes (3 behind)",
@@ -5705,6 +5729,30 @@
       "doneAt": "2026-10-31T18:40:11.691Z",
       "src": "chat"
     },
+    "t_qq9k4ky3": {
+      "id": "t_qq9k4ky3",
+      "title": "Change Stripe payment",
+      "cat": "admin",
+      "status": "todo",
+      "due": null,
+      "time": null,
+      "plan": "2026-12-31",
+      "est": null,
+      "spent": 0,
+      "blocks": [],
+      "project": null,
+      "prio": 1,
+      "kind": "task",
+      "notes": "",
+      "subs": [],
+      "triage": false,
+      "moved": 0,
+      "win": false,
+      "created": "2026-12-31T07:33:30.007Z",
+      "updated": "2026-12-31T07:33:30.007Z",
+      "doneAt": null,
+      "src": "chat"
+    },
     "t_qu7ix4eb": {
       "id": "t_qu7ix4eb",
       "title": "PSC: reach out to set up a call for Wednesday",
@@ -7932,6 +7980,16 @@
       "from": null,
       "to": "2026-12-11"
     },
+    "a_5vghn5ee": {
+      "id": "a_5vghn5ee",
+      "at": "2026-12-31T07:33:30.089Z",
+      "src": "chat",
+      "type": "add",
+      "ref": "t_fdhbqdkz",
+      "title": "Email Nyx",
+      "from": null,
+      "to": "2026-12-31"
+    },
     "a_60c4s334": {
       "id": "a_60c4s334",
       "at": "2026-11-19T17:32:25.418Z",
@@ -8061,6 +8119,16 @@
       "title": "Resend Judith the WPPSI report",
       "from": null,
       "to": "2026-12-13"
+    },
+    "a_9e12sqrb": {
+      "id": "a_9e12sqrb",
+      "at": "2026-12-31T07:33:30.007Z",
+      "src": "chat",
+      "type": "add",
+      "ref": "t_qq9k4ky3",
+      "title": "Change Stripe payment",
+      "from": null,
+      "to": "2026-12-31"
     },
     "a_9yx7ewrm": {
       "id": "a_9yx7ewrm",
