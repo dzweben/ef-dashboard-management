@@ -23,15 +23,15 @@
     "capOverrides": {}
   },
   "brief": {
-    "at": "2027-01-01T01:59:52.146Z",
-    "headline": "8 things today.",
+    "at": "2027-01-01T09:04:13.611Z",
+    "headline": "9 things today.",
     "lines": [
-      "CHORES // Grocery run · Laundry · TUBRIC LinkedIn post · Clean first floor · +1 more. Most overdue: Grocery run (24d since last).",
-      "TOMORROW // Fri 1/1: nothing on the list yet"
+      "CHORES // Grocery run · Laundry · TUBRIC LinkedIn post · Clean first floor · +1 more. Most overdue: Grocery run (25d since last).",
+      "TOMORROW // Sat 1/2: nothing on the list yet"
     ],
     "asks": [
-      "DTI: nothing open and quiet for 3+ weeks. Still active, or archive it?",
-      "Dev projects: nothing open and quiet for 3+ weeks. Still active, or archive it?"
+      "LEARN: nothing open and quiet for 3+ weeks. Still active, or archive it?",
+      "Fun: nothing open and quiet for 3+ weeks. Still active, or archive it?"
     ],
     "focus": []
   },
@@ -39,8 +39,8 @@
     "active": false
   },
   "sync": {
-    "lastClaudeSync": "2027-01-01T01:59:50.452Z",
-    "lastActivitySeen": "2027-01-01T01:59:50.452Z"
+    "lastClaudeSync": "2027-01-01T09:04:07.187Z",
+    "lastActivitySeen": "2027-01-01T09:04:07.187Z"
   },
   "cats": {
     "admin": {
@@ -7348,6 +7348,30 @@
       "doneAt": null,
       "src": "chat"
     },
+    "t_yw0dnpol": {
+      "id": "t_yw0dnpol",
+      "title": "Add permanent in-office hours",
+      "cat": "admin",
+      "status": "todo",
+      "due": null,
+      "time": null,
+      "plan": "2027-01-01",
+      "est": null,
+      "spent": 0,
+      "blocks": [],
+      "project": null,
+      "prio": 1,
+      "kind": "task",
+      "notes": "",
+      "subs": [],
+      "triage": false,
+      "moved": 0,
+      "win": false,
+      "created": "2027-01-01T09:04:13.453Z",
+      "updated": "2027-01-01T09:04:13.453Z",
+      "doneAt": null,
+      "src": "chat"
+    },
     "t_yz0tnrdk": {
       "id": "t_yz0tnrdk",
       "title": "PSC client: send visit reminder for Thursday's session",
@@ -8229,6 +8253,16 @@
       "title": "Laundry",
       "from": null,
       "to": null
+    },
+    "a_f2pyahod": {
+      "id": "a_f2pyahod",
+      "at": "2027-01-01T09:04:13.453Z",
+      "src": "chat",
+      "type": "add",
+      "ref": "t_yw0dnpol",
+      "title": "Add permanent in-office hours",
+      "from": null,
+      "to": "2027-01-01"
     },
     "a_fa2f3q3t": {
       "id": "a_fa2f3q3t",
