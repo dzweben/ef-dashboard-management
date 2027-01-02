@@ -23,15 +23,15 @@
     "capOverrides": {}
   },
   "brief": {
-    "at": "2027-01-02T01:59:46.416Z",
-    "headline": "9 things today.",
+    "at": "2027-01-02T05:44:21.748Z",
+    "headline": "10 things today.",
     "lines": [
-      "CHORES // Grocery run · Laundry · TUBRIC LinkedIn post · Clean first floor · +1 more. Most overdue: Grocery run (25d since last).",
-      "TOMORROW // Sat 1/2: nothing on the list yet"
+      "CHORES // Grocery run · Laundry · TUBRIC LinkedIn post · Clean first floor · +1 more. Most overdue: Grocery run (26d since last).",
+      "TOMORROW // Sun 1/3: nothing on the list yet"
     ],
     "asks": [
-      "LEARN: nothing open and quiet for 3+ weeks. Still active, or archive it?",
-      "Fun: nothing open and quiet for 3+ weeks. Still active, or archive it?"
+      "Anything coming up for Undergrad?",
+      "Anything coming up for Grad roles?"
     ],
     "focus": []
   },
@@ -39,8 +39,8 @@
     "active": false
   },
   "sync": {
-    "lastClaudeSync": "2027-01-02T01:59:44.414Z",
-    "lastActivitySeen": "2027-01-02T01:59:44.414Z"
+    "lastClaudeSync": "2027-01-02T05:44:15.682Z",
+    "lastActivitySeen": "2027-01-02T05:44:15.682Z"
   },
   "cats": {
     "admin": {
@@ -2546,6 +2546,30 @@
       "created": "2026-12-12T07:59:25.334Z",
       "updated": "2026-12-16T17:13:01.004Z",
       "doneAt": "2026-12-15T16:00:00.000Z",
+      "src": "chat"
+    },
+    "t_9o3h91x6": {
+      "id": "t_9o3h91x6",
+      "title": "Add permanent cafe hours",
+      "cat": "admin",
+      "status": "todo",
+      "due": null,
+      "time": null,
+      "plan": "2027-01-02",
+      "est": null,
+      "spent": 0,
+      "blocks": [],
+      "project": null,
+      "prio": 1,
+      "kind": "task",
+      "notes": "",
+      "subs": [],
+      "triage": false,
+      "moved": 0,
+      "win": false,
+      "created": "2027-01-02T05:44:21.586Z",
+      "updated": "2027-01-02T05:44:21.586Z",
+      "doneAt": null,
       "src": "chat"
     },
     "t_9re4i0kn": {
@@ -7973,6 +7997,16 @@
       "title": "Laundry",
       "from": null,
       "to": null
+    },
+    "a_4dc8ywhq": {
+      "id": "a_4dc8ywhq",
+      "at": "2027-01-02T05:44:21.586Z",
+      "src": "chat",
+      "type": "add",
+      "ref": "t_9o3h91x6",
+      "title": "Add permanent cafe hours",
+      "from": null,
+      "to": "2027-01-02"
     },
     "a_4zjrk0jg": {
       "id": "a_4zjrk0jg",
